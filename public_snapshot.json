@@ -4,18 +4,18 @@
   "repo_url": "",
   "public_api_url": "https://cli-guard.onrender.com",
   "ledger_repo": "ahmedharib/cli-guard-ledger",
-  "generated_at_utc": "2026-11-29T17:45:39.672962+00:00",
+  "generated_at_utc": "2026-11-29T17:48:28.600789+00:00",
   "provider": "meta",
   "model": "muse-spark-1.2",
   "last_seq": "148459526",
   "metrics": {
-    "total_scanned": 497,
-    "malicious": 1,
+    "total_scanned": 498,
+    "malicious": 2,
     "suspicious": 21,
     "benign": 475,
-    "ledger_commitments": 23,
+    "ledger_commitments": 24,
     "ots_confirmed": 5,
-    "ots_pending": 18,
+    "ots_pending": 19,
     "ots_errors": 0
   },
   "findings": [
@@ -18070,6 +18070,16 @@
   ],
   "ledger": [
     {
+      "finding_id": "20261129T174820Z_dbcefb7e9e49",
+      "commitment_sha256": "1289cfa0fb4a905b3bd27b5a17647ac778f715613bcd6c14d70d4515d5d39c0e",
+      "detected_at_utc": "2026-11-29T17:48:20.496854+00:00",
+      "verdict": "suspicious",
+      "risk_score": 95,
+      "ots_file": "20261129T174820Z_dbcefb7e9e49.ots",
+      "ots_status": "pending",
+      "status": "committed"
+    },
+    {
       "finding_id": "20261129T174533Z_846077aaf7b0",
       "commitment_sha256": "50677f3b3fd25e6fe2f514a4e31e60fb003efebeda6f95ac8c007b4851fff052",
       "detected_at_utc": "2026-11-29T17:45:33.602317+00:00",
@@ -18316,6 +18326,24 @@
     }
   ],
   "scanned_packages": [
+    {
+      "ecosystem": "npm",
+      "name": "[redacted:20261129T174533Z_846077aaf7b0]",
+      "version": "*",
+      "integrity": "sha512-ssp8A2cGUfEjYBfXZvbhUuSYhOhKQZNnWFjNJ49CvNLw2BNLzDOGg7XrKAAuuOjkHXqnlnMqZxgXi4jD7Zpc8Q==",
+      "published_at": "2026-11-29T16:16:52.236000+00:00",
+      "scanned_at": "2026-11-29T17:45:52.313206+00:00",
+      "scan_source": "monitor",
+      "verdict": "malicious",
+      "risk_score": 95,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff",
+        "layer2_triage_llm"
+      ],
+      "summary": "Salted SHA-256 commitment pending independent OSV/npm confirmation.",
+      "finding_id": "20261129T174533Z_846077aaf7b0"
+    },
     {
       "ecosystem": "npm",
       "name": "[redacted:20261129T174428Z_0ce176ff0616]",
@@ -23104,32 +23132,36 @@
       ],
       "summary": "Clean static AST, metadata, and advisory check.",
       "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@muvon/octofs",
-      "version": "0.29.0",
-      "integrity": "sha512-PKMkTlI8cKIlBtgHzrUjh8JTfSuHMJTSHOtGqkCdajGan6mpdkNJkcV7l2jgDF7yxaGwKJ5YaNvlG/YO1MyA6g==",
-      "published_at": "2026-11-29T16:10:33.908000+00:00",
-      "scanned_at": "2026-11-29T16:41:05.090647+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 0,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
     }
   ],
   "logs": [
     {
+      "ts_utc": "2026-11-29T17:48:26.529074+00:00",
+      "level": "warning",
+      "message": "FLAGGED SUSPICIOUS @evandu/super-pi@0.1.328 (risk=95) -> commit=1289cfa0fb4a... ots=pending",
+      "finding_id": "20261129T174820Z_dbcefb7e9e49",
+      "package": "@evandu/super-pi@0.1.328",
+      "verdict": "suspicious",
+      "risk_score": 95,
+      "ots_status": "pending"
+    },
+    {
+      "ts_utc": "2026-11-29T17:45:52.309387+00:00",
+      "level": "info",
+      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (3 file(s)).",
+      "repo": "ahmedharib/cli-guard-ledger",
+      "uploaded": [
+        "ledger.jsonl",
+        "ots/20261129T174533Z_846077aaf7b0.ots",
+        "public_snapshot.json"
+      ]
+    },
+    {
       "ts_utc": "2026-11-29T17:45:37.776372+00:00",
       "level": "alert",
-      "message": "FLAGGED MALICIOUS @evandu/super-pi@0.1.329 (risk=95) -> commit=50677f3b3fd2... ots=pending",
+      "message": "FLAGGED MALICIOUS [redacted:20261129T174533Z_846077aaf7b0] (risk=95) -> commit=50677f3b3fd2... ots=pending",
       "finding_id": "20261129T174533Z_846077aaf7b0",
-      "package": "@evandu/super-pi@0.1.329",
+      "package": "[redacted:20261129T174533Z_846077aaf7b0]",
       "verdict": "malicious",
       "risk_score": 95,
       "ots_status": "pending"
