@@ -4,18 +4,18 @@
   "repo_url": "",
   "public_api_url": "https://cli-guard.onrender.com",
   "ledger_repo": "ahmedharib/cli-guard-ledger",
-  "generated_at_utc": "2026-11-29T23:22:15.538537+00:00",
+  "generated_at_utc": "2026-11-29T23:23:17.607957+00:00",
   "provider": "meta",
   "model": "muse-spark-1.2",
   "last_seq": "148495816",
   "metrics": {
-    "total_scanned": 2667,
+    "total_scanned": 2668,
     "malicious": 5,
-    "suspicious": 111,
+    "suspicious": 112,
     "benign": 2551,
-    "ledger_commitments": 117,
+    "ledger_commitments": 118,
     "ots_confirmed": 92,
-    "ots_pending": 25,
+    "ots_pending": 26,
     "ots_errors": 0
   },
   "findings": [
@@ -18070,6 +18070,16 @@
   ],
   "ledger": [
     {
+      "finding_id": "20261129T232310Z_2bba6b7ec834",
+      "commitment_sha256": "48068e779bb2d12178e80813218eaffadac0d3dd42682c953d1fa9cc3f030080",
+      "detected_at_utc": "2026-11-29T23:23:10.457773+00:00",
+      "verdict": "suspicious",
+      "risk_score": 70,
+      "ots_file": "20261129T232310Z_2bba6b7ec834.ots",
+      "ots_status": "pending",
+      "status": "committed"
+    },
+    {
       "finding_id": "20261129T232145Z_63ebdaa22aab",
       "commitment_sha256": "bd0ba429ad59d22c2caeb312c575ce50aee822b406b6425aab24d6071ef7e517",
       "detected_at_utc": "2026-11-29T23:21:45.831465+00:00",
@@ -19520,6 +19530,24 @@
     }
   ],
   "scanned_packages": [
+    {
+      "ecosystem": "npm",
+      "name": "[redacted:20261129T232145Z_63ebdaa22aab]",
+      "version": "*",
+      "integrity": "sha512-V0I8HkSzEfzt4fHqVcU5xdCOF+X+lWvPSkqGx56Y7jPRhmEWwY0CjMTaYfFhYeRAHYUGS4cUeMyi3ycssGNt4w==",
+      "published_at": "2026-11-29T21:19:28.829000+00:00",
+      "scanned_at": "2026-11-29T23:23:04.128338+00:00",
+      "scan_source": "monitor",
+      "verdict": "suspicious",
+      "risk_score": 55,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff",
+        "layer2_triage_llm"
+      ],
+      "summary": "Salted SHA-256 commitment pending independent OSV/npm confirmation.",
+      "finding_id": "20261129T232145Z_63ebdaa22aab"
+    },
     {
       "ecosystem": "npm",
       "name": "@opengeni/runtime",
@@ -24426,32 +24454,36 @@
       ],
       "summary": "Clean static AST, metadata, and advisory check.",
       "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@team-antioch/sc2-adjutant-style-antioch",
-      "version": "0.3.0",
-      "integrity": "sha512-9iEe3HO5Xaa1wckSU+cuVaQDQ+3S8WETy92XdyNSKdS9LADsn56gl4XfvtiK/PsjsSpqaRnyeuRJoqaPPNoiAQ==",
-      "published_at": "2026-11-29T20:27:27.513000+00:00",
-      "scanned_at": "2026-11-29T22:27:19.601962+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 0,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
     }
   ],
   "logs": [
     {
+      "ts_utc": "2026-11-29T23:23:15.046864+00:00",
+      "level": "warning",
+      "message": "FLAGGED SUSPICIOUS @phren/cli@0.4.4 (risk=70) -> commit=48068e779bb2... ots=pending",
+      "finding_id": "20261129T232310Z_2bba6b7ec834",
+      "package": "@phren/cli@0.4.4",
+      "verdict": "suspicious",
+      "risk_score": 70,
+      "ots_status": "pending"
+    },
+    {
+      "ts_utc": "2026-11-29T23:23:04.125773+00:00",
+      "level": "info",
+      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (3 file(s)).",
+      "repo": "ahmedharib/cli-guard-ledger",
+      "uploaded": [
+        "ledger.jsonl",
+        "ots/20261129T232145Z_63ebdaa22aab.ots",
+        "public_snapshot.json"
+      ]
+    },
+    {
       "ts_utc": "2026-11-29T23:21:54.845139+00:00",
       "level": "warning",
-      "message": "FLAGGED SUSPICIOUS angular-ecosistema-unp@1.0.0 (risk=55) -> commit=bd0ba429ad59... ots=pending",
+      "message": "FLAGGED SUSPICIOUS [redacted:20261129T232145Z_63ebdaa22aab] (risk=55) -> commit=bd0ba429ad59... ots=pending",
       "finding_id": "20261129T232145Z_63ebdaa22aab",
-      "package": "angular-ecosistema-unp@1.0.0",
+      "package": "[redacted:20261129T232145Z_63ebdaa22aab]",
       "verdict": "suspicious",
       "risk_score": 55,
       "ots_status": "pending"
@@ -25836,21 +25868,6 @@
         "ots/20261129T202543Z_0cc6d94caeca.ots",
         "public_snapshot.json"
       ]
-    },
-    {
-      "ts_utc": "2026-11-29T20:25:50.341743+00:00",
-      "level": "warning",
-      "message": "FLAGGED SUSPICIOUS kiosko-plugin-share@0.1.0 (risk=65) -> commit=230f8e1842b2... ots=pending",
-      "finding_id": "20261129T202543Z_0cc6d94caeca",
-      "package": "kiosko-plugin-share@0.1.0",
-      "verdict": "suspicious",
-      "risk_score": 65,
-      "ots_status": "pending"
-    },
-    {
-      "ts_utc": "2026-11-29T20:25:25.579407+00:00",
-      "level": "info",
-      "message": "[dim]Skipped @intlayer/docs@9.9.3-canary.1: Tarball exceeds max file count (5000).[/dim]"
     }
   ]
 }
