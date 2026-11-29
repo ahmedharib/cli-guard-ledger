@@ -4,18 +4,18 @@
   "repo_url": "",
   "public_api_url": "https://cli-guard.onrender.com",
   "ledger_repo": "ahmedharib/cli-guard-ledger",
-  "generated_at_utc": "2026-11-29T18:34:31.486592+00:00",
+  "generated_at_utc": "2026-11-29T18:35:22.337783+00:00",
   "provider": "meta",
   "model": "muse-spark-1.2",
   "last_seq": "148461409",
   "metrics": {
-    "total_scanned": 857,
+    "total_scanned": 858,
     "malicious": 3,
-    "suspicious": 33,
+    "suspicious": 34,
     "benign": 821,
-    "ledger_commitments": 37,
+    "ledger_commitments": 38,
     "ots_confirmed": 18,
-    "ots_pending": 19,
+    "ots_pending": 20,
     "ots_errors": 0
   },
   "findings": [
@@ -18070,6 +18070,16 @@
   ],
   "ledger": [
     {
+      "finding_id": "20261129T183503Z_1a96a58b3c8a",
+      "commitment_sha256": "0d75cd4869ac65e736049d069f2752a2836a24ddbf0184f5b42d502cd83b4929",
+      "detected_at_utc": "2026-11-29T18:35:03.238808+00:00",
+      "verdict": "suspicious",
+      "risk_score": 80,
+      "ots_file": "20261129T183503Z_1a96a58b3c8a.ots",
+      "ots_status": "pending",
+      "status": "committed"
+    },
+    {
       "finding_id": "20261129T183412Z_406c7bfc16d5",
       "commitment_sha256": "b7c1811a81b3eaa38f1a352278ab3f915916528a5f522d686961240541113409",
       "detected_at_utc": "2026-11-29T18:34:12.617312+00:00",
@@ -18495,6 +18505,24 @@
     }
   ],
   "scanned_packages": [
+    {
+      "ecosystem": "npm",
+      "name": "[redacted:20261129T183412Z_406c7bfc16d5]",
+      "version": "*",
+      "integrity": "sha512-EbwxpsJlqgmn8gI2KY/oAhzDD1NXkGlLF0/alIpYM7as/SG7H/z0PY4e0TEowZ5hHyF6sz+J2bXmcCyvqeSezw==",
+      "published_at": "2026-11-29T16:32:07.981000+00:00",
+      "scanned_at": "2026-11-29T18:34:54.851684+00:00",
+      "scan_source": "monitor",
+      "verdict": "suspicious",
+      "risk_score": 70,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff",
+        "layer2_triage_llm"
+      ],
+      "summary": "Salted SHA-256 commitment pending independent OSV/npm confirmation.",
+      "finding_id": "20261129T183412Z_406c7bfc16d5"
+    },
     {
       "ecosystem": "npm",
       "name": "@frigear-nu/auth",
@@ -23315,32 +23343,36 @@
       ],
       "summary": "Clean static AST, metadata, and advisory check.",
       "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@pixerate/schemas",
-      "version": "2.11.0",
-      "integrity": "sha512-CatKd4+A9VX5kMbHmWWWP84cHiERN+FbLPaci4Awdl+DMPQ/VMwrK2FRVsnnSdf9w5pFbQ7IFGON/csNUXTOYA==",
-      "published_at": "2026-11-29T16:21:07.773000+00:00",
-      "scanned_at": "2026-11-29T17:51:04.396212+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 5,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
     }
   ],
   "logs": [
     {
+      "ts_utc": "2026-11-29T18:35:10.078162+00:00",
+      "level": "warning",
+      "message": "FLAGGED SUSPICIOUS harness-everything@1.4.0 (risk=80) -> commit=0d75cd4869ac... ots=pending",
+      "finding_id": "20261129T183503Z_1a96a58b3c8a",
+      "package": "harness-everything@1.4.0",
+      "verdict": "suspicious",
+      "risk_score": 80,
+      "ots_status": "pending"
+    },
+    {
+      "ts_utc": "2026-11-29T18:34:54.711787+00:00",
+      "level": "info",
+      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (3 file(s)).",
+      "repo": "ahmedharib/cli-guard-ledger",
+      "uploaded": [
+        "ledger.jsonl",
+        "ots/20261129T183412Z_406c7bfc16d5.ots",
+        "public_snapshot.json"
+      ]
+    },
+    {
       "ts_utc": "2026-11-29T18:34:19.876786+00:00",
       "level": "warning",
-      "message": "FLAGGED SUSPICIOUS @shibanet0/datamitsu-config@0.0.0-unstable.20261129.1846f94 (risk=70) -> commit=b7c1811a81b3... ots=pending",
+      "message": "FLAGGED SUSPICIOUS [redacted:20261129T183412Z_406c7bfc16d5] (risk=70) -> commit=b7c1811a81b3... ots=pending",
       "finding_id": "20261129T183412Z_406c7bfc16d5",
-      "package": "@shibanet0/datamitsu-config@0.0.0-unstable.20261129.1846f94",
+      "package": "[redacted:20261129T183412Z_406c7bfc16d5]",
       "verdict": "suspicious",
       "risk_score": 70,
       "ots_status": "pending"
