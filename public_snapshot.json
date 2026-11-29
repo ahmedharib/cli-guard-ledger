@@ -4,18 +4,18 @@
   "repo_url": "",
   "public_api_url": "https://cli-guard.onrender.com",
   "ledger_repo": "ahmedharib/cli-guard-ledger",
-  "generated_at_utc": "2026-11-29T22:36:13.272818+00:00",
+  "generated_at_utc": "2026-11-29T22:36:56.508034+00:00",
   "provider": "meta",
   "model": "muse-spark-1.2",
   "last_seq": "148489445",
   "metrics": {
-    "total_scanned": 2428,
+    "total_scanned": 2429,
     "malicious": 5,
-    "suspicious": 103,
+    "suspicious": 104,
     "benign": 2320,
-    "ledger_commitments": 109,
+    "ledger_commitments": 110,
     "ots_confirmed": 62,
-    "ots_pending": 47,
+    "ots_pending": 48,
     "ots_errors": 0
   },
   "findings": [
@@ -18070,6 +18070,16 @@
   ],
   "ledger": [
     {
+      "finding_id": "20261129T223648Z_96ad854812c3",
+      "commitment_sha256": "7d0e7b55915ec9c97f554b24df30e2cb269fc0f7a573a4de920498986215a2a1",
+      "detected_at_utc": "2026-11-29T22:36:48.733918+00:00",
+      "verdict": "suspicious",
+      "risk_score": 70,
+      "ots_file": "20261129T223648Z_96ad854812c3.ots",
+      "ots_status": "pending",
+      "status": "committed"
+    },
+    {
       "finding_id": "20261129T223550Z_73797733b0c0",
       "commitment_sha256": "a21cc7847aafccaf204665f7e12eb8bfa271826ea56f5912673563b4b112825b",
       "detected_at_utc": "2026-11-29T22:35:50.116428+00:00",
@@ -19350,6 +19360,24 @@
     }
   ],
   "scanned_packages": [
+    {
+      "ecosystem": "npm",
+      "name": "[redacted:20261129T223550Z_73797733b0c0]",
+      "version": "*",
+      "integrity": "sha512-B9iZFmyGhvZqGTV/17UFc591Kmkw85ZLBEhbtOJWT53Bg3hNJisONwDC5LaFYjJVF2U1kUCjhXmilknpLzSY2Q==",
+      "published_at": "2026-11-29T20:32:28.599000+00:00",
+      "scanned_at": "2026-11-29T22:36:48.691062+00:00",
+      "scan_source": "monitor",
+      "verdict": "suspicious",
+      "risk_score": 65,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff",
+        "layer2_triage_llm"
+      ],
+      "summary": "Salted SHA-256 commitment pending independent OSV/npm confirmation.",
+      "finding_id": "20261129T223550Z_73797733b0c0"
+    },
     {
       "ecosystem": "npm",
       "name": "@morfira-dev/wysiwyg-plugins",
@@ -24254,32 +24282,36 @@
       ],
       "summary": "Clean static AST, metadata, and advisory check.",
       "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@aiti-ai/aiti-debug-inject",
-      "version": "0.3.14",
-      "integrity": "sha512-OrCkP6Z2pYUpypVkY5WVFQCZj8PPbTbaLk1RdfrRr8nUO7DiU+iwvoAnt0DmPU3AadDJw4D++2WINJzUfsUbjA==",
-      "published_at": "2026-11-29T19:46:18.641000+00:00",
-      "scanned_at": "2026-11-29T21:46:20.309449+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 0,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
     }
   ],
   "logs": [
     {
+      "ts_utc": "2026-11-29T22:36:52.755807+00:00",
+      "level": "warning",
+      "message": "FLAGGED SUSPICIOUS @jean-is/render@0.31.0-r2a48fdaa19c9 (risk=70) -> commit=7d0e7b55915e... ots=pending",
+      "finding_id": "20261129T223648Z_96ad854812c3",
+      "package": "@jean-is/render@0.31.0-r2a48fdaa19c9",
+      "verdict": "suspicious",
+      "risk_score": 70,
+      "ots_status": "pending"
+    },
+    {
+      "ts_utc": "2026-11-29T22:36:48.689874+00:00",
+      "level": "info",
+      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (3 file(s)).",
+      "repo": "ahmedharib/cli-guard-ledger",
+      "uploaded": [
+        "ledger.jsonl",
+        "ots/20261129T223550Z_73797733b0c0.ots",
+        "public_snapshot.json"
+      ]
+    },
+    {
       "ts_utc": "2026-11-29T22:35:56.663558+00:00",
       "level": "warning",
-      "message": "FLAGGED SUSPICIOUS @stacksjs/defaults@0.75.730 (risk=65) -> commit=a21cc7847aaf... ots=pending",
+      "message": "FLAGGED SUSPICIOUS [redacted:20261129T223550Z_73797733b0c0] (risk=65) -> commit=a21cc7847aaf... ots=pending",
       "finding_id": "20261129T223550Z_73797733b0c0",
-      "package": "@stacksjs/defaults@0.75.730",
+      "package": "[redacted:20261129T223550Z_73797733b0c0]",
       "verdict": "suspicious",
       "risk_score": 65,
       "ots_status": "pending"
@@ -25650,27 +25682,6 @@
       "ts_utc": "2026-11-29T19:44:24.540987+00:00",
       "level": "info",
       "message": "[dim]Skipped @ekgf/grapharch-linux-arm64@0.2.41: Tarball exceeds max download size (52428800 bytes).[/dim]"
-    },
-    {
-      "ts_utc": "2026-11-29T19:41:27.903946+00:00",
-      "level": "info",
-      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (3 file(s)).",
-      "repo": "ahmedharib/cli-guard-ledger",
-      "uploaded": [
-        "ledger.jsonl",
-        "ots/20261129T194053Z_fa4f99f01c7b.ots",
-        "public_snapshot.json"
-      ]
-    },
-    {
-      "ts_utc": "2026-11-29T19:40:58.498853+00:00",
-      "level": "warning",
-      "message": "FLAGGED SUSPICIOUS @mindstone/mcp-server-nano-banana@0.7.0 (risk=90) -> commit=e978d528411c... ots=pending",
-      "finding_id": "20261129T194053Z_fa4f99f01c7b",
-      "package": "@mindstone/mcp-server-nano-banana@0.7.0",
-      "verdict": "suspicious",
-      "risk_score": 90,
-      "ots_status": "pending"
     }
   ]
 }
