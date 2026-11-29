@@ -4,14 +4,14 @@
   "repo_url": "",
   "public_api_url": "https://cli-guard.onrender.com",
   "ledger_repo": "ahmedharib/cli-guard-ledger",
-  "generated_at_utc": "2026-11-29T20:31:18.574989+00:00",
+  "generated_at_utc": "2026-11-29T20:33:49.219453+00:00",
   "provider": "meta",
   "model": "muse-spark-1.2",
-  "last_seq": "148474902",
+  "last_seq": "148475063",
   "metrics": {
-    "total_scanned": 1760,
+    "total_scanned": 1761,
     "malicious": 5,
-    "suspicious": 64,
+    "suspicious": 65,
     "benign": 1691,
     "ledger_commitments": 70,
     "ots_confirmed": 27,
@@ -18854,6 +18854,24 @@
   "scanned_packages": [
     {
       "ecosystem": "npm",
+      "name": "[redacted:20261129T203110Z_640b083e2ce2]",
+      "version": "*",
+      "integrity": "sha512-Kkbo7mMxxLQwB50OH8m4rOwqkzsCKGtxfnlLKAQg7PdSE57G28oks9LJ2V9W/aQ3psewqA4yFqjFeyifgELISA==",
+      "published_at": "2026-11-29T18:26:55.178000+00:00",
+      "scanned_at": "2026-11-29T20:31:43.596239+00:00",
+      "scan_source": "monitor",
+      "verdict": "suspicious",
+      "risk_score": 75,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff",
+        "layer2_triage_llm"
+      ],
+      "summary": "Salted SHA-256 commitment pending independent OSV/npm confirmation.",
+      "finding_id": "20261129T203110Z_640b083e2ce2"
+    },
+    {
+      "ecosystem": "npm",
       "name": "[redacted:20261129T202946Z_4404b90ad86f]",
       "version": "*",
       "integrity": "sha512-QJA1I61py9kaBTozhkk6lIAPqXk1qdUZ5tz/zu/wMIppibjO98nwGzK/UpITZ9G41Noaql1CGl2/ME/jKVZL1w==",
@@ -23862,32 +23880,33 @@
       ],
       "summary": "Clean static AST, metadata, and advisory check.",
       "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@ac-kit/format-svg",
-      "version": "0.1.4",
-      "integrity": "sha512-JVm1OGrelW2dBsZ93XwxxRZHuJZvFqWAX031f+KxauzWgg1oGEK7BGUSYVhimnrDreKfjU5V59rvZtu3pX4jJw==",
-      "published_at": "2026-11-29T17:52:52.414000+00:00",
-      "scanned_at": "2026-11-29T19:52:54.833940+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 0,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
     }
   ],
   "logs": [
     {
+      "ts_utc": "2026-11-29T20:33:46.802671+00:00",
+      "level": "info",
+      "message": "[green]Auto OTS upgrade:[/green] 27/70 proof(s) confirmed in Bitcoin.",
+      "confirmed": 27,
+      "total": 70
+    },
+    {
+      "ts_utc": "2026-11-29T20:31:43.592465+00:00",
+      "level": "info",
+      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (3 file(s)).",
+      "repo": "ahmedharib/cli-guard-ledger",
+      "uploaded": [
+        "ledger.jsonl",
+        "ots/20261129T203110Z_640b083e2ce2.ots",
+        "public_snapshot.json"
+      ]
+    },
+    {
       "ts_utc": "2026-11-29T20:31:16.381047+00:00",
       "level": "warning",
-      "message": "FLAGGED SUSPICIOUS @rr0/ufoathome@0.205.0 (risk=75) -> commit=3a2099e24c1d... ots=pending",
+      "message": "FLAGGED SUSPICIOUS [redacted:20261129T203110Z_640b083e2ce2] (risk=75) -> commit=3a2099e24c1d... ots=pending",
       "finding_id": "20261129T203110Z_640b083e2ce2",
-      "package": "@rr0/ufoathome@0.205.0",
+      "package": "[redacted:20261129T203110Z_640b083e2ce2]",
       "verdict": "suspicious",
       "risk_score": 75,
       "ots_status": "pending"
@@ -25204,21 +25223,6 @@
         "ots/20261129T174428Z_0ce176ff0616.ots",
         "public_snapshot.json"
       ]
-    },
-    {
-      "ts_utc": "2026-11-29T17:44:36.837823+00:00",
-      "level": "warning",
-      "message": "FLAGGED SUSPICIOUS @creaditor/web-starterkit@1.0.71 (risk=70) -> commit=dab3226bfe1b... ots=pending",
-      "finding_id": "20261129T174428Z_0ce176ff0616",
-      "package": "@creaditor/web-starterkit@1.0.71",
-      "verdict": "suspicious",
-      "risk_score": 70,
-      "ots_status": "pending"
-    },
-    {
-      "ts_utc": "2026-11-29T17:44:07.560775+00:00",
-      "level": "info",
-      "message": "[dim]Skipped @ampcode/cli-darwin-x64@0.0.1795968032-gdb44de: Tarball exceeds max uncompressed size (104857600 bytes).[/dim]"
     }
   ]
 }
