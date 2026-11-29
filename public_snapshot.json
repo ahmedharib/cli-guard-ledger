@@ -4,18 +4,18 @@
   "repo_url": "",
   "public_api_url": "https://cli-guard.onrender.com",
   "ledger_repo": "ahmedharib/cli-guard-ledger",
-  "generated_at_utc": "2026-11-29T18:24:52.686743+00:00",
+  "generated_at_utc": "2026-11-29T18:26:46.414757+00:00",
   "provider": "meta",
   "model": "muse-spark-1.2",
-  "last_seq": "148460646",
+  "last_seq": "148460808",
   "metrics": {
-    "total_scanned": 827,
+    "total_scanned": 828,
     "malicious": 3,
-    "suspicious": 31,
+    "suspicious": 32,
     "benign": 793,
     "ledger_commitments": 35,
-    "ots_confirmed": 15,
-    "ots_pending": 20,
+    "ots_confirmed": 18,
+    "ots_pending": 17,
     "ots_errors": 0
   },
   "findings": [
@@ -18246,8 +18246,11 @@
       "verdict": "suspicious",
       "risk_score": 95,
       "ots_file": "20261129T172328Z_a50c3e0cfab5.ots",
-      "ots_status": "pending",
-      "status": "committed"
+      "ots_status": "confirmed",
+      "status": "committed",
+      "bitcoin_block_height": 978099,
+      "bitcoin_block_time_utc": "2026-11-29T17:42:08+00:00",
+      "bitcoin_merkle_verified": true
     },
     {
       "finding_id": "20261129T171830Z_792b3767706b",
@@ -18256,8 +18259,11 @@
       "verdict": "suspicious",
       "risk_score": 45,
       "ots_file": "20261129T171830Z_792b3767706b.ots",
-      "ots_status": "pending",
-      "status": "committed"
+      "ots_status": "confirmed",
+      "status": "committed",
+      "bitcoin_block_height": 978099,
+      "bitcoin_block_time_utc": "2026-11-29T17:42:08+00:00",
+      "bitcoin_merkle_verified": true
     },
     {
       "finding_id": "20261129T171507Z_cf568400351f",
@@ -18266,8 +18272,11 @@
       "verdict": "suspicious",
       "risk_score": 50,
       "ots_file": "20261129T171507Z_cf568400351f.ots",
-      "ots_status": "pending",
-      "status": "committed"
+      "ots_status": "confirmed",
+      "status": "committed",
+      "bitcoin_block_height": 978098,
+      "bitcoin_block_time_utc": "2026-11-29T17:37:55+00:00",
+      "bitcoin_merkle_verified": true
     },
     {
       "finding_id": "20261129T171352Z_44d48cf2d06b",
@@ -18466,6 +18475,24 @@
     }
   ],
   "scanned_packages": [
+    {
+      "ecosystem": "npm",
+      "name": "[redacted:20261129T182443Z_6ade4e85044e]",
+      "version": "*",
+      "integrity": "sha512-tJzjynDpvrJiPqcrY/ac/vUn+yQhL/Cbh356TQ+r0GUpORnqSthWrS4NS0Bv5PMX96IqZ4Zz7r81U8Q48wdlsA==",
+      "published_at": "2026-11-29T16:28:13.576000+00:00",
+      "scanned_at": "2026-11-29T18:25:12.061763+00:00",
+      "scan_source": "monitor",
+      "verdict": "suspicious",
+      "risk_score": 50,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff",
+        "layer2_triage_llm"
+      ],
+      "summary": "Salted SHA-256 commitment pending independent OSV/npm confirmation.",
+      "finding_id": "20261129T182443Z_6ade4e85044e"
+    },
     {
       "ecosystem": "npm",
       "name": "@bitefoundry/outlook-linux-x64",
@@ -23318,32 +23345,33 @@
       ],
       "summary": "Clean static AST, metadata, and advisory check.",
       "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@culpritsql/devtools",
-      "version": "0.6.22",
-      "integrity": "sha512-JaWkS0rVYsh42hFcaYb/vVzp+dEAft7ggmCctmTqg5Uq/8LpZv4fp28IsHfHNqt8v3gciH7IOmoBH6AtWDLeNQ==",
-      "published_at": "2026-11-29T16:20:10.721000+00:00",
-      "scanned_at": "2026-11-29T17:50:01.127741+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 0,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
     }
   ],
   "logs": [
     {
+      "ts_utc": "2026-11-29T18:26:44.531349+00:00",
+      "level": "info",
+      "message": "[green]Auto OTS upgrade:[/green] 18/35 proof(s) confirmed in Bitcoin.",
+      "confirmed": 18,
+      "total": 35
+    },
+    {
+      "ts_utc": "2026-11-29T18:25:12.058980+00:00",
+      "level": "info",
+      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (3 file(s)).",
+      "repo": "ahmedharib/cli-guard-ledger",
+      "uploaded": [
+        "ledger.jsonl",
+        "ots/20261129T182443Z_6ade4e85044e.ots",
+        "public_snapshot.json"
+      ]
+    },
+    {
       "ts_utc": "2026-11-29T18:24:50.194628+00:00",
       "level": "warning",
-      "message": "FLAGGED SUSPICIOUS @sirenodeck/sirenodeck@0.5.0 (risk=50) -> commit=d1361bdbc224... ots=pending",
+      "message": "FLAGGED SUSPICIOUS [redacted:20261129T182443Z_6ade4e85044e] (risk=50) -> commit=d1361bdbc224... ots=pending",
       "finding_id": "20261129T182443Z_6ade4e85044e",
-      "package": "@sirenodeck/sirenodeck@0.5.0",
+      "package": "[redacted:20261129T182443Z_6ade4e85044e]",
       "verdict": "suspicious",
       "risk_score": 50,
       "ots_status": "pending"
