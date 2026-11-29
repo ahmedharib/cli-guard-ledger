@@ -4,18 +4,18 @@
   "repo_url": "",
   "public_api_url": "https://cli-guard.onrender.com",
   "ledger_repo": "ahmedharib/cli-guard-ledger",
-  "generated_at_utc": "2026-11-29T16:30:13.619674+00:00",
+  "generated_at_utc": "2026-11-29T16:30:36.602755+00:00",
   "provider": "meta",
   "model": "muse-spark-1.2",
   "last_seq": "148458610",
   "metrics": {
-    "total_scanned": 158,
+    "total_scanned": 160,
     "malicious": 1,
-    "suspicious": 7,
-    "benign": 150,
-    "ledger_commitments": 9,
+    "suspicious": 8,
+    "benign": 151,
+    "ledger_commitments": 10,
     "ots_confirmed": 4,
-    "ots_pending": 5,
+    "ots_pending": 6,
     "ots_errors": 0
   },
   "findings": [
@@ -18070,6 +18070,16 @@
   ],
   "ledger": [
     {
+      "finding_id": "20261129T163028Z_f89db2b82e9c",
+      "commitment_sha256": "4c9b8689ca9d576cddabacadbfc5ac214fdbec83e842f8dc6608af96fa643100",
+      "detected_at_utc": "2026-11-29T16:30:28.259114+00:00",
+      "verdict": "suspicious",
+      "risk_score": 70,
+      "ots_file": "20261129T163028Z_f89db2b82e9c.ots",
+      "ots_status": "pending",
+      "status": "committed"
+    },
+    {
       "finding_id": "20261129T163000Z_abfc9ffd3dd1",
       "commitment_sha256": "c4887ccbff74516b5a449a0306b9d26993528769c51a9a488eae3cf8280d802b",
       "detected_at_utc": "2026-11-29T16:30:00.444876+00:00",
@@ -18173,6 +18183,41 @@
     }
   ],
   "scanned_packages": [
+    {
+      "ecosystem": "npm",
+      "name": "@vectoriox/iox-ui",
+      "version": "5.202.0",
+      "integrity": "sha512-kk0r4i8eP4807sHPRNiA0Mpqs/wThO2P/m1czeupU4IUdGGWl7n3lWC6HmWZonuiUEwd2Nvd0+TJK3e58E2SFw==",
+      "published_at": "2026-11-29T14:20:26.351000+00:00",
+      "scanned_at": "2026-11-29T16:30:25.803700+00:00",
+      "scan_source": "monitor",
+      "verdict": "benign",
+      "risk_score": 0,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff"
+      ],
+      "summary": "Clean static AST, metadata, and advisory check.",
+      "finding_id": ""
+    },
+    {
+      "ecosystem": "npm",
+      "name": "[redacted:20261129T163000Z_abfc9ffd3dd1]",
+      "version": "*",
+      "integrity": "sha512-wAo5zFCYmgMUUXl/ylcTOE+PJN0WZeT+Qxc91O+rVgtVqDLZ+snXHC7WC6ZGBN3f/qp80/lTJJ7Iz387W6791w==",
+      "published_at": "2026-11-29T16:08:22.676000+00:00",
+      "scanned_at": "2026-11-29T16:30:25.771856+00:00",
+      "scan_source": "monitor",
+      "verdict": "suspicious",
+      "risk_score": 50,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff",
+        "layer2_triage_llm"
+      ],
+      "summary": "Salted SHA-256 commitment pending independent OSV/npm confirmation.",
+      "finding_id": "20261129T163000Z_abfc9ffd3dd1"
+    },
     {
       "ecosystem": "npm",
       "name": "[redacted:20261129T162825Z_9b88e22a05bb]",
@@ -20871,11 +20916,32 @@
   ],
   "logs": [
     {
+      "ts_utc": "2026-11-29T16:30:34.616566+00:00",
+      "level": "warning",
+      "message": "FLAGGED SUSPICIOUS @lucasacoutinho/lbot@0.2.3 (risk=70) -> commit=4c9b8689ca9d... ots=pending",
+      "finding_id": "20261129T163028Z_f89db2b82e9c",
+      "package": "@lucasacoutinho/lbot@0.2.3",
+      "verdict": "suspicious",
+      "risk_score": 70,
+      "ots_status": "pending"
+    },
+    {
+      "ts_utc": "2026-11-29T16:30:25.769138+00:00",
+      "level": "info",
+      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (3 file(s)).",
+      "repo": "ahmedharib/cli-guard-ledger",
+      "uploaded": [
+        "ledger.jsonl",
+        "ots/20261129T163000Z_abfc9ffd3dd1.ots",
+        "public_snapshot.json"
+      ]
+    },
+    {
       "ts_utc": "2026-11-29T16:30:09.015223+00:00",
       "level": "warning",
-      "message": "FLAGGED SUSPICIOUS @inkandswitch/patchwork-pkg-base@0.0.192 (risk=50) -> commit=c4887ccbff74... ots=pending",
+      "message": "FLAGGED SUSPICIOUS [redacted:20261129T163000Z_abfc9ffd3dd1] (risk=50) -> commit=c4887ccbff74... ots=pending",
       "finding_id": "20261129T163000Z_abfc9ffd3dd1",
-      "package": "@inkandswitch/patchwork-pkg-base@0.0.192",
+      "package": "[redacted:20261129T163000Z_abfc9ffd3dd1]",
       "verdict": "suspicious",
       "risk_score": 50,
       "ots_status": "pending"
