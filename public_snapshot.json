@@ -4,14 +4,14 @@
   "repo_url": "",
   "public_api_url": "https://cli-guard.onrender.com",
   "ledger_repo": "ahmedharib/cli-guard-ledger",
-  "generated_at_utc": "2026-11-29T21:01:44.734800+00:00",
+  "generated_at_utc": "2026-11-29T21:04:39.811817+00:00",
   "provider": "meta",
   "model": "muse-spark-1.2",
-  "last_seq": "148478699",
+  "last_seq": "148478879",
   "metrics": {
-    "total_scanned": 1903,
+    "total_scanned": 1904,
     "malicious": 5,
-    "suspicious": 72,
+    "suspicious": 73,
     "benign": 1826,
     "ledger_commitments": 78,
     "ots_confirmed": 27,
@@ -18934,6 +18934,23 @@
   "scanned_packages": [
     {
       "ecosystem": "npm",
+      "name": "[redacted:20261129T210137Z_9c58e066bc9f]",
+      "version": "*",
+      "integrity": "sha512-SaYdpoq8bxIzfawu73zhT40L52f88VdYEgfLa6mcXlz/T/+tk+E4m4KFVfe5jlXjfIOhiGa3SjcqnkUgPCVTmw==",
+      "published_at": "2026-11-29T19:00:43.025000+00:00",
+      "scanned_at": "2026-11-29T21:02:11.526046+00:00",
+      "scan_source": "monitor",
+      "verdict": "suspicious",
+      "risk_score": 40,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff"
+      ],
+      "summary": "Salted SHA-256 commitment pending independent OSV/npm confirmation.",
+      "finding_id": "20261129T210137Z_9c58e066bc9f"
+    },
+    {
+      "ecosystem": "npm",
       "name": "ankka",
       "version": "0.19.0",
       "integrity": "sha512-g6dxKyYg0Ou+x4SyabpYBY3v+cV+hT2aZag6b6h37EpFFHak7Oi2DiqKd2Ed47PtGDbNa6c6lrBm/US/OacVdg==",
@@ -23930,32 +23947,33 @@
       ],
       "summary": "Clean static AST, metadata, and advisory check.",
       "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@inf-monkeys-tech/monkeys-cli",
-      "version": "0.12.61",
-      "integrity": "sha512-t+PnpXcgGHbN0o9iDmvENIA9biPLVoXWA/UdBlWOrMezgIGNmT6zCpR/wOiYyMvPRy1nx14qh8fKGvj/vX0Fhg==",
-      "published_at": "2026-11-29T18:07:08.797000+00:00",
-      "scanned_at": "2026-11-29T20:07:55.957539+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 0,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
     }
   ],
   "logs": [
     {
+      "ts_utc": "2026-11-29T21:04:37.167423+00:00",
+      "level": "info",
+      "message": "[green]Auto OTS upgrade:[/green] 27/78 proof(s) confirmed in Bitcoin.",
+      "confirmed": 27,
+      "total": 78
+    },
+    {
+      "ts_utc": "2026-11-29T21:02:11.522081+00:00",
+      "level": "info",
+      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (3 file(s)).",
+      "repo": "ahmedharib/cli-guard-ledger",
+      "uploaded": [
+        "ledger.jsonl",
+        "ots/20261129T210137Z_9c58e066bc9f.ots",
+        "public_snapshot.json"
+      ]
+    },
+    {
       "ts_utc": "2026-11-29T21:01:42.267453+00:00",
       "level": "warning",
-      "message": "FLAGGED SUSPICIOUS @nice2dev/i18n@1.4.61 (risk=40) -> commit=38a5377315fb... ots=pending",
+      "message": "FLAGGED SUSPICIOUS [redacted:20261129T210137Z_9c58e066bc9f] (risk=40) -> commit=38a5377315fb... ots=pending",
       "finding_id": "20261129T210137Z_9c58e066bc9f",
-      "package": "@nice2dev/i18n@1.4.61",
+      "package": "[redacted:20261129T210137Z_9c58e066bc9f]",
       "verdict": "suspicious",
       "risk_score": 40,
       "ots_status": "pending"
@@ -25281,27 +25299,6 @@
       "uploaded": [
         "ledger.jsonl",
         "ots/20261129T180353Z_fca90919965c.ots",
-        "public_snapshot.json"
-      ]
-    },
-    {
-      "ts_utc": "2026-11-29T18:03:59.805156+00:00",
-      "level": "alert",
-      "message": "FLAGGED MALICIOUS @alfadocs/ui-kit@1.159.1 (risk=80) -> commit=9d741b343352... ots=pending",
-      "finding_id": "20261129T180353Z_fca90919965c",
-      "package": "@alfadocs/ui-kit@1.159.1",
-      "verdict": "malicious",
-      "risk_score": 80,
-      "ots_status": "pending"
-    },
-    {
-      "ts_utc": "2026-11-29T18:00:46.175506+00:00",
-      "level": "info",
-      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (3 file(s)).",
-      "repo": "ahmedharib/cli-guard-ledger",
-      "uploaded": [
-        "ledger.jsonl",
-        "ots/20261129T180014Z_2abbc6bd52df.ots",
         "public_snapshot.json"
       ]
     }
