@@ -4,18 +4,18 @@
   "repo_url": "",
   "public_api_url": "https://cli-guard.onrender.com",
   "ledger_repo": "ahmedharib/cli-guard-ledger",
-  "generated_at_utc": "2026-11-29T21:11:54.431951+00:00",
+  "generated_at_utc": "2026-11-29T21:12:32.143298+00:00",
   "provider": "meta",
   "model": "muse-spark-1.2",
   "last_seq": "148480059",
   "metrics": {
-    "total_scanned": 1970,
+    "total_scanned": 1972,
     "malicious": 5,
-    "suspicious": 77,
-    "benign": 1888,
-    "ledger_commitments": 83,
+    "suspicious": 78,
+    "benign": 1889,
+    "ledger_commitments": 84,
     "ots_confirmed": 27,
-    "ots_pending": 56,
+    "ots_pending": 57,
     "ots_errors": 0
   },
   "findings": [
@@ -18070,6 +18070,16 @@
   ],
   "ledger": [
     {
+      "finding_id": "20261129T211225Z_52598f7631e8",
+      "commitment_sha256": "37f5998ccdb0432e1a2f045556162946b5230fd772dd6b9ef3b6b5d041d79676",
+      "detected_at_utc": "2026-11-29T21:12:25.253441+00:00",
+      "verdict": "suspicious",
+      "risk_score": 75,
+      "ots_file": "20261129T211225Z_52598f7631e8.ots",
+      "ots_status": "pending",
+      "status": "committed"
+    },
+    {
       "finding_id": "20261129T211143Z_91d7a72ea3e4",
       "commitment_sha256": "3888eaf93265cb7c1ad67644747c61d6d0ad8cf73fb6cd6087aab44d2af3d568",
       "detected_at_utc": "2026-11-29T21:11:43.296872+00:00",
@@ -18982,6 +18992,41 @@
     }
   ],
   "scanned_packages": [
+    {
+      "ecosystem": "npm",
+      "name": "@unswornjs/sdk",
+      "version": "0.12.1",
+      "integrity": "sha512-XY6fzJth2whrRzRaF+8WWQKqT5+EKX3vxAAGPDEUdGHdYc1qINUb/xBi3UiJE3LBgKlUeL8elFYvmZHWFWpxZA==",
+      "published_at": "2026-11-29T19:12:00.173000+00:00",
+      "scanned_at": "2026-11-29T21:12:25.200222+00:00",
+      "scan_source": "monitor",
+      "verdict": "benign",
+      "risk_score": 10,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff"
+      ],
+      "summary": "Clean static AST, metadata, and advisory check.",
+      "finding_id": ""
+    },
+    {
+      "ecosystem": "npm",
+      "name": "[redacted:20261129T211143Z_91d7a72ea3e4]",
+      "version": "*",
+      "integrity": "sha512-kbDFWvp3ly37GAUO2QwB9NsBo98ZzmOnX8BbOH9M9OlO0qtCAoPnJA5PVqxHnl0pc5krSTd6VrTdDiA5q53Z6w==",
+      "published_at": "2026-11-29T19:11:40.379000+00:00",
+      "scanned_at": "2026-11-29T21:12:25.147607+00:00",
+      "scan_source": "monitor",
+      "verdict": "suspicious",
+      "risk_score": 100,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff",
+        "layer2_triage_llm"
+      ],
+      "summary": "Salted SHA-256 commitment pending independent OSV/npm confirmation.",
+      "finding_id": "20261129T211143Z_91d7a72ea3e4"
+    },
     {
       "ecosystem": "npm",
       "name": "@the-librarian/cli",
@@ -23894,83 +23939,46 @@
       ],
       "summary": "Clean static AST, metadata, and advisory check.",
       "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@intlayer/babel",
-      "version": "9.9.3-canary.1",
-      "integrity": "sha512-h4eI1EPlFt/hdCtYDnB8TsFdKYmr5x81ns8+zuPV/nwfJeKkKTPJ0U+EPh1LP0ULy8hAsTuCWt9Ljdx8LPWkEQ==",
-      "published_at": "2026-11-29T18:20:02.505000+00:00",
-      "scanned_at": "2026-11-29T20:20:00.070962+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 0,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@intlayer/i18next",
-      "version": "9.9.3-canary.1",
-      "integrity": "sha512-pXVBd8R6BBB8ioT2m3EVPpoqsELlo/ziLay9N7sCHeGRmWxzfJg8IwYIl4ahGYrGeJDn2wUOMohw2sSO7WQpCQ==",
-      "published_at": "2026-11-29T18:20:11.238000+00:00",
-      "scanned_at": "2026-11-29T20:19:59.971950+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 0,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "dsh-multi-quota",
-      "version": "1.9.0",
-      "integrity": "sha512-/R3+gF2IE0WMcbzcmnKXG3SgGnTaxbOZczWzwyKK/rAfjzgJNcF7oGuPtF17oeuX29Z9m1dmDL2biAnP09JHKg==",
-      "published_at": "2026-11-29T18:20:07.929000+00:00",
-      "scanned_at": "2026-11-29T20:19:52.195334+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 25,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@pi-in-go/pig-darwin-x64",
-      "version": "0.9.0",
-      "integrity": "sha512-tzuN44li/1zRnbMZPP4P4xN3yPyUqSK/hZ+xAbuC6WrM0D/wd3UnCEDPm9SdnHU8pEnNZLiBeUWzFSceK9bceQ==",
-      "published_at": "2026-11-29T18:18:58.744000+00:00",
-      "scanned_at": "2026-11-29T20:19:47.763888+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 0,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
     }
   ],
   "logs": [
     {
+      "ts_utc": "2026-11-29T21:12:30.980124+00:00",
+      "level": "warning",
+      "message": "FLAGGED SUSPICIOUS @rockcarver/frodo-lib@5.0.0-61 (risk=75) -> commit=37f5998ccdb0... ots=pending",
+      "finding_id": "20261129T211225Z_52598f7631e8",
+      "package": "@rockcarver/frodo-lib@5.0.0-61",
+      "verdict": "suspicious",
+      "risk_score": 75,
+      "ots_status": "pending"
+    },
+    {
+      "ts_utc": "2026-11-29T21:12:25.231006+00:00",
+      "level": "info",
+      "message": "[dim]Skipped @brokkai/bifrost-win32-arm64@0.15.5: Tarball exceeds max download size (52428800 bytes).[/dim]"
+    },
+    {
+      "ts_utc": "2026-11-29T21:12:25.182575+00:00",
+      "level": "info",
+      "message": "[dim]Skipped @brokkai/bifrost-linux-x64-gnu@0.15.5: Tarball exceeds max download size (52428800 bytes).[/dim]"
+    },
+    {
+      "ts_utc": "2026-11-29T21:12:25.146684+00:00",
+      "level": "info",
+      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (3 file(s)).",
+      "repo": "ahmedharib/cli-guard-ledger",
+      "uploaded": [
+        "ledger.jsonl",
+        "ots/20261129T211143Z_91d7a72ea3e4.ots",
+        "public_snapshot.json"
+      ]
+    },
+    {
       "ts_utc": "2026-11-29T21:11:49.999729+00:00",
       "level": "warning",
-      "message": "FLAGGED SUSPICIOUS @ohos-ports/growthbook@2.6.0-beta.1 (risk=100) -> commit=3888eaf93265... ots=pending",
+      "message": "FLAGGED SUSPICIOUS [redacted:20261129T211143Z_91d7a72ea3e4] (risk=100) -> commit=3888eaf93265... ots=pending",
       "finding_id": "20261129T211143Z_91d7a72ea3e4",
-      "package": "@ohos-ports/growthbook@2.6.0-beta.1",
+      "package": "[redacted:20261129T211143Z_91d7a72ea3e4]",
       "verdict": "suspicious",
       "risk_score": 100,
       "ots_status": "pending"
@@ -25295,42 +25303,6 @@
         "ots/20261129T181929Z_da9750cc13c3.ots",
         "public_snapshot.json"
       ]
-    },
-    {
-      "ts_utc": "2026-11-29T18:19:34.821304+00:00",
-      "level": "warning",
-      "message": "FLAGGED SUSPICIOUS @matca/code@0.1.7 (risk=80) -> commit=85830392ce4d... ots=pending",
-      "finding_id": "20261129T181929Z_da9750cc13c3",
-      "package": "@matca/code@0.1.7",
-      "verdict": "suspicious",
-      "risk_score": 80,
-      "ots_status": "pending"
-    },
-    {
-      "ts_utc": "2026-11-29T18:17:46.186040+00:00",
-      "level": "info",
-      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (3 file(s)).",
-      "repo": "ahmedharib/cli-guard-ledger",
-      "uploaded": [
-        "ledger.jsonl",
-        "ots/20261129T181632Z_48ab6f1a0215.ots",
-        "public_snapshot.json"
-      ]
-    },
-    {
-      "ts_utc": "2026-11-29T18:16:59.720858+00:00",
-      "level": "warning",
-      "message": "FLAGGED SUSPICIOUS @bugb-technologies/bravos@1.28.1 (risk=50) -> commit=b8fb90cb411b... ots=pending",
-      "finding_id": "20261129T181632Z_48ab6f1a0215",
-      "package": "@bugb-technologies/bravos@1.28.1",
-      "verdict": "suspicious",
-      "risk_score": 50,
-      "ots_status": "pending"
-    },
-    {
-      "ts_utc": "2026-11-29T18:15:14.018555+00:00",
-      "level": "info",
-      "message": "[dim]Skipped @lumyne/ecom-macos-arm64@0.1.17: Tarball exceeds max download size (52428800 bytes).[/dim]"
     }
   ]
 }
