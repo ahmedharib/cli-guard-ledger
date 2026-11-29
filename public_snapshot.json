@@ -4,18 +4,18 @@
   "repo_url": "",
   "public_api_url": "https://cli-guard.onrender.com",
   "ledger_repo": "ahmedharib/cli-guard-ledger",
-  "generated_at_utc": "2026-11-29T19:07:23.747666+00:00",
+  "generated_at_utc": "2026-11-29T19:08:55.614604+00:00",
   "provider": "meta",
   "model": "muse-spark-1.2",
   "last_seq": "148464961",
   "metrics": {
-    "total_scanned": 1087,
+    "total_scanned": 1088,
     "malicious": 5,
-    "suspicious": 40,
+    "suspicious": 41,
     "benign": 1042,
-    "ledger_commitments": 46,
+    "ledger_commitments": 47,
     "ots_confirmed": 18,
-    "ots_pending": 28,
+    "ots_pending": 29,
     "ots_errors": 0
   },
   "findings": [
@@ -18070,6 +18070,16 @@
   ],
   "ledger": [
     {
+      "finding_id": "20261129T190846Z_bfde5a063f13",
+      "commitment_sha256": "5f47c98cfb58c14b86f788045b762f972ef37c3988ddde25f799a0f13368f78a",
+      "detected_at_utc": "2026-11-29T19:08:46.441782+00:00",
+      "verdict": "suspicious",
+      "risk_score": 80,
+      "ots_file": "20261129T190846Z_bfde5a063f13.ots",
+      "ots_status": "pending",
+      "status": "committed"
+    },
+    {
       "finding_id": "20261129T190700Z_6a2c6aa359a1",
       "commitment_sha256": "6e81a49c55fa6136bab56245a1293542208e72a5b4ea97e7642566b8256f4241",
       "detected_at_utc": "2026-11-29T19:07:00.027711+00:00",
@@ -18585,6 +18595,24 @@
     }
   ],
   "scanned_packages": [
+    {
+      "ecosystem": "npm",
+      "name": "[redacted:20261129T190700Z_6a2c6aa359a1]",
+      "version": "*",
+      "integrity": "sha512-/rv0mehTAVT1WTAMnAOVqEkELagiCcxIpJcv8omoXG9M7185fePlgX6saXNP/PWBf2FOnLkOikA++Q8hXmEesg==",
+      "published_at": "2026-11-29T17:04:10.479000+00:00",
+      "scanned_at": "2026-11-29T19:08:09.364095+00:00",
+      "scan_source": "monitor",
+      "verdict": "suspicious",
+      "risk_score": 100,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff",
+        "layer2_triage_llm"
+      ],
+      "summary": "Salted SHA-256 commitment pending independent OSV/npm confirmation.",
+      "finding_id": "20261129T190700Z_6a2c6aa359a1"
+    },
     {
       "ecosystem": "npm",
       "name": "jsbeeb",
@@ -23454,32 +23482,36 @@
       ],
       "summary": "Clean static AST, metadata, and advisory check.",
       "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@auto-mas/runtime",
-      "version": "0.7.0",
-      "integrity": "sha512-Mjf7DIfGXzSa02CDUdmHIk5F4lx0GbuFijLZITld/C/7hGvUqRVeE2UwT3XywZKKFULbXG5B5GU/EU5V10dTSg==",
-      "published_at": "2026-11-29T16:27:30.550000+00:00",
-      "scanned_at": "2026-11-29T18:22:06.641761+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 10,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
     }
   ],
   "logs": [
     {
+      "ts_utc": "2026-11-29T19:08:53.362972+00:00",
+      "level": "warning",
+      "message": "FLAGGED SUSPICIOUS atlas-docs@6.2.7 (risk=80) -> commit=5f47c98cfb58... ots=pending",
+      "finding_id": "20261129T190846Z_bfde5a063f13",
+      "package": "atlas-docs@6.2.7",
+      "verdict": "suspicious",
+      "risk_score": 80,
+      "ots_status": "pending"
+    },
+    {
+      "ts_utc": "2026-11-29T19:08:09.304407+00:00",
+      "level": "info",
+      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (3 file(s)).",
+      "repo": "ahmedharib/cli-guard-ledger",
+      "uploaded": [
+        "ledger.jsonl",
+        "ots/20261129T190700Z_6a2c6aa359a1.ots",
+        "public_snapshot.json"
+      ]
+    },
+    {
       "ts_utc": "2026-11-29T19:07:08.013784+00:00",
       "level": "warning",
-      "message": "FLAGGED SUSPICIOUS @octane-xplat/cli@0.0.0-nightly.g852be0c (risk=100) -> commit=6e81a49c55fa... ots=pending",
+      "message": "FLAGGED SUSPICIOUS [redacted:20261129T190700Z_6a2c6aa359a1] (risk=100) -> commit=6e81a49c55fa... ots=pending",
       "finding_id": "20261129T190700Z_6a2c6aa359a1",
-      "package": "@octane-xplat/cli@0.0.0-nightly.g852be0c",
+      "package": "[redacted:20261129T190700Z_6a2c6aa359a1]",
       "verdict": "suspicious",
       "risk_score": 100,
       "ots_status": "pending"
@@ -24726,22 +24758,6 @@
       "ts_utc": "2026-11-29T16:09:44.282510+00:00",
       "level": "info",
       "message": "[dim]Skipped docblocks-react-ui@0.29.1: Failed downloading tarball (404): https://registry.npmjs.org/docblocks-react-ui/-/docblocks-react-ui-0.29.1.tgz[/dim]"
-    },
-    {
-      "ts_utc": "2026-11-29T16:09:20.790021+00:00",
-      "level": "info",
-      "message": "Fast-forwarded stale checkpoint from seq=147289244 to live seq=148458496 (was 1,169,502 changes behind HEAD=148458746; pass --backfill to crawl old history)."
-    },
-    {
-      "ts_utc": "2026-11-24T18:40:16.407933+00:00",
-      "level": "info",
-      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (3 file(s)).",
-      "repo": "ahmedharib/cli-guard-ledger",
-      "uploaded": [
-        "ledger.jsonl",
-        "ots/20261124T184001Z_0adf0b1cbbc4.ots",
-        "public_snapshot.json"
-      ]
     }
   ]
 }
