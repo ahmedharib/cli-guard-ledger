@@ -4,18 +4,18 @@
   "repo_url": "",
   "public_api_url": "https://cli-guard.onrender.com",
   "ledger_repo": "ahmedharib/cli-guard-ledger",
-  "generated_at_utc": "2026-11-29T20:49:57.996037+00:00",
+  "generated_at_utc": "2026-11-29T20:50:34.477617+00:00",
   "provider": "meta",
   "model": "muse-spark-1.2",
   "last_seq": "148476513",
   "metrics": {
-    "total_scanned": 1818,
+    "total_scanned": 1819,
     "malicious": 5,
-    "suspicious": 67,
+    "suspicious": 68,
     "benign": 1746,
-    "ledger_commitments": 73,
+    "ledger_commitments": 74,
     "ots_confirmed": 27,
-    "ots_pending": 46,
+    "ots_pending": 47,
     "ots_errors": 0
   },
   "findings": [
@@ -18070,6 +18070,16 @@
   ],
   "ledger": [
     {
+      "finding_id": "20261129T205026Z_29b0e9059f88",
+      "commitment_sha256": "ad86f08cd021d7f268adcbb96b10710fc207f69312f329042c1b803f0c3e67db",
+      "detected_at_utc": "2026-11-29T20:50:26.949952+00:00",
+      "verdict": "suspicious",
+      "risk_score": 80,
+      "ots_file": "20261129T205026Z_29b0e9059f88.ots",
+      "ots_status": "pending",
+      "status": "committed"
+    },
+    {
       "finding_id": "20261129T204916Z_cea6660f4f1c",
       "commitment_sha256": "46a6d9b5149bf951fb4267877d82f2d9934627c21fbe2d8f451678b18911cbcb",
       "detected_at_utc": "2026-11-29T20:49:16.370793+00:00",
@@ -18882,6 +18892,24 @@
     }
   ],
   "scanned_packages": [
+    {
+      "ecosystem": "npm",
+      "name": "[redacted:20261129T204916Z_cea6660f4f1c]",
+      "version": "*",
+      "integrity": "sha512-etIfTBupFsxidVP/06yZjUFGw7e/yMDQ5LsziOkERYAdGieyS4Jwm63Z+WRjXbyHlbe2T4cgnwRJnRMw1XBrpw==",
+      "published_at": "2026-11-29T18:39:58.701000+00:00",
+      "scanned_at": "2026-11-29T20:50:26.884593+00:00",
+      "scan_source": "monitor",
+      "verdict": "suspicious",
+      "risk_score": 100,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff",
+        "layer2_triage_llm"
+      ],
+      "summary": "Salted SHA-256 commitment pending independent OSV/npm confirmation.",
+      "finding_id": "20261129T204916Z_cea6660f4f1c"
+    },
     {
       "ecosystem": "npm",
       "name": "kontexta-mcp",
@@ -23894,32 +23922,36 @@
       ],
       "summary": "Clean static AST, metadata, and advisory check.",
       "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "recollector",
-      "version": "0.2.0-alpha.2",
-      "integrity": "sha512-HYwKO+lgQbpG2TFC/HJImC+pN7MRAR2l3uBsmtPnvb9s4dje7q39avdL6fH8oV4YqbsgOve0vsWbecHOcf3Uyw==",
-      "published_at": "2026-11-29T17:55:37.168000+00:00",
-      "scanned_at": "2026-11-29T19:55:26.837483+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 0,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
     }
   ],
   "logs": [
     {
+      "ts_utc": "2026-11-29T20:50:31.419451+00:00",
+      "level": "warning",
+      "message": "FLAGGED SUSPICIOUS @evandu/super-pi-server@0.1.331 (risk=80) -> commit=ad86f08cd021... ots=pending",
+      "finding_id": "20261129T205026Z_29b0e9059f88",
+      "package": "@evandu/super-pi-server@0.1.331",
+      "verdict": "suspicious",
+      "risk_score": 80,
+      "ots_status": "pending"
+    },
+    {
+      "ts_utc": "2026-11-29T20:50:26.882110+00:00",
+      "level": "info",
+      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (3 file(s)).",
+      "repo": "ahmedharib/cli-guard-ledger",
+      "uploaded": [
+        "ledger.jsonl",
+        "ots/20261129T204916Z_cea6660f4f1c.ots",
+        "public_snapshot.json"
+      ]
+    },
+    {
       "ts_utc": "2026-11-29T20:49:24.904289+00:00",
       "level": "warning",
-      "message": "FLAGGED SUSPICIOUS @phenx-inc/ctlsurf@0.26.3 (risk=100) -> commit=46a6d9b5149b... ots=pending",
+      "message": "FLAGGED SUSPICIOUS [redacted:20261129T204916Z_cea6660f4f1c] (risk=100) -> commit=46a6d9b5149b... ots=pending",
       "finding_id": "20261129T204916Z_cea6660f4f1c",
-      "package": "@phenx-inc/ctlsurf@0.26.3",
+      "package": "[redacted:20261129T204916Z_cea6660f4f1c]",
       "verdict": "suspicious",
       "risk_score": 100,
       "ots_status": "pending"
@@ -25247,16 +25279,6 @@
       "ts_utc": "2026-11-29T17:51:50.226062+00:00",
       "level": "info",
       "message": "[dim]Skipped ui5-webmcp@1.0.0-next.2: Failed downloading tarball (404): https://registry.npmjs.org/ui5-webmcp/-/ui5-webmcp-1.0.0-next.2.tgz[/dim]"
-    },
-    {
-      "ts_utc": "2026-11-29T17:51:24.660073+00:00",
-      "level": "info",
-      "message": "[dim]Skipped aiur-cli-linux-arm64@0.0.9-nightly.191c649: Tarball exceeds max file count (5000).[/dim]"
-    },
-    {
-      "ts_utc": "2026-11-29T17:50:16.541504+00:00",
-      "level": "info",
-      "message": "[dim]Skipped aiur-cli-linux-x64@0.0.9-nightly.191c649: Tarball exceeds max file count (5000).[/dim]"
     }
   ]
 }
