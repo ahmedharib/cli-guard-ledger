@@ -4,18 +4,18 @@
   "repo_url": "",
   "public_api_url": "https://cli-guard.onrender.com",
   "ledger_repo": "ahmedharib/cli-guard-ledger",
-  "generated_at_utc": "2026-11-29T17:59:21.385579+00:00",
+  "generated_at_utc": "2026-11-29T18:00:30.159131+00:00",
   "provider": "meta",
   "model": "muse-spark-1.2",
   "last_seq": "148460200",
   "metrics": {
-    "total_scanned": 665,
+    "total_scanned": 666,
     "malicious": 2,
-    "suspicious": 23,
+    "suspicious": 24,
     "benign": 640,
-    "ledger_commitments": 26,
+    "ledger_commitments": 27,
     "ots_confirmed": 15,
-    "ots_pending": 11,
+    "ots_pending": 12,
     "ots_errors": 0
   },
   "findings": [
@@ -18070,6 +18070,16 @@
   ],
   "ledger": [
     {
+      "finding_id": "20261129T180014Z_2abbc6bd52df",
+      "commitment_sha256": "b71b4a2b5b5a66bcecf3dd7f2871f640155e9cc197ad0f8a136a09175ae71eb9",
+      "detected_at_utc": "2026-11-29T18:00:14.176972+00:00",
+      "verdict": "suspicious",
+      "risk_score": 40,
+      "ots_file": "20261129T180014Z_2abbc6bd52df.ots",
+      "ots_status": "pending",
+      "status": "committed"
+    },
+    {
       "finding_id": "20261129T175909Z_d7f98d435159",
       "commitment_sha256": "2417b2f51225bcde0bc06d62d267f36c18a1d6954ad697efdaeb8e95f8e0140e",
       "detected_at_utc": "2026-11-29T17:59:09.337044+00:00",
@@ -18376,6 +18386,23 @@
     }
   ],
   "scanned_packages": [
+    {
+      "ecosystem": "npm",
+      "name": "[redacted:20261129T175909Z_d7f98d435159]",
+      "version": "*",
+      "integrity": "sha512-LIfWhCrsK0TIzrDlDUZDkoAOOjMKBfUTi7wAQmH/sUFpCw5UsuLClLbwGye09QDApwWkLuJVm/R8jUNkUat5UA==",
+      "published_at": "2026-11-29T16:23:06.345000+00:00",
+      "scanned_at": "2026-11-29T18:00:13.976655+00:00",
+      "scan_source": "monitor",
+      "verdict": "suspicious",
+      "risk_score": 40,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff"
+      ],
+      "summary": "Salted SHA-256 commitment pending independent OSV/npm confirmation.",
+      "finding_id": "20261129T175909Z_d7f98d435159"
+    },
     {
       "ecosystem": "npm",
       "name": "img-vibes",
@@ -23177,32 +23204,36 @@
       ],
       "summary": "Clean static AST, metadata, and advisory check.",
       "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "dockito",
-      "version": "1.0.20",
-      "integrity": "sha512-+I/8v4hmaFI1aoh5e46yXK1mE+bJsI1nHAeNlt7FUgjabmislPffQHBUpdlzItRv+7AfITmRN6kgHkPnwT06uA==",
-      "published_at": "2026-11-29T16:14:31.201000+00:00",
-      "scanned_at": "2026-11-29T17:19:02.027006+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 0,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
     }
   ],
   "logs": [
     {
+      "ts_utc": "2026-11-29T18:00:20.911812+00:00",
+      "level": "warning",
+      "message": "FLAGGED SUSPICIOUS @vibes.diy/api-types@14.3.455 (risk=40) -> commit=b71b4a2b5b5a... ots=pending",
+      "finding_id": "20261129T180014Z_2abbc6bd52df",
+      "package": "@vibes.diy/api-types@14.3.455",
+      "verdict": "suspicious",
+      "risk_score": 40,
+      "ots_status": "pending"
+    },
+    {
+      "ts_utc": "2026-11-29T18:00:13.894143+00:00",
+      "level": "info",
+      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (3 file(s)).",
+      "repo": "ahmedharib/cli-guard-ledger",
+      "uploaded": [
+        "ledger.jsonl",
+        "ots/20261129T175909Z_d7f98d435159.ots",
+        "public_snapshot.json"
+      ]
+    },
+    {
       "ts_utc": "2026-11-29T17:59:16.709582+00:00",
       "level": "warning",
-      "message": "FLAGGED SUSPICIOUS @eocrm/design-system@0.9.8 (risk=40) -> commit=2417b2f51225... ots=pending",
+      "message": "FLAGGED SUSPICIOUS [redacted:20261129T175909Z_d7f98d435159] (risk=40) -> commit=2417b2f51225... ots=pending",
       "finding_id": "20261129T175909Z_d7f98d435159",
-      "package": "@eocrm/design-system@0.9.8",
+      "package": "[redacted:20261129T175909Z_d7f98d435159]",
       "verdict": "suspicious",
       "risk_score": 40,
       "ots_status": "pending"
