@@ -4,18 +4,18 @@
   "repo_url": "",
   "public_api_url": "https://cli-guard.onrender.com",
   "ledger_repo": "ahmedharib/cli-guard-ledger",
-  "generated_at_utc": "2026-11-29T16:30:36.602755+00:00",
+  "generated_at_utc": "2026-11-29T16:34:52.272007+00:00",
   "provider": "meta",
   "model": "muse-spark-1.2",
   "last_seq": "148458610",
   "metrics": {
-    "total_scanned": 160,
+    "total_scanned": 161,
     "malicious": 1,
-    "suspicious": 8,
+    "suspicious": 9,
     "benign": 151,
-    "ledger_commitments": 10,
+    "ledger_commitments": 11,
     "ots_confirmed": 4,
-    "ots_pending": 6,
+    "ots_pending": 7,
     "ots_errors": 0
   },
   "findings": [
@@ -18070,6 +18070,16 @@
   ],
   "ledger": [
     {
+      "finding_id": "20261129T163441Z_ca60c3f7c2c0",
+      "commitment_sha256": "8ffa05d369c3410b2a371559349b0fb98fce123bcb7fe4c4f4d650a586939a6d",
+      "detected_at_utc": "2026-11-29T16:34:41.973524+00:00",
+      "verdict": "suspicious",
+      "risk_score": 70,
+      "ots_file": "20261129T163441Z_ca60c3f7c2c0.ots",
+      "ots_status": "pending",
+      "status": "committed"
+    },
+    {
       "finding_id": "20261129T163028Z_f89db2b82e9c",
       "commitment_sha256": "4c9b8689ca9d576cddabacadbfc5ac214fdbec83e842f8dc6608af96fa643100",
       "detected_at_utc": "2026-11-29T16:30:28.259114+00:00",
@@ -18183,6 +18193,24 @@
     }
   ],
   "scanned_packages": [
+    {
+      "ecosystem": "npm",
+      "name": "[redacted:20261129T163028Z_f89db2b82e9c]",
+      "version": "*",
+      "integrity": "sha512-XUj0p9tQbvD4ar/rL8INS7VtIgw0Pm88Yewn1jpMGS30rlGRSHCbLuawUTrmnT/rGxWlD1xqpCA1UCZ2qmZ1UQ==",
+      "published_at": "2026-11-29T16:08:54.186000+00:00",
+      "scanned_at": "2026-11-29T16:30:47.125790+00:00",
+      "scan_source": "monitor",
+      "verdict": "suspicious",
+      "risk_score": 70,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff",
+        "layer2_triage_llm"
+      ],
+      "summary": "Salted SHA-256 commitment pending independent OSV/npm confirmation.",
+      "finding_id": "20261129T163028Z_f89db2b82e9c"
+    },
     {
       "ecosystem": "npm",
       "name": "@vectoriox/iox-ui",
@@ -20916,11 +20944,32 @@
   ],
   "logs": [
     {
+      "ts_utc": "2026-11-29T16:34:49.777518+00:00",
+      "level": "warning",
+      "message": "FLAGGED SUSPICIOUS @lucasacoutinho/lbot@0.2.2 (risk=70) -> commit=8ffa05d369c3... ots=pending",
+      "finding_id": "20261129T163441Z_ca60c3f7c2c0",
+      "package": "@lucasacoutinho/lbot@0.2.2",
+      "verdict": "suspicious",
+      "risk_score": 70,
+      "ots_status": "pending"
+    },
+    {
+      "ts_utc": "2026-11-29T16:30:47.123135+00:00",
+      "level": "info",
+      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (3 file(s)).",
+      "repo": "ahmedharib/cli-guard-ledger",
+      "uploaded": [
+        "ledger.jsonl",
+        "ots/20261129T163028Z_f89db2b82e9c.ots",
+        "public_snapshot.json"
+      ]
+    },
+    {
       "ts_utc": "2026-11-29T16:30:34.616566+00:00",
       "level": "warning",
-      "message": "FLAGGED SUSPICIOUS @lucasacoutinho/lbot@0.2.3 (risk=70) -> commit=4c9b8689ca9d... ots=pending",
+      "message": "FLAGGED SUSPICIOUS [redacted:20261129T163028Z_f89db2b82e9c] (risk=70) -> commit=4c9b8689ca9d... ots=pending",
       "finding_id": "20261129T163028Z_f89db2b82e9c",
-      "package": "@lucasacoutinho/lbot@0.2.3",
+      "package": "[redacted:20261129T163028Z_f89db2b82e9c]",
       "verdict": "suspicious",
       "risk_score": 70,
       "ots_status": "pending"
