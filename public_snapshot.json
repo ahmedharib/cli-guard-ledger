@@ -4,18 +4,18 @@
   "repo_url": "",
   "public_api_url": "https://cli-guard.onrender.com",
   "ledger_repo": "ahmedharib/cli-guard-ledger",
-  "generated_at_utc": "2026-11-29T20:09:53.310147+00:00",
+  "generated_at_utc": "2026-11-29T20:11:46.308774+00:00",
   "provider": "meta",
   "model": "muse-spark-1.2",
   "last_seq": "148473128",
   "metrics": {
-    "total_scanned": 1623,
+    "total_scanned": 1624,
     "malicious": 5,
-    "suspicious": 58,
+    "suspicious": 59,
     "benign": 1560,
-    "ledger_commitments": 64,
+    "ledger_commitments": 65,
     "ots_confirmed": 27,
-    "ots_pending": 37,
+    "ots_pending": 38,
     "ots_errors": 0
   },
   "findings": [
@@ -18070,6 +18070,16 @@
   ],
   "ledger": [
     {
+      "finding_id": "20261129T201127Z_cc80ca4dad34",
+      "commitment_sha256": "f1d0354c5a152444d032c45197663cd5dedb7878c0d76131b79d0e7c07142424",
+      "detected_at_utc": "2026-11-29T20:11:27.745463+00:00",
+      "verdict": "suspicious",
+      "risk_score": 65,
+      "ots_file": "20261129T201127Z_cc80ca4dad34.ots",
+      "ots_status": "pending",
+      "status": "committed"
+    },
+    {
       "finding_id": "20261129T200942Z_f32d4b60d0cb",
       "commitment_sha256": "5f1f2f94609aef065af863ad89e2f7b08d7d4f5500701668b84dee1aba6ef213",
       "detected_at_utc": "2026-11-29T20:09:42.287788+00:00",
@@ -18792,6 +18802,24 @@
     }
   ],
   "scanned_packages": [
+    {
+      "ecosystem": "npm",
+      "name": "[redacted:20261129T200942Z_f32d4b60d0cb]",
+      "version": "*",
+      "integrity": "sha512-mn8n0g+m8AOAg2Awo3MbKMns7Tj5BMEQJOQRM7wF96GcxVyg+zna3gcboh2NeZ4GlLqskVshIJLJZ/Udvo8jLg==",
+      "published_at": "2026-11-29T18:09:18.382000+00:00",
+      "scanned_at": "2026-11-29T20:10:32.774424+00:00",
+      "scan_source": "monitor",
+      "verdict": "suspicious",
+      "risk_score": 100,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff",
+        "layer2_triage_llm"
+      ],
+      "summary": "Salted SHA-256 commitment pending independent OSV/npm confirmation.",
+      "finding_id": "20261129T200942Z_f32d4b60d0cb"
+    },
     {
       "ecosystem": "npm",
       "name": "functype-react",
@@ -23778,32 +23806,36 @@
       ],
       "summary": "Clean static AST, metadata, and advisory check.",
       "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@ekgf/grapharch",
-      "version": "0.2.41",
-      "integrity": "sha512-Ed+cxPIGHYoDZ1dFYukzTb2Bgv1wzAHVt5xAvwqoFJUzIHc0ldotd2ZzH8fWfp+DURkTUInLYFQi23PWF8CDWg==",
-      "published_at": "2026-11-29T17:39:54.955000+00:00",
-      "scanned_at": "2026-11-29T19:39:42.154362+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 0,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
     }
   ],
   "logs": [
     {
+      "ts_utc": "2026-11-29T20:11:35.863018+00:00",
+      "level": "warning",
+      "message": "FLAGGED SUSPICIOUS @sevenfold/setto-client@0.52.0 (risk=65) -> commit=f1d0354c5a15... ots=pending",
+      "finding_id": "20261129T201127Z_cc80ca4dad34",
+      "package": "@sevenfold/setto-client@0.52.0",
+      "verdict": "suspicious",
+      "risk_score": 65,
+      "ots_status": "pending"
+    },
+    {
+      "ts_utc": "2026-11-29T20:10:32.514668+00:00",
+      "level": "info",
+      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (3 file(s)).",
+      "repo": "ahmedharib/cli-guard-ledger",
+      "uploaded": [
+        "ledger.jsonl",
+        "ots/20261129T200942Z_f32d4b60d0cb.ots",
+        "public_snapshot.json"
+      ]
+    },
+    {
       "ts_utc": "2026-11-29T20:09:49.228198+00:00",
       "level": "warning",
-      "message": "FLAGGED SUSPICIOUS maxplayer@0.8.2 (risk=100) -> commit=5f1f2f94609a... ots=pending",
+      "message": "FLAGGED SUSPICIOUS [redacted:20261129T200942Z_f32d4b60d0cb] (risk=100) -> commit=5f1f2f94609a... ots=pending",
       "finding_id": "20261129T200942Z_f32d4b60d0cb",
-      "package": "maxplayer@0.8.2",
+      "package": "[redacted:20261129T200942Z_f32d4b60d0cb]",
       "verdict": "suspicious",
       "risk_score": 100,
       "ots_status": "pending"
@@ -25092,16 +25124,6 @@
       "verdict": "suspicious",
       "risk_score": 60,
       "ots_status": "pending"
-    },
-    {
-      "ts_utc": "2026-11-29T17:30:44.134750+00:00",
-      "level": "info",
-      "message": "[dim]Skipped @maka-agent/cli-darwin-arm64@0.3.0-nightly.20261129.31: Tarball exceeds max download size (52428800 bytes).[/dim]"
-    },
-    {
-      "ts_utc": "2026-11-29T17:28:22.290363+00:00",
-      "level": "info",
-      "message": "[dim]Skipped @deveco/deveco-code-windows-x64@0.0.0-daily-20261130: Tarball exceeds max download size (52428800 bytes).[/dim]"
     }
   ]
 }
