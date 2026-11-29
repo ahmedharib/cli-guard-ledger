@@ -4,18 +4,18 @@
   "repo_url": "",
   "public_api_url": "https://cli-guard.onrender.com",
   "ledger_repo": "ahmedharib/cli-guard-ledger",
-  "generated_at_utc": "2026-11-29T23:53:48.634978+00:00",
+  "generated_at_utc": "2026-11-29T23:54:37.290287+00:00",
   "provider": "meta",
   "model": "muse-spark-1.2",
   "last_seq": "148499914",
   "metrics": {
-    "total_scanned": 2809,
+    "total_scanned": 2810,
     "malicious": 5,
-    "suspicious": 122,
+    "suspicious": 123,
     "benign": 2682,
-    "ledger_commitments": 128,
+    "ledger_commitments": 129,
     "ots_confirmed": 101,
-    "ots_pending": 27,
+    "ots_pending": 28,
     "ots_errors": 0
   },
   "findings": [
@@ -18070,6 +18070,16 @@
   ],
   "ledger": [
     {
+      "finding_id": "20261129T235429Z_8b32ebf54307",
+      "commitment_sha256": "7448d793a64c1a5dd585d5be8b36c35067ac59240f79d7e88be476caeaf26bce",
+      "detected_at_utc": "2026-11-29T23:54:29.103556+00:00",
+      "verdict": "suspicious",
+      "risk_score": 100,
+      "ots_file": "20261129T235429Z_8b32ebf54307.ots",
+      "ots_status": "pending",
+      "status": "committed"
+    },
+    {
       "finding_id": "20261129T235339Z_c5ee72c6ab8b",
       "commitment_sha256": "7a8490fddd80c998062bc5a3a6ff1d053fa31e04a5c78f024850cd3b2ecd99d4",
       "detected_at_utc": "2026-11-29T23:53:39.523968+00:00",
@@ -19657,6 +19667,24 @@
     }
   ],
   "scanned_packages": [
+    {
+      "ecosystem": "npm",
+      "name": "[redacted:20261129T235339Z_c5ee72c6ab8b]",
+      "version": "*",
+      "integrity": "sha512-gOTwiEyRvypShGMMtH7vK2sRzqJEVGaIcUAVoJuHf8bvhQI4GRn1XCl84oyQLmwjTIMUqMxrzg9fmn3OrcoawA==",
+      "published_at": "2026-11-29T21:51:22.725000+00:00",
+      "scanned_at": "2026-11-29T23:54:29.095172+00:00",
+      "scan_source": "monitor",
+      "verdict": "suspicious",
+      "risk_score": 100,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff",
+        "layer2_triage_llm"
+      ],
+      "summary": "Salted SHA-256 commitment pending independent OSV/npm confirmation.",
+      "finding_id": "20261129T235339Z_c5ee72c6ab8b"
+    },
     {
       "ecosystem": "npm",
       "name": "[redacted:20261129T235245Z_47ea32d02921]",
@@ -24646,32 +24674,36 @@
       ],
       "summary": "Clean static AST, metadata, and advisory check.",
       "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "blazar-polygon-plugin",
-      "version": "0.8.0",
-      "integrity": "sha512-UoFiPWRChWMakKYhoCzh2LfnjD1URbvRdZXCzxYZf4FDqZtSH36wE8RBPgj8RzFiTE/WN3yUxd1LYBMKsP5ZmA==",
-      "published_at": "2026-11-29T21:05:57.422000+00:00",
-      "scanned_at": "2026-11-29T23:05:48.426614+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 30,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
     }
   ],
   "logs": [
     {
+      "ts_utc": "2026-11-29T23:54:34.028042+00:00",
+      "level": "warning",
+      "message": "FLAGGED SUSPICIOUS @litfamily/litopencode@1.0.58 (risk=100) -> commit=7448d793a64c... ots=pending",
+      "finding_id": "20261129T235429Z_8b32ebf54307",
+      "package": "@litfamily/litopencode@1.0.58",
+      "verdict": "suspicious",
+      "risk_score": 100,
+      "ots_status": "pending"
+    },
+    {
+      "ts_utc": "2026-11-29T23:54:29.090037+00:00",
+      "level": "info",
+      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (3 file(s)).",
+      "repo": "ahmedharib/cli-guard-ledger",
+      "uploaded": [
+        "ledger.jsonl",
+        "ots/20261129T235339Z_c5ee72c6ab8b.ots",
+        "public_snapshot.json"
+      ]
+    },
+    {
       "ts_utc": "2026-11-29T23:53:44.936662+00:00",
       "level": "warning",
-      "message": "FLAGGED SUSPICIOUS @litfamily/litmuse@0.1.24 (risk=100) -> commit=7a8490fddd80... ots=pending",
+      "message": "FLAGGED SUSPICIOUS [redacted:20261129T235339Z_c5ee72c6ab8b] (risk=100) -> commit=7a8490fddd80... ots=pending",
       "finding_id": "20261129T235339Z_c5ee72c6ab8b",
-      "package": "@litfamily/litmuse@0.1.24",
+      "package": "[redacted:20261129T235339Z_c5ee72c6ab8b]",
       "verdict": "suspicious",
       "risk_score": 100,
       "ots_status": "pending"
@@ -26077,21 +26109,6 @@
         "ots/20261129T210137Z_9c58e066bc9f.ots",
         "public_snapshot.json"
       ]
-    },
-    {
-      "ts_utc": "2026-11-29T21:01:42.267453+00:00",
-      "level": "warning",
-      "message": "FLAGGED SUSPICIOUS @nice2dev/i18n@1.4.61 (risk=40) -> commit=38a5377315fb... ots=pending",
-      "finding_id": "20261129T210137Z_9c58e066bc9f",
-      "package": "@nice2dev/i18n@1.4.61",
-      "verdict": "suspicious",
-      "risk_score": 40,
-      "ots_status": "pending"
-    },
-    {
-      "ts_utc": "2026-11-29T21:01:25.989800+00:00",
-      "level": "info",
-      "message": "[dim]Skipped @opencode/cli-node-darwin-arm64@0.0.0-dev-1373: Tarball exceeds max download size (52428800 bytes).[/dim]"
     }
   ]
 }
