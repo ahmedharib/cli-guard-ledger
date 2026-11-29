@@ -4,18 +4,18 @@
   "repo_url": "",
   "public_api_url": "https://cli-guard.onrender.com",
   "ledger_repo": "ahmedharib/cli-guard-ledger",
-  "generated_at_utc": "2026-11-29T18:35:22.337783+00:00",
+  "generated_at_utc": "2026-11-29T18:38:56.613283+00:00",
   "provider": "meta",
   "model": "muse-spark-1.2",
   "last_seq": "148461409",
   "metrics": {
-    "total_scanned": 858,
+    "total_scanned": 859,
     "malicious": 3,
-    "suspicious": 34,
+    "suspicious": 35,
     "benign": 821,
-    "ledger_commitments": 38,
+    "ledger_commitments": 39,
     "ots_confirmed": 18,
-    "ots_pending": 20,
+    "ots_pending": 21,
     "ots_errors": 0
   },
   "findings": [
@@ -18070,6 +18070,16 @@
   ],
   "ledger": [
     {
+      "finding_id": "20261129T183847Z_82e7d830a3cd",
+      "commitment_sha256": "0006e89ff0cd6abac7e70c2b6e5843b30bd399d65f7c599a3e24edc3969a80f0",
+      "detected_at_utc": "2026-11-29T18:38:47.170059+00:00",
+      "verdict": "malicious",
+      "risk_score": 100,
+      "ots_file": "20261129T183847Z_82e7d830a3cd.ots",
+      "ots_status": "pending",
+      "status": "committed"
+    },
+    {
       "finding_id": "20261129T183503Z_1a96a58b3c8a",
       "commitment_sha256": "0d75cd4869ac65e736049d069f2752a2836a24ddbf0184f5b42d502cd83b4929",
       "detected_at_utc": "2026-11-29T18:35:03.238808+00:00",
@@ -18505,6 +18515,24 @@
     }
   ],
   "scanned_packages": [
+    {
+      "ecosystem": "npm",
+      "name": "[redacted:20261129T183503Z_1a96a58b3c8a]",
+      "version": "*",
+      "integrity": "sha512-2SjrP2HenojiMlPpIy28xosSBhVS6lmz9CdLDWw+XqihtQXpYOf3Dpfj18d6bW9/0hiCF7vei5P5Ns2JVDW9GQ==",
+      "published_at": "2026-11-29T16:32:16.791000+00:00",
+      "scanned_at": "2026-11-29T18:35:43.661909+00:00",
+      "scan_source": "monitor",
+      "verdict": "suspicious",
+      "risk_score": 80,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff",
+        "layer2_triage_llm"
+      ],
+      "summary": "Salted SHA-256 commitment pending independent OSV/npm confirmation.",
+      "finding_id": "20261129T183503Z_1a96a58b3c8a"
+    },
     {
       "ecosystem": "npm",
       "name": "[redacted:20261129T183412Z_406c7bfc16d5]",
@@ -23326,32 +23354,36 @@
       ],
       "summary": "Clean static AST, metadata, and advisory check.",
       "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@greatwait/cli",
-      "version": "0.4.3",
-      "integrity": "sha512-B222AdI6i76Z6/Y9YsEDjry+ZKOjVgSnWBXiJeMX99J/UAouKOdxJVOfaHzUBTUCi9sVbYnujAjvKFiiJaa29Q==",
-      "published_at": "2026-11-29T16:21:10.276000+00:00",
-      "scanned_at": "2026-11-29T17:51:05.656688+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 0,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
     }
   ],
   "logs": [
     {
+      "ts_utc": "2026-11-29T18:38:52.717121+00:00",
+      "level": "alert",
+      "message": "FLAGGED MALICIOUS @leviyuan/lodestar@0.25.15 (risk=100) -> commit=0006e89ff0cd... ots=pending",
+      "finding_id": "20261129T183847Z_82e7d830a3cd",
+      "package": "@leviyuan/lodestar@0.25.15",
+      "verdict": "malicious",
+      "risk_score": 100,
+      "ots_status": "pending"
+    },
+    {
+      "ts_utc": "2026-11-29T18:35:43.660060+00:00",
+      "level": "info",
+      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (3 file(s)).",
+      "repo": "ahmedharib/cli-guard-ledger",
+      "uploaded": [
+        "ledger.jsonl",
+        "ots/20261129T183503Z_1a96a58b3c8a.ots",
+        "public_snapshot.json"
+      ]
+    },
+    {
       "ts_utc": "2026-11-29T18:35:10.078162+00:00",
       "level": "warning",
-      "message": "FLAGGED SUSPICIOUS harness-everything@1.4.0 (risk=80) -> commit=0d75cd4869ac... ots=pending",
+      "message": "FLAGGED SUSPICIOUS [redacted:20261129T183503Z_1a96a58b3c8a] (risk=80) -> commit=0d75cd4869ac... ots=pending",
       "finding_id": "20261129T183503Z_1a96a58b3c8a",
-      "package": "harness-everything@1.4.0",
+      "package": "[redacted:20261129T183503Z_1a96a58b3c8a]",
       "verdict": "suspicious",
       "risk_score": 80,
       "ots_status": "pending"
