@@ -4,14 +4,14 @@
   "repo_url": "",
   "public_api_url": "https://cli-guard.onrender.com",
   "ledger_repo": "ahmedharib/cli-guard-ledger",
-  "generated_at_utc": "2026-11-29T23:08:25.785239+00:00",
+  "generated_at_utc": "2026-11-29T23:10:07.432543+00:00",
   "provider": "meta",
   "model": "muse-spark-1.2",
-  "last_seq": "148493972",
+  "last_seq": "148494175",
   "metrics": {
-    "total_scanned": 2555,
+    "total_scanned": 2556,
     "malicious": 5,
-    "suspicious": 108,
+    "suspicious": 109,
     "benign": 2442,
     "ledger_commitments": 114,
     "ots_confirmed": 92,
@@ -19492,6 +19492,24 @@
   "scanned_packages": [
     {
       "ecosystem": "npm",
+      "name": "[redacted:20261129T230818Z_7091ca95db73]",
+      "version": "*",
+      "integrity": "sha512-xOEe6cx59PUyROqsZrEx/j9OQfI7Cbur8YjGKPFKu7Ky2HSGeXFWdhhaaOrihM+tBKAokwfsPF63kFQctjykeg==",
+      "published_at": "2026-11-29T21:05:57.995000+00:00",
+      "scanned_at": "2026-11-29T23:09:03.685827+00:00",
+      "scan_source": "monitor",
+      "verdict": "suspicious",
+      "risk_score": 75,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff",
+        "layer2_triage_llm"
+      ],
+      "summary": "Salted SHA-256 commitment pending independent OSV/npm confirmation.",
+      "finding_id": "20261129T230818Z_7091ca95db73"
+    },
+    {
+      "ecosystem": "npm",
       "name": "@madebyentropy/tnl-linux-arm64",
       "version": "0.1.1-rc.2",
       "integrity": "sha512-0EjXlRDAz9i4PaI1uOVO3gwoaxdFTN+0cyrGTq6gmUUI7jVcCbCsWa7bu90yZIplFk4y+w+/1vkHQLQPIAsAvw==",
@@ -24448,32 +24466,33 @@
       ],
       "summary": "Clean static AST, metadata, and advisory check.",
       "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "typeorm-auditable",
-      "version": "3.0.0",
-      "integrity": "sha512-E7LE/VheOq0wi8Rebq7O3GCpwhuw2qwL/+1BN9Co8SUDtXIUlFbZyt9Q0inyUcMA4Vj06BsQagCPFKWRbP+71Q==",
-      "published_at": "2026-11-29T20:14:35.648000+00:00",
-      "scanned_at": "2026-11-29T22:14:32.314296+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 0,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
     }
   ],
   "logs": [
     {
+      "ts_utc": "2026-11-29T23:10:04.304473+00:00",
+      "level": "info",
+      "message": "[green]Auto OTS upgrade:[/green] 92/114 proof(s) confirmed in Bitcoin.",
+      "confirmed": 92,
+      "total": 114
+    },
+    {
+      "ts_utc": "2026-11-29T23:09:03.682866+00:00",
+      "level": "info",
+      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (3 file(s)).",
+      "repo": "ahmedharib/cli-guard-ledger",
+      "uploaded": [
+        "ledger.jsonl",
+        "ots/20261129T230818Z_7091ca95db73.ots",
+        "public_snapshot.json"
+      ]
+    },
+    {
       "ts_utc": "2026-11-29T23:08:22.145524+00:00",
       "level": "warning",
-      "message": "FLAGGED SUSPICIOUS @vritti/quantum-ui@0.7.3 (risk=75) -> commit=8dafd7c576af... ots=pending",
+      "message": "FLAGGED SUSPICIOUS [redacted:20261129T230818Z_7091ca95db73] (risk=75) -> commit=8dafd7c576af... ots=pending",
       "finding_id": "20261129T230818Z_7091ca95db73",
-      "package": "@vritti/quantum-ui@0.7.3",
+      "package": "[redacted:20261129T230818Z_7091ca95db73]",
       "verdict": "suspicious",
       "risk_score": 75,
       "ots_status": "pending"
@@ -25879,16 +25898,6 @@
       "verdict": "suspicious",
       "risk_score": 65,
       "ots_status": "pending"
-    },
-    {
-      "ts_utc": "2026-11-29T20:08:12.913313+00:00",
-      "level": "info",
-      "message": "[dim]Skipped @qwen-code/qwen-code@0.29.1: Tarball exceeds max uncompressed size (104857600 bytes).[/dim]"
-    },
-    {
-      "ts_utc": "2026-11-29T20:05:25.981756+00:00",
-      "level": "info",
-      "message": "[dim]Skipped keel-agent@0.127.1: Tarball exceeds max download size (52428800 bytes).[/dim]"
     }
   ]
 }
