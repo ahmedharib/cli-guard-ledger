@@ -4,18 +4,18 @@
   "repo_url": "",
   "public_api_url": "https://cli-guard.onrender.com",
   "ledger_repo": "ahmedharib/cli-guard-ledger",
-  "generated_at_utc": "2026-11-29T16:28:37.341265+00:00",
+  "generated_at_utc": "2026-11-29T16:30:13.619674+00:00",
   "provider": "meta",
   "model": "muse-spark-1.2",
   "last_seq": "148458610",
   "metrics": {
-    "total_scanned": 157,
-    "malicious": 0,
+    "total_scanned": 158,
+    "malicious": 1,
     "suspicious": 7,
     "benign": 150,
-    "ledger_commitments": 8,
+    "ledger_commitments": 9,
     "ots_confirmed": 4,
-    "ots_pending": 4,
+    "ots_pending": 5,
     "ots_errors": 0
   },
   "findings": [
@@ -18070,6 +18070,16 @@
   ],
   "ledger": [
     {
+      "finding_id": "20261129T163000Z_abfc9ffd3dd1",
+      "commitment_sha256": "c4887ccbff74516b5a449a0306b9d26993528769c51a9a488eae3cf8280d802b",
+      "detected_at_utc": "2026-11-29T16:30:00.444876+00:00",
+      "verdict": "suspicious",
+      "risk_score": 50,
+      "ots_file": "20261129T163000Z_abfc9ffd3dd1.ots",
+      "ots_status": "pending",
+      "status": "committed"
+    },
+    {
       "finding_id": "20261129T162825Z_9b88e22a05bb",
       "commitment_sha256": "b88143e64d1970c84d62f77ab55f90114111912730c8dd9d918f2c8fd2aaba06",
       "detected_at_utc": "2026-11-29T16:28:25.793111+00:00",
@@ -18163,6 +18173,24 @@
     }
   ],
   "scanned_packages": [
+    {
+      "ecosystem": "npm",
+      "name": "[redacted:20261129T162825Z_9b88e22a05bb]",
+      "version": "*",
+      "integrity": "sha512-16Bvc973x+miEuVyaFNEBhYOOYRHVnEm7LMrtmtCvord8XzXhl7NJ3RdWd0c9BOYVADH3/Ub3Q6VmpPsNQLnfg==",
+      "published_at": "2026-11-29T16:08:57.085000+00:00",
+      "scanned_at": "2026-11-29T16:29:04.861836+00:00",
+      "scan_source": "monitor",
+      "verdict": "malicious",
+      "risk_score": 100,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff",
+        "layer2_triage_llm"
+      ],
+      "summary": "Salted SHA-256 commitment pending independent OSV/npm confirmation.",
+      "finding_id": "20261129T162825Z_9b88e22a05bb"
+    },
     {
       "ecosystem": "npm",
       "name": "[redacted:20261129T162747Z_51e8e418440c]",
@@ -20843,11 +20871,32 @@
   ],
   "logs": [
     {
+      "ts_utc": "2026-11-29T16:30:09.015223+00:00",
+      "level": "warning",
+      "message": "FLAGGED SUSPICIOUS @inkandswitch/patchwork-pkg-base@0.0.192 (risk=50) -> commit=c4887ccbff74... ots=pending",
+      "finding_id": "20261129T163000Z_abfc9ffd3dd1",
+      "package": "@inkandswitch/patchwork-pkg-base@0.0.192",
+      "verdict": "suspicious",
+      "risk_score": 50,
+      "ots_status": "pending"
+    },
+    {
+      "ts_utc": "2026-11-29T16:29:04.725398+00:00",
+      "level": "info",
+      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (3 file(s)).",
+      "repo": "ahmedharib/cli-guard-ledger",
+      "uploaded": [
+        "ledger.jsonl",
+        "ots/20261129T162825Z_9b88e22a05bb.ots",
+        "public_snapshot.json"
+      ]
+    },
+    {
       "ts_utc": "2026-11-29T16:28:34.288278+00:00",
       "level": "alert",
-      "message": "FLAGGED MALICIOUS shivax@0.5.0 (risk=100) -> commit=b88143e64d19... ots=pending",
+      "message": "FLAGGED MALICIOUS [redacted:20261129T162825Z_9b88e22a05bb] (risk=100) -> commit=b88143e64d19... ots=pending",
       "finding_id": "20261129T162825Z_9b88e22a05bb",
-      "package": "shivax@0.5.0",
+      "package": "[redacted:20261129T162825Z_9b88e22a05bb]",
       "verdict": "malicious",
       "risk_score": 100,
       "ots_status": "pending"
