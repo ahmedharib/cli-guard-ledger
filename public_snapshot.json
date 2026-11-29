@@ -4,18 +4,18 @@
   "repo_url": "",
   "public_api_url": "https://cli-guard.onrender.com",
   "ledger_repo": "ahmedharib/cli-guard-ledger",
-  "generated_at_utc": "2026-11-29T16:14:31.253381+00:00",
+  "generated_at_utc": "2026-11-29T16:15:37.533684+00:00",
   "provider": "meta",
   "model": "muse-spark-1.2",
-  "last_seq": "148458496",
+  "last_seq": "148458610",
   "metrics": {
-    "total_scanned": 108,
+    "total_scanned": 109,
     "malicious": 0,
-    "suspicious": 5,
+    "suspicious": 6,
     "benign": 103,
     "ledger_commitments": 6,
-    "ots_confirmed": 0,
-    "ots_pending": 6,
+    "ots_confirmed": 4,
+    "ots_pending": 2,
     "ots_errors": 0
   },
   "findings": [
@@ -18096,8 +18096,11 @@
       "verdict": "suspicious",
       "risk_score": 100,
       "ots_file": "20261124T184001Z_0adf0b1cbbc4.ots",
-      "ots_status": "pending",
-      "status": "committed"
+      "ots_status": "confirmed",
+      "status": "committed",
+      "bitcoin_block_height": 977408,
+      "bitcoin_block_time_utc": "2026-11-24T20:09:09+00:00",
+      "bitcoin_merkle_verified": true
     },
     {
       "finding_id": "20261124T183839Z_56ad536bfe26",
@@ -18106,8 +18109,11 @@
       "verdict": "suspicious",
       "risk_score": 40,
       "ots_file": "20261124T183839Z_56ad536bfe26.ots",
-      "ots_status": "pending",
-      "status": "committed"
+      "ots_status": "confirmed",
+      "status": "committed",
+      "bitcoin_block_height": 977408,
+      "bitcoin_block_time_utc": "2026-11-24T20:09:09+00:00",
+      "bitcoin_merkle_verified": true
     },
     {
       "finding_id": "20261124T183823Z_5380850fa30b",
@@ -18116,8 +18122,11 @@
       "verdict": "suspicious",
       "risk_score": 35,
       "ots_file": "20261124T183823Z_5380850fa30b.ots",
-      "ots_status": "pending",
-      "status": "committed"
+      "ots_status": "confirmed",
+      "status": "committed",
+      "bitcoin_block_height": 977410,
+      "bitcoin_block_time_utc": "2026-11-24T20:15:48+00:00",
+      "bitcoin_merkle_verified": true
     },
     {
       "finding_id": "20261124T183807Z_00dc66e23aa7",
@@ -18126,11 +18135,32 @@
       "verdict": "suspicious",
       "risk_score": 90,
       "ots_file": "20261124T183807Z_00dc66e23aa7.ots",
-      "ots_status": "pending",
-      "status": "committed"
+      "ots_status": "confirmed",
+      "status": "committed",
+      "bitcoin_block_height": 977410,
+      "bitcoin_block_time_utc": "2026-11-24T20:15:48+00:00",
+      "bitcoin_merkle_verified": true
     }
   ],
   "scanned_packages": [
+    {
+      "ecosystem": "npm",
+      "name": "[redacted:20261129T161422Z_f317631359cc]",
+      "version": "*",
+      "integrity": "sha512-ND6Kw9l1cT+IWkAi0zKloQGzvAEs6Awo+QJG7rlHOjO875Xy3eL+uDy7I8dER4ynTCR2w30l/vAYmsMmKI22Kg==",
+      "published_at": "2026-11-29T16:08:04.947000+00:00",
+      "scanned_at": "2026-11-29T16:14:40.569980+00:00",
+      "scan_source": "monitor",
+      "verdict": "suspicious",
+      "risk_score": 50,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff",
+        "layer2_triage_llm"
+      ],
+      "summary": "Salted SHA-256 commitment pending independent OSV/npm confirmation.",
+      "finding_id": "20261129T161422Z_f317631359cc"
+    },
     {
       "ecosystem": "npm",
       "name": "@madebyentropy/tnl",
@@ -19976,11 +20006,29 @@
   ],
   "logs": [
     {
+      "ts_utc": "2026-11-29T16:15:35.685271+00:00",
+      "level": "info",
+      "message": "[green]Auto OTS upgrade:[/green] 4/6 proof(s) confirmed in Bitcoin.",
+      "confirmed": 4,
+      "total": 6
+    },
+    {
+      "ts_utc": "2026-11-29T16:14:40.565932+00:00",
+      "level": "info",
+      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (3 file(s)).",
+      "repo": "ahmedharib/cli-guard-ledger",
+      "uploaded": [
+        "ledger.jsonl",
+        "ots/20261129T161422Z_f317631359cc.ots",
+        "public_snapshot.json"
+      ]
+    },
+    {
       "ts_utc": "2026-11-29T16:14:29.463829+00:00",
       "level": "warning",
-      "message": "FLAGGED SUSPICIOUS iobroker.assistant@1.16.1 (risk=50) -> commit=b1052b57a6ba... ots=pending",
+      "message": "FLAGGED SUSPICIOUS [redacted:20261129T161422Z_f317631359cc] (risk=50) -> commit=b1052b57a6ba... ots=pending",
       "finding_id": "20261129T161422Z_f317631359cc",
-      "package": "iobroker.assistant@1.16.1",
+      "package": "[redacted:20261129T161422Z_f317631359cc]",
       "verdict": "suspicious",
       "risk_score": 50,
       "ots_status": "pending"
