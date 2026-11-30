@@ -4,7 +4,7 @@
   "repo_url": "",
   "public_api_url": "https://cli-guard.onrender.com",
   "ledger_repo": "ahmedharib/cli-guard-ledger",
-  "generated_at_utc": "2026-11-30T13:28:55.936687+00:00",
+  "generated_at_utc": "2026-11-30T13:32:20.570554+00:00",
   "provider": "meta",
   "model": "muse-spark-1.2",
   "last_seq": "148669896",
@@ -13,9 +13,9 @@
     "malicious": 5,
     "suspicious": 162,
     "benign": 3790,
-    "ledger_commitments": 191,
+    "ledger_commitments": 194,
     "ots_confirmed": 149,
-    "ots_pending": 41,
+    "ots_pending": 44,
     "ots_errors": 0
   },
   "findings": [
@@ -18070,6 +18070,36 @@
   ],
   "ledger": [
     {
+      "finding_id": "20261130T133206Z_4aea263c0e8a",
+      "commitment_sha256": "774ca4e7cece1abb899c5a92fcbc1637cc764de7b42294eb44e4b5868dd45807",
+      "detected_at_utc": "2026-11-30T13:32:06.995180+00:00",
+      "verdict": "suspicious",
+      "risk_score": 25,
+      "ots_file": "20261130T133206Z_4aea263c0e8a.ots",
+      "ots_status": "pending",
+      "status": "committed"
+    },
+    {
+      "finding_id": "20261130T133122Z_13c1d08d90a4",
+      "commitment_sha256": "de395ca85d71c67c08a6f448cf0a713a0c2938357ffcd1456730b5da6d522b5c",
+      "detected_at_utc": "2026-11-30T13:31:22.194013+00:00",
+      "verdict": "suspicious",
+      "risk_score": 40,
+      "ots_file": "20261130T133122Z_13c1d08d90a4.ots",
+      "ots_status": "pending",
+      "status": "committed"
+    },
+    {
+      "finding_id": "20261130T133042Z_a08464ac975b",
+      "commitment_sha256": "317c4b61300e5ec87abc8840ef70335f3148c4b2d85d555dcb392b3caa75fb44",
+      "detected_at_utc": "2026-11-30T13:30:42.747366+00:00",
+      "verdict": "suspicious",
+      "risk_score": 65,
+      "ots_file": "20261130T133042Z_a08464ac975b.ots",
+      "ots_status": "pending",
+      "status": "committed"
+    },
+    {
       "finding_id": "20261130T132729Z_733bb4ac3af5",
       "commitment_sha256": "9a7ecccf2cd9ace1b86d8d9f0df1b6a79b8206a9ec3e40d72c56818a4217d9a9",
       "detected_at_utc": "2026-11-30T13:27:29.155276+00:00",
@@ -19907,7 +19937,7 @@
       "bitcoin_merkle_verified": true,
       "name": "@magda/semantic-indexer-sdk",
       "version": "8.0.0-alpha.0",
-      "revealed_at_utc": "2026-11-30T12:43:56.478324+00:00"
+      "revealed_at_utc": "2026-11-30T13:31:42.850444+00:00"
     },
     {
       "finding_id": "20261129T184306Z_ba53c00d4b9d",
@@ -25452,6 +25482,43 @@
   ],
   "logs": [
     {
+      "ts_utc": "2026-11-30T13:32:13.206635+00:00",
+      "ecosystem": "pypi",
+      "level": "warning",
+      "message": "FLAGGED SUSPICIOUS [pypi] antd==0.4.1 (risk=25) -> commit=774ca4e7cece... ots=pending"
+    },
+    {
+      "ts_utc": "2026-11-30T13:32:10.242044+00:00",
+      "level": "alert",
+      "message": "[bold green]Ground-truth auto-reveal:[/bold green] 1 confirmed True Positive(s).",
+      "revealed": [
+        "20261129T184736Z_c865c61eafe1"
+      ]
+    },
+    {
+      "ts_utc": "2026-11-30T13:31:27.994412+00:00",
+      "ecosystem": "pypi",
+      "level": "warning",
+      "message": "FLAGGED SUSPICIOUS [pypi] cellsafe==0.1.2 (risk=40) -> commit=de395ca85d71... ots=pending"
+    },
+    {
+      "ts_utc": "2026-11-30T13:30:48.836148+00:00",
+      "ecosystem": "pypi",
+      "level": "warning",
+      "message": "FLAGGED SUSPICIOUS [pypi] crowsnest==0.0.147 (risk=65) -> commit=317c4b61300e... ots=pending"
+    },
+    {
+      "ts_utc": "2026-11-30T13:29:59.795999+00:00",
+      "level": "info",
+      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (3 file(s)).",
+      "repo": "ahmedharib/cli-guard-ledger",
+      "uploaded": [
+        "ledger.jsonl",
+        "ots/20261130T132729Z_733bb4ac3af5.ots",
+        "public_snapshot.json"
+      ]
+    },
+    {
       "ts_utc": "2026-11-30T13:28:53.928611+00:00",
       "level": "info",
       "message": "[green]Auto OTS upgrade:[/green] 149/189 proof(s) confirmed in Bitcoin.",
@@ -26687,53 +26754,6 @@
       "uploaded": [
         "ledger.jsonl",
         "ots/20261129T235245Z_47ea32d02921.ots",
-        "public_snapshot.json"
-      ]
-    },
-    {
-      "ts_utc": "2026-11-29T23:52:52.025476+00:00",
-      "level": "warning",
-      "message": "FLAGGED SUSPICIOUS @litfamily/litgravity@0.1.22 (risk=95) -> commit=5983d95a27f8... ots=pending",
-      "finding_id": "20261129T235245Z_47ea32d02921",
-      "package": "@litfamily/litgravity@0.1.22",
-      "verdict": "suspicious",
-      "risk_score": 95,
-      "ots_status": "pending"
-    },
-    {
-      "ts_utc": "2026-11-29T23:52:18.292825+00:00",
-      "level": "info",
-      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (3 file(s)).",
-      "repo": "ahmedharib/cli-guard-ledger",
-      "uploaded": [
-        "ledger.jsonl",
-        "ots/20261129T235120Z_09cd4d09be41.ots",
-        "public_snapshot.json"
-      ]
-    },
-    {
-      "ts_utc": "2026-11-29T23:51:26.553601+00:00",
-      "level": "warning",
-      "message": "FLAGGED SUSPICIOUS @litfamily/lithermes@1.0.52 (risk=45) -> commit=9c406fbeb8cb... ots=pending",
-      "finding_id": "20261129T235120Z_09cd4d09be41",
-      "package": "@litfamily/lithermes@1.0.52",
-      "verdict": "suspicious",
-      "risk_score": 45,
-      "ots_status": "pending"
-    },
-    {
-      "ts_utc": "2026-11-29T23:51:06.500255+00:00",
-      "level": "info",
-      "message": "[dim]Skipped @agent-native/core@0.236.0-nightly-20261129212306: Tarball exceeds max file count (5000).[/dim]"
-    },
-    {
-      "ts_utc": "2026-11-29T23:50:43.465656+00:00",
-      "level": "info",
-      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (3 file(s)).",
-      "repo": "ahmedharib/cli-guard-ledger",
-      "uploaded": [
-        "ledger.jsonl",
-        "ots/20261129T234941Z_5acc613a9d96.ots",
         "public_snapshot.json"
       ]
     }
