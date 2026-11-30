@@ -4,18 +4,18 @@
   "repo_url": "",
   "public_api_url": "https://cli-guard.onrender.com",
   "ledger_repo": "ahmedharib/cli-guard-ledger",
-  "generated_at_utc": "2026-11-30T14:03:23.680901+00:00",
+  "generated_at_utc": "2026-11-30T14:07:17.144341+00:00",
   "provider": "meta",
   "model": "muse-spark-1.2",
-  "last_seq": "148670813",
+  "last_seq": "148671064",
   "metrics": {
-    "total_scanned": 4239,
+    "total_scanned": 4240,
     "malicious": 5,
-    "suspicious": 171,
+    "suspicious": 172,
     "benign": 4063,
-    "ledger_commitments": 209,
+    "ledger_commitments": 211,
     "ots_confirmed": 149,
-    "ots_pending": 59,
+    "ots_pending": 61,
     "ots_errors": 0
   },
   "findings": [
@@ -18070,6 +18070,26 @@
   ],
   "ledger": [
     {
+      "finding_id": "20261130T140638Z_2062cecdf635",
+      "commitment_sha256": "7851400014fc90e78e0b9c073ed5a7cdf931186b92dac181317c4e1ba5dfd9f3",
+      "detected_at_utc": "2026-11-30T14:06:38.455508+00:00",
+      "verdict": "suspicious",
+      "risk_score": 75,
+      "ots_file": "20261130T140638Z_2062cecdf635.ots",
+      "ots_status": "pending",
+      "status": "committed"
+    },
+    {
+      "finding_id": "20261130T140545Z_7b4687035102",
+      "commitment_sha256": "1e42fca7afa035b0cce53098643c950c67b5f4ffe46ed4a435044d7518c11ebf",
+      "detected_at_utc": "2026-11-30T14:05:45.260529+00:00",
+      "verdict": "suspicious",
+      "risk_score": 65,
+      "ots_file": "20261130T140545Z_7b4687035102.ots",
+      "ots_status": "pending",
+      "status": "committed"
+    },
+    {
       "finding_id": "20261130T140317Z_871055c537c8",
       "commitment_sha256": "579e8e056daf4cb6be8f67dd6e3cc17856acab353f72e0a762e88655235da2b2",
       "detected_at_utc": "2026-11-30T14:03:17.537992+00:00",
@@ -20465,35 +20485,26 @@
       "bitcoin_block_height": 978097,
       "bitcoin_block_time_utc": "2026-11-29T17:21:38+00:00",
       "bitcoin_merkle_verified": true
-    },
-    {
-      "finding_id": "20261129T163441Z_ca60c3f7c2c0",
-      "commitment_sha256": "8ffa05d369c3410b2a371559349b0fb98fce123bcb7fe4c4f4d650a586939a6d",
-      "detected_at_utc": "2026-11-29T16:34:41.973524+00:00",
-      "verdict": "suspicious",
-      "risk_score": 70,
-      "ots_file": "20261129T163441Z_ca60c3f7c2c0.ots",
-      "ots_status": "confirmed",
-      "status": "committed",
-      "bitcoin_block_height": 978095,
-      "bitcoin_block_time_utc": "2026-11-29T16:58:25+00:00",
-      "bitcoin_merkle_verified": true
-    },
-    {
-      "finding_id": "20261129T163028Z_f89db2b82e9c",
-      "commitment_sha256": "4c9b8689ca9d576cddabacadbfc5ac214fdbec83e842f8dc6608af96fa643100",
-      "detected_at_utc": "2026-11-29T16:30:28.259114+00:00",
-      "verdict": "suspicious",
-      "risk_score": 70,
-      "ots_file": "20261129T163028Z_f89db2b82e9c.ots",
-      "ots_status": "confirmed",
-      "status": "committed",
-      "bitcoin_block_height": 978093,
-      "bitcoin_block_time_utc": "2026-11-29T16:47:23+00:00",
-      "bitcoin_merkle_verified": true
     }
   ],
   "scanned_packages": [
+    {
+      "ecosystem": "npm",
+      "name": "[redacted:20261130T140317Z_871055c537c8]",
+      "version": "*",
+      "integrity": "sha512-Ennep9R0v+6gLUTgd6Uatsesc8fHcb3QQPhhiaiZSQ1/iKVOeaQkQVDVUVE2kPeY6nf1vvIpSZ87EkW7QxK55A==",
+      "published_at": "2026-11-30T13:11:51.489000+00:00",
+      "scanned_at": "2026-11-30T14:04:32.497960+00:00",
+      "scan_source": "monitor",
+      "verdict": "suspicious",
+      "risk_score": 40,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff"
+      ],
+      "summary": "Salted SHA-256 commitment pending independent OSV/npm confirmation.",
+      "finding_id": "20261130T140317Z_871055c537c8"
+    },
     {
       "ecosystem": "npm",
       "name": "@beyondwork/wb-cli",
@@ -25208,32 +25219,51 @@
       ],
       "summary": "Clean static AST, metadata, and advisory check.",
       "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@prisma/orm-family-mongo",
-      "version": "8.0.1-dev.20",
-      "integrity": "sha512-p1DuQuttCfjWGiFo6R1+QoW3oC4DdGaO4e2UiKwHoqI42erGMZhOVhYdo8mpUJCuDZnAwWC0MGoiNECNdfFl8g==",
-      "published_at": "2026-11-30T13:09:43.034000+00:00",
-      "scanned_at": "2026-11-30T13:33:45.551568+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 0,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
     }
   ],
   "logs": [
     {
+      "ts_utc": "2026-11-30T14:07:14.891409+00:00",
+      "level": "info",
+      "message": "[green]Auto OTS upgrade:[/green] 149/208 proof(s) confirmed in Bitcoin.",
+      "confirmed": 149,
+      "total": 208
+    },
+    {
+      "ts_utc": "2026-11-30T14:06:42.462787+00:00",
+      "ecosystem": "pypi",
+      "level": "warning",
+      "message": "FLAGGED SUSPICIOUS [pypi] udata==17.30.1.dev1 (risk=75, static-only: daily LLM cap) -> commit=7851400014fc... ots=pending"
+    },
+    {
+      "ts_utc": "2026-11-30T14:05:49.230194+00:00",
+      "ecosystem": "pypi",
+      "level": "warning",
+      "message": "FLAGGED SUSPICIOUS [pypi] thingsboard-cli==4.4.1 (risk=65, static-only: daily LLM cap) -> commit=1e42fca7afa0... ots=pending"
+    },
+    {
+      "ts_utc": "2026-11-30T14:05:45.258259+00:00",
+      "ecosystem": "pypi",
+      "level": "warning",
+      "message": "[yellow]Daily LLM cap (80/day) reached for 2026-11-30; continuing Layer 0+1 static scan only.[/yellow]"
+    },
+    {
+      "ts_utc": "2026-11-30T14:04:32.496118+00:00",
+      "level": "info",
+      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (3 file(s)).",
+      "repo": "ahmedharib/cli-guard-ledger",
+      "uploaded": [
+        "ledger.jsonl",
+        "ots/20261130T140317Z_871055c537c8.ots",
+        "public_snapshot.json"
+      ]
+    },
+    {
       "ts_utc": "2026-11-30T14:03:21.582342+00:00",
       "level": "warning",
-      "message": "FLAGGED SUSPICIOUS @itfin/components@1.7.0-dev.e8b611d (risk=40) -> commit=579e8e056daf... ots=pending",
+      "message": "FLAGGED SUSPICIOUS [redacted:20261130T140317Z_871055c537c8] (risk=40) -> commit=579e8e056daf... ots=pending",
       "finding_id": "20261130T140317Z_871055c537c8",
-      "package": "@itfin/components@1.7.0-dev.e8b611d",
+      "package": "[redacted:20261130T140317Z_871055c537c8]",
       "verdict": "suspicious",
       "risk_score": 40,
       "ots_status": "pending"
@@ -26386,37 +26416,6 @@
       "ts_utc": "2026-11-30T01:17:39.207215+00:00",
       "level": "info",
       "message": "[dim]Skipped @trycua/cua-win32-x64-msvc@0.31.7: Tarball exceeds max download size (52428800 bytes).[/dim]"
-    },
-    {
-      "ts_utc": "2026-11-30T01:17:22.164625+00:00",
-      "level": "info",
-      "message": "[dim]Skipped @trycua/cua-linux-x64-gnu@0.31.7: Tarball exceeds max download size (52428800 bytes).[/dim]"
-    },
-    {
-      "ts_utc": "2026-11-30T01:15:08.773080+00:00",
-      "level": "info",
-      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (1 file(s)).",
-      "repo": "ahmedharib/cli-guard-ledger",
-      "uploaded": [
-        "public_snapshot.json"
-      ]
-    },
-    {
-      "ts_utc": "2026-11-30T01:14:21.356186+00:00",
-      "level": "info",
-      "message": "[green]Auto OTS upgrade:[/green] 115/143 proof(s) confirmed in Bitcoin.",
-      "confirmed": 115,
-      "total": 143
-    },
-    {
-      "ts_utc": "2026-11-30T01:11:55.156971+00:00",
-      "level": "info",
-      "message": "[dim]Skipped @qwen-code/qwen-code@0.29.0-nightly.20261129.d038c00f: Tarball exceeds max uncompressed size (104857600 bytes).[/dim]"
-    },
-    {
-      "ts_utc": "2026-11-30T01:11:47.282650+00:00",
-      "level": "info",
-      "message": "[dim]Skipped @stacksjs/iconify-material-symbols-light@0.2.968: Tarball exceeds max file count (5000).[/dim]"
     }
   ]
 }
