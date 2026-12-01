@@ -4,18 +4,18 @@
   "repo_url": "",
   "public_api_url": "",
   "ledger_repo": "ahmedharib/cli-guard-ledger",
-  "generated_at_utc": "2026-12-01T11:48:49.319947+00:00",
+  "generated_at_utc": "2026-12-01T11:49:10.318021+00:00",
   "provider": "meta",
   "model": "muse-spark-1.3",
   "last_seq": "148935648",
   "metrics": {
-    "total_scanned": 524,
+    "total_scanned": 525,
     "malicious": 0,
-    "suspicious": 18,
+    "suspicious": 19,
     "benign": 506,
-    "ledger_commitments": 19,
+    "ledger_commitments": 20,
     "ots_confirmed": 0,
-    "ots_pending": 19,
+    "ots_pending": 20,
     "ots_errors": 0
   },
   "findings": [
@@ -7196,6 +7196,16 @@
   ],
   "ledger": [
     {
+      "finding_id": "20261201T114901Z_e3e46be82677",
+      "commitment_sha256": "39f972668a61414b6cb44299ee65ea0c51e12d94484eae81734ecdd3d5b6683c",
+      "detected_at_utc": "2026-12-01T11:49:01.774999+00:00",
+      "verdict": "suspicious",
+      "risk_score": 40,
+      "ots_file": "20261201T114901Z_e3e46be82677.ots",
+      "ots_status": "pending",
+      "status": "committed"
+    },
+    {
       "finding_id": "20261201T114837Z_63f10cd06556",
       "commitment_sha256": "319936e56b59227fa6846940d47f438dca8dc240e34993c7221b2d26f0aa8bc2",
       "detected_at_utc": "2026-12-01T11:48:37.777649+00:00",
@@ -7387,6 +7397,24 @@
     }
   ],
   "scanned_packages": [
+    {
+      "ecosystem": "npm",
+      "name": "[redacted:20261201T114837Z_63f10cd06556]",
+      "version": "*",
+      "integrity": "sha512-dN7zfNoTwx56TARzaytNRWQebOWzCLa4UEMYzBa/mp3tixdBYWYn7mtz2QZs2sSU44Rwin0dj2hnwaevYKcRZg==",
+      "published_at": "2026-12-01T11:15:51.995000+00:00",
+      "scanned_at": "2026-12-01T11:49:01.631962+00:00",
+      "scan_source": "monitor",
+      "verdict": "suspicious",
+      "risk_score": 90,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff",
+        "layer2_triage_llm"
+      ],
+      "summary": "Salted SHA-256 commitment pending independent OSV/npm confirmation.",
+      "finding_id": "20261201T114837Z_63f10cd06556"
+    },
     {
       "ecosystem": "npm",
       "name": "[redacted:20261201T114728Z_5cbd50f948f9]",
@@ -12364,32 +12392,36 @@
       ],
       "summary": "Clean static AST, metadata, and advisory check.",
       "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "relay-harness",
-      "version": "0.6.5",
-      "integrity": "sha512-294aAzcl4nOVpQcQqo//cdtT0ZEhGFRJiC2CEFCJJGA6E9c8EMrRr22kcuBCvQe77x23gNG3kEIkvyFFBAq+mg==",
-      "published_at": "2026-12-01T11:12:17.781000+00:00",
-      "scanned_at": "2026-12-01T11:16:11.348289+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 0,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
     }
   ],
   "logs": [
     {
+      "ts_utc": "2026-12-01T11:49:08.300349+00:00",
+      "level": "warning",
+      "message": "FLAGGED SUSPICIOUS @usine/server@0.6.1-next.707.g91a77fb.1.1 (risk=40) -> commit=39f972668a61... ots=pending",
+      "finding_id": "20261201T114901Z_e3e46be82677",
+      "package": "@usine/server@0.6.1-next.707.g91a77fb.1.1",
+      "verdict": "suspicious",
+      "risk_score": 40,
+      "ots_status": "pending"
+    },
+    {
+      "ts_utc": "2026-12-01T11:49:01.535954+00:00",
+      "level": "info",
+      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (3 file(s)).",
+      "repo": "ahmedharib/cli-guard-ledger",
+      "uploaded": [
+        "ledger.jsonl",
+        "ots/20261201T114837Z_63f10cd06556.ots",
+        "public_snapshot.json"
+      ]
+    },
+    {
       "ts_utc": "2026-12-01T11:48:45.499107+00:00",
       "level": "warning",
-      "message": "FLAGGED SUSPICIOUS @capillarytech/cap-hydra-web-sdk@1.10.8-beta.feat-pkg-migration-under-org.1 (risk=90) -> commit=319936e56b59... ots=pending",
+      "message": "FLAGGED SUSPICIOUS [redacted:20261201T114837Z_63f10cd06556] (risk=90) -> commit=319936e56b59... ots=pending",
       "finding_id": "20261201T114837Z_63f10cd06556",
-      "package": "@capillarytech/cap-hydra-web-sdk@1.10.8-beta.feat-pkg-migration-under-org.1",
+      "package": "[redacted:20261201T114837Z_63f10cd06556]",
       "verdict": "suspicious",
       "risk_score": 90,
       "ots_status": "pending"
