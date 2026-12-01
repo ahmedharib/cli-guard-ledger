@@ -4,18 +4,18 @@
   "repo_url": "",
   "public_api_url": "",
   "ledger_repo": "ahmedharib/cli-guard-ledger",
-  "generated_at_utc": "2026-12-01T12:28:41.485709+00:00",
+  "generated_at_utc": "2026-12-01T12:29:04.517578+00:00",
   "provider": "meta",
   "model": "muse-spark-1.3",
   "last_seq": "148936741",
   "metrics": {
-    "total_scanned": 932,
+    "total_scanned": 933,
     "malicious": 0,
-    "suspicious": 33,
+    "suspicious": 34,
     "benign": 899,
-    "ledger_commitments": 34,
+    "ledger_commitments": 35,
     "ots_confirmed": 16,
-    "ots_pending": 18,
+    "ots_pending": 19,
     "ots_errors": 0
   },
   "findings": [
@@ -7196,6 +7196,16 @@
   ],
   "ledger": [
     {
+      "finding_id": "20261201T122857Z_4b410fda576a",
+      "commitment_sha256": "f690ef321bef87d078cb1bbd5862f10ff84c0080b60dafe43b8c6ca7185c59e5",
+      "detected_at_utc": "2026-12-01T12:28:57.535523+00:00",
+      "verdict": "suspicious",
+      "risk_score": 40,
+      "ots_file": "20261201T122857Z_4b410fda576a.ots",
+      "ots_status": "pending",
+      "status": "committed"
+    },
+    {
       "finding_id": "20261201T122834Z_a39d192c2266",
       "commitment_sha256": "67bee1c5c5456ab3f0d35fec63af757796d66cbc1565336b722e2beadae0e691",
       "detected_at_utc": "2026-12-01T12:28:34.612575+00:00",
@@ -7585,6 +7595,23 @@
     }
   ],
   "scanned_packages": [
+    {
+      "ecosystem": "npm",
+      "name": "[redacted:20261201T122834Z_a39d192c2266]",
+      "version": "*",
+      "integrity": "sha512-2agdFisCYJhFb0UplqRYn6+WzRpFJyvsOnMP54PXkpMJqPRcIFfC5+NGklDGWxKeBvVLnuoYUDxRfk2yMV4iwQ==",
+      "published_at": "2026-12-01T11:19:43.043000+00:00",
+      "scanned_at": "2026-12-01T12:28:57.531524+00:00",
+      "scan_source": "monitor",
+      "verdict": "suspicious",
+      "risk_score": 40,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff"
+      ],
+      "summary": "Salted SHA-256 commitment pending independent OSV/npm confirmation.",
+      "finding_id": "20261201T122834Z_a39d192c2266"
+    },
     {
       "ecosystem": "npm",
       "name": "@jumoo/usync-publisher-assets",
@@ -12657,32 +12684,36 @@
       ],
       "summary": "Clean static AST, metadata, and advisory check.",
       "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@elementor/editor-editing-panel",
-      "version": "4.5.0-1254",
-      "integrity": "sha512-07G9bFMMmP0G6S2Zcai97QA1IuNaer7fk2IOWJ+QjinFunyRc5A8uaBmhm7DJFNawlZAr042RTo98+mtlsrnLQ==",
-      "published_at": "2026-12-01T10:50:00.788000+00:00",
-      "scanned_at": "2026-12-01T11:57:16.398117+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 0,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
     }
   ],
   "logs": [
     {
+      "ts_utc": "2026-12-01T12:29:03.420903+00:00",
+      "level": "warning",
+      "message": "FLAGGED SUSPICIOUS @streamscloud/kit@1.0.4 (risk=40) -> commit=f690ef321bef... ots=pending",
+      "finding_id": "20261201T122857Z_4b410fda576a",
+      "package": "@streamscloud/kit@1.0.4",
+      "verdict": "suspicious",
+      "risk_score": 40,
+      "ots_status": "pending"
+    },
+    {
+      "ts_utc": "2026-12-01T12:28:57.529523+00:00",
+      "level": "info",
+      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (3 file(s)).",
+      "repo": "ahmedharib/cli-guard-ledger",
+      "uploaded": [
+        "ledger.jsonl",
+        "ots/20261201T122834Z_a39d192c2266.ots",
+        "public_snapshot.json"
+      ]
+    },
+    {
       "ts_utc": "2026-12-01T12:28:40.323560+00:00",
       "level": "warning",
-      "message": "FLAGGED SUSPICIOUS @wisecom/atlas-sdk@7.4.0 (risk=40) -> commit=67bee1c5c545... ots=pending",
+      "message": "FLAGGED SUSPICIOUS [redacted:20261201T122834Z_a39d192c2266] (risk=40) -> commit=67bee1c5c545... ots=pending",
       "finding_id": "20261201T122834Z_a39d192c2266",
-      "package": "@wisecom/atlas-sdk@7.4.0",
+      "package": "[redacted:20261201T122834Z_a39d192c2266]",
       "verdict": "suspicious",
       "risk_score": 40,
       "ots_status": "pending"
