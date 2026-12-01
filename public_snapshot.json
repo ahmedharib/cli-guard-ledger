@@ -4,18 +4,18 @@
   "repo_url": "",
   "public_api_url": "",
   "ledger_repo": "ahmedharib/cli-guard-ledger",
-  "generated_at_utc": "2026-12-01T12:09:25.531510+00:00",
+  "generated_at_utc": "2026-12-01T12:10:59.605582+00:00",
   "provider": "meta",
   "model": "muse-spark-1.3",
   "last_seq": "148936079",
   "metrics": {
-    "total_scanned": 706,
+    "total_scanned": 707,
     "malicious": 0,
-    "suspicious": 25,
+    "suspicious": 26,
     "benign": 681,
-    "ledger_commitments": 26,
+    "ledger_commitments": 27,
     "ots_confirmed": 0,
-    "ots_pending": 26,
+    "ots_pending": 27,
     "ots_errors": 0
   },
   "findings": [
@@ -7196,6 +7196,16 @@
   ],
   "ledger": [
     {
+      "finding_id": "20261201T121052Z_041a6bf24fca",
+      "commitment_sha256": "31b70fac685cd8e7485173a0a931521073acece4ea60f95e0f46c67b3e09b773",
+      "detected_at_utc": "2026-12-01T12:10:52.482081+00:00",
+      "verdict": "suspicious",
+      "risk_score": 70,
+      "ots_file": "20261201T121052Z_041a6bf24fca.ots",
+      "ots_status": "pending",
+      "status": "committed"
+    },
+    {
       "finding_id": "20261201T120917Z_6778c4707d92",
       "commitment_sha256": "08490709761b0a38da6dfc5cef983598bca99a5d26024277114e052976b572aa",
       "detected_at_utc": "2026-12-01T12:09:17.195467+00:00",
@@ -7457,6 +7467,24 @@
     }
   ],
   "scanned_packages": [
+    {
+      "ecosystem": "npm",
+      "name": "[redacted:20261201T120917Z_6778c4707d92]",
+      "version": "*",
+      "integrity": "sha512-DBvG3w5Zn6RoQHAmH4qWTT7ShixOWOftWB4dCfVxzP5A63fZhSCgwPcz+F3J2YK14rMxayjRluA/9Ss8myDdEA==",
+      "published_at": "2026-12-01T10:43:19.681000+00:00",
+      "scanned_at": "2026-12-01T12:09:46.441299+00:00",
+      "scan_source": "monitor",
+      "verdict": "suspicious",
+      "risk_score": 65,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff",
+        "layer2_triage_llm"
+      ],
+      "summary": "Salted SHA-256 commitment pending independent OSV/npm confirmation.",
+      "finding_id": "20261201T120917Z_6778c4707d92"
+    },
     {
       "ecosystem": "npm",
       "name": "[redacted:20261201T120602Z_e8c134b82f4f]",
@@ -12512,32 +12540,36 @@
       ],
       "summary": "Clean static AST, metadata, and advisory check.",
       "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@imferno/schema",
-      "version": "3.0.2-test-robust-timing-checks.8711c4e",
-      "integrity": "sha512-/I7T51P278iTy5c+XzFdMBhG87RT+ID3dXnc8ZXAXmsrMKxav9SpNsFd8q+WRTsXOqi9BjsctBpkZZ4zCmr2wA==",
-      "published_at": "2026-12-01T11:02:27.822000+00:00",
-      "scanned_at": "2026-12-01T11:40:55.445222+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 0,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
     }
   ],
   "logs": [
     {
+      "ts_utc": "2026-12-01T12:10:58.727250+00:00",
+      "level": "warning",
+      "message": "FLAGGED SUSPICIOUS @intent-hq/web@2.407.7 (risk=70) -> commit=31b70fac685c... ots=pending",
+      "finding_id": "20261201T121052Z_041a6bf24fca",
+      "package": "@intent-hq/web@2.407.7",
+      "verdict": "suspicious",
+      "risk_score": 70,
+      "ots_status": "pending"
+    },
+    {
+      "ts_utc": "2026-12-01T12:09:46.330268+00:00",
+      "level": "info",
+      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (3 file(s)).",
+      "repo": "ahmedharib/cli-guard-ledger",
+      "uploaded": [
+        "ledger.jsonl",
+        "ots/20261201T120917Z_6778c4707d92.ots",
+        "public_snapshot.json"
+      ]
+    },
+    {
       "ts_utc": "2026-12-01T12:09:23.557229+00:00",
       "level": "warning",
-      "message": "FLAGGED SUSPICIOUS @pkcprotocol/pkc-js@0.0.169 (risk=65) -> commit=08490709761b... ots=pending",
+      "message": "FLAGGED SUSPICIOUS [redacted:20261201T120917Z_6778c4707d92] (risk=65) -> commit=08490709761b... ots=pending",
       "finding_id": "20261201T120917Z_6778c4707d92",
-      "package": "@pkcprotocol/pkc-js@0.0.169",
+      "package": "[redacted:20261201T120917Z_6778c4707d92]",
       "verdict": "suspicious",
       "risk_score": 65,
       "ots_status": "pending"
