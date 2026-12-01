@@ -4,7 +4,7 @@
   "repo_url": "",
   "public_api_url": "",
   "ledger_repo": "ahmedharib/cli-guard-ledger",
-  "generated_at_utc": "2026-12-01T15:42:13.277884+00:00",
+  "generated_at_utc": "2026-12-01T15:43:14.661001+00:00",
   "provider": "meta",
   "model": "muse-spark-1.3",
   "last_seq": "149009658",
@@ -14,8 +14,8 @@
     "suspicious": 55,
     "benign": 1255,
     "ledger_commitments": 55,
-    "ots_confirmed": 41,
-    "ots_pending": 13,
+    "ots_confirmed": 42,
+    "ots_pending": 12,
     "ots_errors": 1
   },
   "findings": [
@@ -7322,8 +7322,11 @@
       "verdict": "suspicious",
       "risk_score": 100,
       "ots_file": "20261201T143018Z_b02623d04745.ots",
-      "ots_status": "pending",
-      "status": "committed"
+      "ots_status": "confirmed",
+      "status": "committed",
+      "bitcoin_block_height": 978342,
+      "bitcoin_block_time_utc": "2026-12-01T14:31:06+00:00",
+      "bitcoin_merkle_verified": true
     },
     {
       "finding_id": "20261201T124437Z_e7af8a014099",
@@ -12898,6 +12901,34 @@
   ],
   "logs": [
     {
+      "ts_utc": "2026-12-01T15:43:13.498391+00:00",
+      "level": "info",
+      "message": "[green]Auto OTS upgrade:[/green] 42/54 proof(s) confirmed in Bitcoin.",
+      "confirmed": 42,
+      "total": 54
+    },
+    {
+      "ts_utc": "2026-12-01T15:42:38.308551+00:00",
+      "level": "info",
+      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (13 file(s)).",
+      "repo": "ahmedharib/cli-guard-ledger",
+      "uploaded": [
+        "ledger.jsonl",
+        "ots/20261201T153914Z_16a31caa64a5.ots",
+        "ots/20261201T153920Z_6a9f2219b418.ots",
+        "ots/20261201T153938Z_7a77b946815e.ots",
+        "ots/20261201T153948Z_7b9d02f31083.ots",
+        "ots/20261201T153948Z_c27b93bea411.ots",
+        "ots/20261201T153953Z_06249c8830b3.ots",
+        "ots/20261201T153954Z_4275d6131389.ots",
+        "ots/20261201T153957Z_c468bead1ea1.ots",
+        "ots/20261201T154012Z_1bc7247e8b61.ots",
+        "ots/20261201T154111Z_9f2187b2ac5f.ots",
+        "ots/20261201T154206Z_fb7841de394c.ots",
+        "public_snapshot.json"
+      ]
+    },
+    {
       "ts_utc": "2026-12-01T15:42:11.558107+00:00",
       "level": "warning",
       "message": "FLAGGED SUSPICIOUS [redacted:20261201T154206Z_fb7841de394c] (risk=85) -> commit=072c2918011f... ots=pending",
@@ -14211,21 +14242,6 @@
       "ts_utc": "2026-12-01T11:01:08.658976+00:00",
       "level": "error",
       "message": "Ledger GitHub sync failed: Failed creating public ledger repo `https://github.com/ahmedharib/cli-guard-ledger.git` (422): {\"message\":\"Repository creation failed.\",\"errors\":[{\"resource\":\"Repository\",\"code\":\"custom\",\"field\":\"name\",\"message\":\"name already exists on this account\"}],\"documentation_url\":\"https://docs.github.com/rest/repos/repos#create-a-repository-for-the-authenticated-user\",\"status\":\"422\"}"
-    },
-    {
-      "ts_utc": "2026-12-01T11:01:07.878373+00:00",
-      "level": "warning",
-      "message": "FLAGGED SUSPICIOUS [redacted:20261201T110100Z_05698b5e9413] (risk=40) -> commit=20655e82777c... ots=pending",
-      "finding_id": "20261201T110100Z_05698b5e9413",
-      "package": "[redacted:20261201T110100Z_05698b5e9413]",
-      "verdict": "suspicious",
-      "risk_score": 40,
-      "ots_status": "pending"
-    },
-    {
-      "ts_utc": "2026-12-01T11:00:55.470521+00:00",
-      "level": "info",
-      "message": "Initialized live npm checkpoint at update_seq=148931938"
     }
   ]
 }
