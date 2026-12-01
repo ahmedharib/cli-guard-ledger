@@ -4,18 +4,18 @@
   "repo_url": "",
   "public_api_url": "",
   "ledger_repo": "ahmedharib/cli-guard-ledger",
-  "generated_at_utc": "2026-12-01T11:35:26.423419+00:00",
+  "generated_at_utc": "2026-12-01T11:35:52.685747+00:00",
   "provider": "meta",
   "model": "muse-spark-1.3",
   "last_seq": "148935300",
   "metrics": {
-    "total_scanned": 394,
+    "total_scanned": 395,
     "malicious": 0,
-    "suspicious": 12,
+    "suspicious": 13,
     "benign": 382,
-    "ledger_commitments": 13,
+    "ledger_commitments": 14,
     "ots_confirmed": 0,
-    "ots_pending": 13,
+    "ots_pending": 14,
     "ots_errors": 0
   },
   "findings": [
@@ -7196,6 +7196,16 @@
   ],
   "ledger": [
     {
+      "finding_id": "20261201T113539Z_06d7d8270b91",
+      "commitment_sha256": "c56d977454d58729b93de1d56fd56d7bc230ef90c477768779af86269dff682e",
+      "detected_at_utc": "2026-12-01T11:35:39.191246+00:00",
+      "verdict": "suspicious",
+      "risk_score": 60,
+      "ots_file": "20261201T113539Z_06d7d8270b91.ots",
+      "ots_status": "pending",
+      "status": "committed"
+    },
+    {
       "finding_id": "20261201T113521Z_b95c1c49e8fb",
       "commitment_sha256": "d080a06d51ec68f090343656dc32a0c5ff6c0596fd3b3dc2cf87a8a98a9f1ae7",
       "detected_at_utc": "2026-12-01T11:35:21.821539+00:00",
@@ -7327,6 +7337,24 @@
     }
   ],
   "scanned_packages": [
+    {
+      "ecosystem": "npm",
+      "name": "[redacted:20261201T113521Z_b95c1c49e8fb]",
+      "version": "*",
+      "integrity": "sha512-0A3wheZDUgZQZu58/OnneaOG1+veVCg442u9x7jvhJHqEHftT8TolpyGmgF8N0rWkfQeKCFTG1fiInpElwuqXg==",
+      "published_at": "2026-12-01T11:13:53.301000+00:00",
+      "scanned_at": "2026-12-01T11:35:35.784774+00:00",
+      "scan_source": "monitor",
+      "verdict": "suspicious",
+      "risk_score": 85,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff",
+        "layer2_triage_llm"
+      ],
+      "summary": "Salted SHA-256 commitment pending independent OSV/npm confirmation.",
+      "finding_id": "20261201T113521Z_b95c1c49e8fb"
+    },
     {
       "ecosystem": "npm",
       "name": "[redacted:20261201T113358Z_cd2d86722dc1]",
@@ -12163,32 +12191,36 @@
       ],
       "summary": "Clean static AST, metadata, and advisory check.",
       "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@atlassian-test-staging/npm-synth-check",
-      "version": "0.1.148143",
-      "integrity": "sha512-FAMFiYnyIpyuNcotih2r6MC9z3tSyfl1WJ81imjbHPUfifzy+idzfYKI2nHJBjLPkPyG1tgpcSTkf1OsHiBokw==",
-      "published_at": "2026-12-01T10:38:12.666000+00:00",
-      "scanned_at": "2026-12-01T11:06:39.238331+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 0,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
     }
   ],
   "logs": [
     {
+      "ts_utc": "2026-12-01T11:35:45.426936+00:00",
+      "level": "warning",
+      "message": "FLAGGED SUSPICIOUS @seed-hypermedia/apps-ui@0.1.73 (risk=60) -> commit=c56d977454d5... ots=pending",
+      "finding_id": "20261201T113539Z_06d7d8270b91",
+      "package": "@seed-hypermedia/apps-ui@0.1.73",
+      "verdict": "suspicious",
+      "risk_score": 60,
+      "ots_status": "pending"
+    },
+    {
+      "ts_utc": "2026-12-01T11:35:35.782774+00:00",
+      "level": "info",
+      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (3 file(s)).",
+      "repo": "ahmedharib/cli-guard-ledger",
+      "uploaded": [
+        "ledger.jsonl",
+        "ots/20261201T113521Z_b95c1c49e8fb.ots",
+        "public_snapshot.json"
+      ]
+    },
+    {
       "ts_utc": "2026-12-01T11:35:25.669237+00:00",
       "level": "warning",
-      "message": "FLAGGED SUSPICIOUS @marimo-team/islands@0.26.1-dev58 (risk=85) -> commit=d080a06d51ec... ots=pending",
+      "message": "FLAGGED SUSPICIOUS [redacted:20261201T113521Z_b95c1c49e8fb] (risk=85) -> commit=d080a06d51ec... ots=pending",
       "finding_id": "20261201T113521Z_b95c1c49e8fb",
-      "package": "@marimo-team/islands@0.26.1-dev58",
+      "package": "[redacted:20261201T113521Z_b95c1c49e8fb]",
       "verdict": "suspicious",
       "risk_score": 85,
       "ots_status": "pending"
