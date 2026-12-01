@@ -4,18 +4,18 @@
   "repo_url": "",
   "public_api_url": "",
   "ledger_repo": "ahmedharib/cli-guard-ledger",
-  "generated_at_utc": "2026-12-01T11:47:52.605169+00:00",
+  "generated_at_utc": "2026-12-01T11:48:49.319947+00:00",
   "provider": "meta",
   "model": "muse-spark-1.3",
   "last_seq": "148935648",
   "metrics": {
-    "total_scanned": 523,
+    "total_scanned": 524,
     "malicious": 0,
-    "suspicious": 17,
+    "suspicious": 18,
     "benign": 506,
-    "ledger_commitments": 18,
+    "ledger_commitments": 19,
     "ots_confirmed": 0,
-    "ots_pending": 18,
+    "ots_pending": 19,
     "ots_errors": 0
   },
   "findings": [
@@ -7196,6 +7196,16 @@
   ],
   "ledger": [
     {
+      "finding_id": "20261201T114837Z_63f10cd06556",
+      "commitment_sha256": "319936e56b59227fa6846940d47f438dca8dc240e34993c7221b2d26f0aa8bc2",
+      "detected_at_utc": "2026-12-01T11:48:37.777649+00:00",
+      "verdict": "suspicious",
+      "risk_score": 90,
+      "ots_file": "20261201T114837Z_63f10cd06556.ots",
+      "ots_status": "pending",
+      "status": "committed"
+    },
+    {
       "finding_id": "20261201T114728Z_5cbd50f948f9",
       "commitment_sha256": "400e029d505bb13377cb3da31bb2c4441bc6cb05fca4cd786e40170868058bec",
       "detected_at_utc": "2026-12-01T11:47:28.473942+00:00",
@@ -7377,6 +7387,24 @@
     }
   ],
   "scanned_packages": [
+    {
+      "ecosystem": "npm",
+      "name": "[redacted:20261201T114728Z_5cbd50f948f9]",
+      "version": "*",
+      "integrity": "sha512-6ZfdPfTmVXUN/DtUbmqiylHCvmixaEWSPpfkoHWZCTjEdrO1SDWT7RzfRg394Ic7+rQ5Kevebbdi/LM45Li/7g==",
+      "published_at": "2026-12-01T11:15:30.874000+00:00",
+      "scanned_at": "2026-12-01T11:48:37.619625+00:00",
+      "scan_source": "monitor",
+      "verdict": "suspicious",
+      "risk_score": 75,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff",
+        "layer2_triage_llm"
+      ],
+      "summary": "Salted SHA-256 commitment pending independent OSV/npm confirmation.",
+      "finding_id": "20261201T114728Z_5cbd50f948f9"
+    },
     {
       "ecosystem": "npm",
       "name": "@aspizu/factory",
@@ -12353,32 +12381,36 @@
       ],
       "summary": "Clean static AST, metadata, and advisory check.",
       "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@codingame/monaco-vscode-dialogs-service-override",
-      "version": "41.0.0",
-      "integrity": "sha512-OyIPnlExozMJPD9vAph0J4SEE4AyWHlPYZVGclL2bVLcgQO7cHDN6BxpH7/0ZjNlj/O4lQQX2/svmmvIUOggKw==",
-      "published_at": "2026-12-01T11:12:17.280000+00:00",
-      "scanned_at": "2026-12-01T11:16:08.926671+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 0,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
     }
   ],
   "logs": [
     {
+      "ts_utc": "2026-12-01T11:48:45.499107+00:00",
+      "level": "warning",
+      "message": "FLAGGED SUSPICIOUS @capillarytech/cap-hydra-web-sdk@1.10.8-beta.feat-pkg-migration-under-org.1 (risk=90) -> commit=319936e56b59... ots=pending",
+      "finding_id": "20261201T114837Z_63f10cd06556",
+      "package": "@capillarytech/cap-hydra-web-sdk@1.10.8-beta.feat-pkg-migration-under-org.1",
+      "verdict": "suspicious",
+      "risk_score": 90,
+      "ots_status": "pending"
+    },
+    {
+      "ts_utc": "2026-12-01T11:48:37.524111+00:00",
+      "level": "info",
+      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (3 file(s)).",
+      "repo": "ahmedharib/cli-guard-ledger",
+      "uploaded": [
+        "ledger.jsonl",
+        "ots/20261201T114728Z_5cbd50f948f9.ots",
+        "public_snapshot.json"
+      ]
+    },
+    {
       "ts_utc": "2026-12-01T11:47:37.163522+00:00",
       "level": "warning",
-      "message": "FLAGGED SUSPICIOUS @mulmoclaude/core@7.7.0 (risk=75) -> commit=400e029d505b... ots=pending",
+      "message": "FLAGGED SUSPICIOUS [redacted:20261201T114728Z_5cbd50f948f9] (risk=75) -> commit=400e029d505b... ots=pending",
       "finding_id": "20261201T114728Z_5cbd50f948f9",
-      "package": "@mulmoclaude/core@7.7.0",
+      "package": "[redacted:20261201T114728Z_5cbd50f948f9]",
       "verdict": "suspicious",
       "risk_score": 75,
       "ots_status": "pending"
