@@ -4,7 +4,7 @@
   "repo_url": "",
   "public_api_url": "",
   "ledger_repo": "ahmedharib/cli-guard-ledger",
-  "generated_at_utc": "2026-12-01T20:55:46.872017+00:00",
+  "generated_at_utc": "2026-12-01T20:59:30.954564+00:00",
   "provider": "meta",
   "model": "muse-spark-1.3",
   "last_seq": "149078984",
@@ -14,8 +14,8 @@
     "suspicious": 165,
     "benign": 2082,
     "ledger_commitments": 165,
-    "ots_confirmed": 100,
-    "ots_pending": 64,
+    "ots_confirmed": 101,
+    "ots_pending": 63,
     "ots_errors": 1
   },
   "findings": [
@@ -7832,8 +7832,11 @@
       "verdict": "suspicious",
       "risk_score": 95,
       "ots_file": "20261201T194753Z_bc8c88bef62c.ots",
-      "ots_status": "pending",
-      "status": "committed"
+      "ots_status": "confirmed",
+      "status": "committed",
+      "bitcoin_block_height": 978374,
+      "bitcoin_block_time_utc": "2026-12-01T19:53:24+00:00",
+      "bitcoin_merkle_verified": true
     },
     {
       "finding_id": "20261201T163337Z_3fd35a659dd1",
@@ -14126,6 +14129,51 @@
   ],
   "logs": [
     {
+      "ts_utc": "2026-12-01T20:59:28.592810+00:00",
+      "level": "info",
+      "message": "[green]Auto OTS upgrade:[/green] 101/164 proof(s) confirmed in Bitcoin.",
+      "confirmed": 101,
+      "total": 164
+    },
+    {
+      "ts_utc": "2026-12-01T20:56:36.595071+00:00",
+      "level": "info",
+      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (30 file(s)).",
+      "repo": "ahmedharib/cli-guard-ledger",
+      "uploaded": [
+        "ledger.jsonl",
+        "ots/20261201T203758Z_2c42d5ae12fa.ots",
+        "ots/20261201T203807Z_c8450e8f65aa.ots",
+        "ots/20261201T203814Z_63a64e955940.ots",
+        "ots/20261201T203831Z_435636758fee.ots",
+        "ots/20261201T203831Z_b0a38b92334e.ots",
+        "ots/20261201T203843Z_9d77a0e3d00e.ots",
+        "ots/20261201T203854Z_5c3d775fb35e.ots",
+        "ots/20261201T203911Z_1fd5efee8a54.ots",
+        "ots/20261201T203912Z_54d514ab4493.ots",
+        "ots/20261201T203935Z_7ed93f260a8b.ots",
+        "ots/20261201T204018Z_63bfd6784f15.ots",
+        "ots/20261201T204148Z_3ce7617cefc1.ots",
+        "ots/20261201T204200Z_f7d4f79bb1f0.ots",
+        "ots/20261201T204207Z_1b2a125f3992.ots",
+        "ots/20261201T204208Z_c474af27bc24.ots",
+        "ots/20261201T204351Z_3483d855584c.ots",
+        "ots/20261201T204547Z_b6d0793e4b53.ots",
+        "ots/20261201T204557Z_3e6e0939aaa5.ots",
+        "ots/20261201T204604Z_380b9c3f9d29.ots",
+        "ots/20261201T204607Z_726d838529ee.ots",
+        "ots/20261201T204746Z_68b94b8ffd8a.ots",
+        "ots/20261201T204758Z_7bc3cb9aef13.ots",
+        "ots/20261201T204857Z_e6b9961ceb38.ots",
+        "ots/20261201T204910Z_f42ef8539ec4.ots",
+        "ots/20261201T204933Z_bd509abe95e0.ots",
+        "ots/20261201T205219Z_6eeee7324026.ots",
+        "ots/20261201T205235Z_cbaa63355813.ots",
+        "ots/20261201T205440Z_55081554e880.ots",
+        "public_snapshot.json"
+      ]
+    },
+    {
       "ts_utc": "2026-12-01T20:54:47.561643+00:00",
       "level": "warning",
       "message": "FLAGGED SUSPICIOUS [redacted:20261201T205440Z_55081554e880] (risk=100) -> commit=ef7bdb38ff8e... ots=pending",
@@ -15498,26 +15546,6 @@
       "package": "[redacted:20261201T155819Z_39aa2fa62902]",
       "verdict": "suspicious",
       "risk_score": 60,
-      "ots_status": "pending"
-    },
-    {
-      "ts_utc": "2026-12-01T15:58:20.989151+00:00",
-      "level": "warning",
-      "message": "FLAGGED SUSPICIOUS [redacted:20261201T155813Z_e80a8589a6b5] (risk=100) -> commit=dbdc870c8781... ots=pending",
-      "finding_id": "20261201T155813Z_e80a8589a6b5",
-      "package": "[redacted:20261201T155813Z_e80a8589a6b5]",
-      "verdict": "suspicious",
-      "risk_score": 100,
-      "ots_status": "pending"
-    },
-    {
-      "ts_utc": "2026-12-01T15:58:07.748027+00:00",
-      "level": "warning",
-      "message": "FLAGGED SUSPICIOUS [redacted:20261201T155801Z_4f5a9b8d5764] (risk=80) -> commit=e113e3d06f63... ots=pending",
-      "finding_id": "20261201T155801Z_4f5a9b8d5764",
-      "package": "[redacted:20261201T155801Z_4f5a9b8d5764]",
-      "verdict": "suspicious",
-      "risk_score": 80,
       "ots_status": "pending"
     }
   ]
