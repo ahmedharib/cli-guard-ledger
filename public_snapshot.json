@@ -4,7 +4,7 @@
   "repo_url": "",
   "public_api_url": "",
   "ledger_repo": "ahmedharib/cli-guard-ledger",
-  "generated_at_utc": "2026-12-02T11:09:21.906870+00:00",
+  "generated_at_utc": "2026-12-02T11:11:49.414472+00:00",
   "provider": "meta",
   "model": "muse-spark-1.3",
   "last_seq": "149214510",
@@ -14,8 +14,8 @@
     "suspicious": 834,
     "benign": 6031,
     "ledger_commitments": 841,
-    "ots_confirmed": 800,
-    "ots_pending": 40,
+    "ots_confirmed": 804,
+    "ots_pending": 36,
     "ots_errors": 1
   },
   "findings": [
@@ -7562,8 +7562,11 @@
       "verdict": "suspicious",
       "risk_score": 100,
       "ots_file": "20261202T100554Z_c9b67f39c173.ots",
-      "ots_status": "pending",
-      "status": "committed"
+      "ots_status": "confirmed",
+      "status": "committed",
+      "bitcoin_block_height": 978457,
+      "bitcoin_block_time_utc": "2026-12-02T10:15:13+00:00",
+      "bitcoin_merkle_verified": true
     },
     {
       "finding_id": "20261202T100306Z_65db70ea5af6",
@@ -7572,8 +7575,11 @@
       "verdict": "suspicious",
       "risk_score": 100,
       "ots_file": "20261202T100306Z_65db70ea5af6.ots",
-      "ots_status": "pending",
-      "status": "committed"
+      "ots_status": "confirmed",
+      "status": "committed",
+      "bitcoin_block_height": 978458,
+      "bitcoin_block_time_utc": "2026-12-02T10:16:42+00:00",
+      "bitcoin_merkle_verified": true
     },
     {
       "finding_id": "20261202T095946Z_d3d181e3c8ec",
@@ -7582,8 +7588,11 @@
       "verdict": "suspicious",
       "risk_score": 90,
       "ots_file": "20261202T095946Z_d3d181e3c8ec.ots",
-      "ots_status": "pending",
-      "status": "committed"
+      "ots_status": "confirmed",
+      "status": "committed",
+      "bitcoin_block_height": 978458,
+      "bitcoin_block_time_utc": "2026-12-02T10:16:42+00:00",
+      "bitcoin_merkle_verified": true
     },
     {
       "finding_id": "20261202T095945Z_c2d8160a661a",
@@ -7592,8 +7601,11 @@
       "verdict": "suspicious",
       "risk_score": 80,
       "ots_file": "20261202T095945Z_c2d8160a661a.ots",
-      "ots_status": "pending",
-      "status": "committed"
+      "ots_status": "confirmed",
+      "status": "committed",
+      "bitcoin_block_height": 978457,
+      "bitcoin_block_time_utc": "2026-12-02T10:15:13+00:00",
+      "bitcoin_merkle_verified": true
     },
     {
       "finding_id": "20261202T095632Z_1d081b7e6daf",
@@ -14520,6 +14532,26 @@
   ],
   "logs": [
     {
+      "ts_utc": "2026-12-02T11:11:36.903618+00:00",
+      "level": "info",
+      "message": "[green]Auto OTS upgrade:[/green] 804/840 proof(s) confirmed in Bitcoin.",
+      "confirmed": 804,
+      "total": 840
+    },
+    {
+      "ts_utc": "2026-12-02T11:09:39.972248+00:00",
+      "level": "info",
+      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (5 file(s)).",
+      "repo": "ahmedharib/cli-guard-ledger",
+      "uploaded": [
+        "ledger.jsonl",
+        "ots/20261202T110503Z_0440e10e396d.ots",
+        "ots/20261202T110523Z_d314693c58b5.ots",
+        "ots/20261202T110903Z_20721497dea1.ots",
+        "public_snapshot.json"
+      ]
+    },
+    {
       "ts_utc": "2026-12-02T11:09:09.041648+00:00",
       "level": "warning",
       "message": "FLAGGED SUSPICIOUS [redacted:20261202T110903Z_20721497dea1] (risk=100) -> commit=41e2bd8fc914... ots=pending",
@@ -16093,29 +16125,6 @@
       "verdict": "suspicious",
       "risk_score": 70,
       "ots_status": "pending"
-    },
-    {
-      "ts_utc": "2026-12-02T08:49:50.818102+00:00",
-      "level": "warning",
-      "message": "FLAGGED SUSPICIOUS [redacted:20261202T084944Z_8bc269da3800] (risk=45) -> commit=04f23ee15b7d... ots=pending",
-      "finding_id": "20261202T084944Z_8bc269da3800",
-      "package": "[redacted:20261202T084944Z_8bc269da3800]",
-      "verdict": "suspicious",
-      "risk_score": 45,
-      "ots_status": "pending"
-    },
-    {
-      "ts_utc": "2026-12-02T08:48:23.717670+00:00",
-      "level": "info",
-      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (5 file(s)).",
-      "repo": "ahmedharib/cli-guard-ledger",
-      "uploaded": [
-        "ledger.jsonl",
-        "ots/20261202T084717Z_c6da39d74927.ots",
-        "ots/20261202T084742Z_3e5b1c79d674.ots",
-        "ots/20261202T084754Z_b455adaeb46d.ots",
-        "public_snapshot.json"
-      ]
     }
   ]
 }
