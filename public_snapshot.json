@@ -4,7 +4,7 @@
   "repo_url": "",
   "public_api_url": "",
   "ledger_repo": "ahmedharib/cli-guard-ledger",
-  "generated_at_utc": "2026-12-03T06:34:42.400123+00:00",
+  "generated_at_utc": "2026-12-03T06:38:02.124007+00:00",
   "provider": "meta",
   "model": "muse-spark-1.3",
   "last_seq": "149468128",
@@ -14,8 +14,8 @@
     "suspicious": 1443,
     "benign": 9398,
     "ledger_commitments": 1453,
-    "ots_confirmed": 1394,
-    "ots_pending": 58,
+    "ots_confirmed": 1400,
+    "ots_pending": 52,
     "ots_errors": 1
   },
   "findings": [
@@ -7722,8 +7722,11 @@
       "verdict": "suspicious",
       "risk_score": 100,
       "ots_file": "20261203T051916Z_639547fe7cde.ots",
-      "ots_status": "pending",
-      "status": "committed"
+      "ots_status": "confirmed",
+      "status": "committed",
+      "bitcoin_block_height": 978581,
+      "bitcoin_block_time_utc": "2026-12-03T05:22:35+00:00",
+      "bitcoin_merkle_verified": true
     },
     {
       "finding_id": "20261203T051856Z_dd67b3588926",
@@ -7732,8 +7735,11 @@
       "verdict": "suspicious",
       "risk_score": 100,
       "ots_file": "20261203T051856Z_dd67b3588926.ots",
-      "ots_status": "pending",
-      "status": "committed"
+      "ots_status": "confirmed",
+      "status": "committed",
+      "bitcoin_block_height": 978581,
+      "bitcoin_block_time_utc": "2026-12-03T05:22:35+00:00",
+      "bitcoin_merkle_verified": true
     },
     {
       "finding_id": "20261203T051842Z_dba37fda956b",
@@ -7742,8 +7748,11 @@
       "verdict": "suspicious",
       "risk_score": 70,
       "ots_file": "20261203T051842Z_dba37fda956b.ots",
-      "ots_status": "pending",
-      "status": "committed"
+      "ots_status": "confirmed",
+      "status": "committed",
+      "bitcoin_block_height": 978581,
+      "bitcoin_block_time_utc": "2026-12-03T05:22:35+00:00",
+      "bitcoin_merkle_verified": true
     },
     {
       "finding_id": "20261203T051828Z_5cd6ae8003cd",
@@ -7752,8 +7761,11 @@
       "verdict": "suspicious",
       "risk_score": 35,
       "ots_file": "20261203T051828Z_5cd6ae8003cd.ots",
-      "ots_status": "pending",
-      "status": "committed"
+      "ots_status": "confirmed",
+      "status": "committed",
+      "bitcoin_block_height": 978581,
+      "bitcoin_block_time_utc": "2026-12-03T05:22:35+00:00",
+      "bitcoin_merkle_verified": true
     },
     {
       "finding_id": "20261203T051825Z_553243066ce2",
@@ -7762,8 +7774,11 @@
       "verdict": "suspicious",
       "risk_score": 80,
       "ots_file": "20261203T051825Z_553243066ce2.ots",
-      "ots_status": "pending",
-      "status": "committed"
+      "ots_status": "confirmed",
+      "status": "committed",
+      "bitcoin_block_height": 978581,
+      "bitcoin_block_time_utc": "2026-12-03T05:22:35+00:00",
+      "bitcoin_merkle_verified": true
     },
     {
       "finding_id": "20261203T051459Z_728f115006f7",
@@ -7772,8 +7787,11 @@
       "verdict": "suspicious",
       "risk_score": 100,
       "ots_file": "20261203T051459Z_728f115006f7.ots",
-      "ots_status": "pending",
-      "status": "committed"
+      "ots_status": "confirmed",
+      "status": "committed",
+      "bitcoin_block_height": 978581,
+      "bitcoin_block_time_utc": "2026-12-03T05:22:35+00:00",
+      "bitcoin_merkle_verified": true
     },
     {
       "finding_id": "20261203T051124Z_79598c76320a",
@@ -14633,6 +14651,27 @@
   ],
   "logs": [
     {
+      "ts_utc": "2026-12-03T06:37:42.467142+00:00",
+      "level": "info",
+      "message": "[green]Auto OTS upgrade:[/green] 1400/1452 proof(s) confirmed in Bitcoin.",
+      "confirmed": 1400,
+      "total": 1452
+    },
+    {
+      "ts_utc": "2026-12-03T06:34:56.739444+00:00",
+      "level": "info",
+      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (6 file(s)).",
+      "repo": "ahmedharib/cli-guard-ledger",
+      "uploaded": [
+        "ledger.jsonl",
+        "ots/20261203T063401Z_b3192b9f14de.ots",
+        "ots/20261203T063413Z_5060f5f17128.ots",
+        "ots/20261203T063414Z_4713fa51ce94.ots",
+        "ots/20261203T063418Z_368526c87411.ots",
+        "public_snapshot.json"
+      ]
+    },
+    {
       "ts_utc": "2026-12-03T06:34:22.340422+00:00",
       "level": "warning",
       "message": "FLAGGED SUSPICIOUS [redacted:20261203T063418Z_368526c87411] (risk=70) -> commit=a68855f266af... ots=pending",
@@ -16160,16 +16199,6 @@
       "verdict": "suspicious",
       "risk_score": 100,
       "ots_status": "pending"
-    },
-    {
-      "ts_utc": "2026-12-03T04:33:09.221688+00:00",
-      "level": "info",
-      "message": "[dim]Skipped botmux-darwin-x64@3.60.0: Tarball exceeds max download size (52428800 bytes).[/dim]"
-    },
-    {
-      "ts_utc": "2026-12-03T04:32:45.555355+00:00",
-      "level": "info",
-      "message": "[dim]Skipped @cesdk/node@1.89.0-nightly.20261203: Tarball exceeds max download size (52428800 bytes).[/dim]"
     }
   ]
 }
