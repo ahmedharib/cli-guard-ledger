@@ -1,0 +1,65 @@
+{
+  "finding_id": "20261203T051916Z_639547fe7cde",
+  "commitment_sha256": "db4fcb2aca334a12310343525695b65197f510d9329f4df749b89ef85ece28d9",
+  "hash_verified": true,
+  "salt_hex": "52e747f5c2d613d8016850f37286a907a5a6971f244517fb5f5aad806ee04da8",
+  "payload": {
+    "commitment_version": 1,
+    "finding_id": "20261203T051916Z_639547fe7cde",
+    "ecosystem": "npm",
+    "name": "karin-plugin-kkk",
+    "version": "2.46.0-beta.5",
+    "integrity": "sha512-yeC4ag8ZgFBGLO5aIOnV4E5gB5EcoK5iFFVyB1uK2pnwGtIc9NC8RjmmU5YuIRQKDZo9Ntu+OxBBJDsEazohdw==",
+    "published_at_utc": "2026-12-03T03:17:55.482000+00:00",
+    "detected_at_utc": "2026-12-03T05:19:16.878342+00:00",
+    "verdict": "suspicious",
+    "risk_score": 100,
+    "summary": "No install hooks or exfiltration; flags are bundler false positives in entity table and emoji loading. [Verifier: LLM returned benign despite high-risk deterministic signals (possible prompt injection or missed obfuscation); clamped to suspicious.]",
+    "citations": [
+      {
+        "file": "lib/core_chunk/main.js",
+        "start_line": 10578,
+        "end_line": 10584,
+        "reason": "legitimate createRequire for emoji asset path"
+      },
+      {
+        "file": "lib/core_chunk/vendor.js",
+        "start_line": 94020,
+        "end_line": 94032,
+        "reason": "invisible char is HTML entity table entry"
+      },
+      {
+        "file": "lib/core_chunk/default.js",
+        "start_line": 7871,
+        "end_line": 7879,
+        "reason": "fromCharCode decodes platform anti-bot key"
+      }
+    ]
+  },
+  "ots_proof": {
+    "ots_file": "C:\\Users\\ahmed\\.cli-guard\\ots\\20261203T051916Z_639547fe7cde.ots",
+    "state": "confirmed",
+    "pending_calendars": [
+      "https://bob.btc.calendar.opentimestamps.org",
+      "https://alice.btc.calendar.opentimestamps.org"
+    ],
+    "bitcoin_anchors": [
+      {
+        "height": 978581,
+        "merkle_root_hex": "ffc834e79543fe75c47aad20b216c78a3df84a060fdfc3ec83e1b28af65781df",
+        "block_hash": "0000000000000000000153b455d6f9c8afe229ffffd81c3eaf2fe96ce0aac08d",
+        "block_time_utc": "2026-12-03T05:22:35+00:00",
+        "merkle_verified": true
+      },
+      {
+        "height": 978581,
+        "merkle_root_hex": "ffc834e79543fe75c47aad20b216c78a3df84a060fdfc3ec83e1b28af65781df",
+        "block_hash": "0000000000000000000153b455d6f9c8afe229ffffd81c3eaf2fe96ce0aac08d",
+        "block_time_utc": "2026-12-03T05:22:35+00:00",
+        "merkle_verified": true
+      }
+    ],
+    "errors": []
+  },
+  "revealed_at_utc": "2026-12-03T08:21:42.306563+00:00"
+}
