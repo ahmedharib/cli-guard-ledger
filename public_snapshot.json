@@ -4,18 +4,18 @@
   "repo_url": "",
   "public_api_url": "",
   "ledger_repo": "ahmedharib/cli-guard-ledger",
-  "generated_at_utc": "2026-12-04T19:05:40.434418+00:00",
+  "generated_at_utc": "2026-12-04T19:10:23.342813+00:00",
   "provider": "meta",
   "model": "muse-spark-1.3",
-  "last_seq": "149973299",
+  "last_seq": "149976437",
   "metrics": {
-    "total_scanned": 14887,
+    "total_scanned": 14891,
     "malicious": 10,
-    "suspicious": 2087,
-    "benign": 12790,
-    "ledger_commitments": 2097,
+    "suspicious": 2089,
+    "benign": 12792,
+    "ledger_commitments": 2099,
     "ots_confirmed": 2071,
-    "ots_pending": 25,
+    "ots_pending": 27,
     "ots_errors": 1
   },
   "findings": [
@@ -7196,6 +7196,26 @@
   ],
   "ledger": [
     {
+      "finding_id": "20261204T190951Z_90cda14bc39f",
+      "commitment_sha256": "17117fb947aa702995bac7ff22ce2a4684e37311a8d9e458b46ddc0501377598",
+      "detected_at_utc": "2026-12-04T19:09:51.385064+00:00",
+      "verdict": "suspicious",
+      "risk_score": 100,
+      "ots_file": "20261204T190951Z_90cda14bc39f.ots",
+      "ots_status": "pending",
+      "status": "committed"
+    },
+    {
+      "finding_id": "20261204T190940Z_252d4bc32780",
+      "commitment_sha256": "1096f9065878cd2d46f3e4b98e797b6b3d10f4645734a014aced52f1a471e0fc",
+      "detected_at_utc": "2026-12-04T19:09:40.532410+00:00",
+      "verdict": "suspicious",
+      "risk_score": 70,
+      "ots_file": "20261204T190940Z_252d4bc32780.ots",
+      "ots_status": "pending",
+      "status": "committed"
+    },
+    {
       "finding_id": "20261204T190155Z_b6dcc2ca3cce",
       "commitment_sha256": "0b648553f4e1c7e475d130474d7875da40a9f6fbbc343270e1df92a50e069bf1",
       "detected_at_utc": "2026-12-04T19:01:55.955025+00:00",
@@ -9693,35 +9713,79 @@
       "bitcoin_block_height": 978756,
       "bitcoin_block_time_utc": "2026-12-04T13:54:36+00:00",
       "bitcoin_merkle_verified": true
-    },
-    {
-      "finding_id": "20261204T134400Z_8ca11a513724",
-      "commitment_sha256": "d409273f4eac92f9a5480ed01b719e1c49bb2cdb20c24e86a90e52a91a51fa28",
-      "detected_at_utc": "2026-12-04T13:44:00.823552+00:00",
-      "verdict": "suspicious",
-      "risk_score": 100,
-      "ots_file": "20261204T134400Z_8ca11a513724.ots",
-      "ots_status": "confirmed",
-      "status": "committed",
-      "bitcoin_block_height": 978756,
-      "bitcoin_block_time_utc": "2026-12-04T13:54:36+00:00",
-      "bitcoin_merkle_verified": true
-    },
-    {
-      "finding_id": "20261204T134159Z_201032400eb9",
-      "commitment_sha256": "d5d453f3619352558f1cf6ea3047c75d0d64c03bc5042859dbd4ca43999aeff8",
-      "detected_at_utc": "2026-12-04T13:41:59.472279+00:00",
-      "verdict": "suspicious",
-      "risk_score": 100,
-      "ots_file": "20261204T134159Z_201032400eb9.ots",
-      "ots_status": "confirmed",
-      "status": "committed",
-      "bitcoin_block_height": 978756,
-      "bitcoin_block_time_utc": "2026-12-04T13:54:36+00:00",
-      "bitcoin_merkle_verified": true
     }
   ],
   "scanned_packages": [
+    {
+      "ecosystem": "npm",
+      "name": "[redacted:20261204T190951Z_90cda14bc39f]",
+      "version": "*",
+      "integrity": "sha512-3Ksy28VYwYfaFC1nIGJWD9sFSb3EBM7aSMiCKuVIgdqb1GF6sxe9hLhfAK47fw63PQQO3Ya1vFHSnaUKTs8rfg==",
+      "published_at": "2026-12-04T17:09:06.755000+00:00",
+      "scanned_at": "2026-12-04T19:09:55.737679+00:00",
+      "scan_source": "monitor",
+      "verdict": "suspicious",
+      "risk_score": 100,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff",
+        "layer2_triage_llm"
+      ],
+      "summary": "Salted SHA-256 commitment pending independent OSV/registry confirmation.",
+      "finding_id": "20261204T190951Z_90cda14bc39f"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "[redacted:20261204T190940Z_252d4bc32780]",
+      "version": "*",
+      "integrity": "sha512-Xht4xTqdbUWzeR3r9GpaMAmMLgYWT9erdY3ZjPFIm9y4xkFY8smTyhGnOKmq/c+cRCYzUIe9O3Mql4Nm5p7usw==",
+      "published_at": "2026-12-04T17:09:09.666000+00:00",
+      "scanned_at": "2026-12-04T19:09:45.780776+00:00",
+      "scan_source": "monitor",
+      "verdict": "suspicious",
+      "risk_score": 70,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff",
+        "layer2_triage_llm"
+      ],
+      "summary": "Salted SHA-256 commitment pending independent OSV/registry confirmation.",
+      "finding_id": "20261204T190940Z_252d4bc32780"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@bymos/agentkit-sdk",
+      "version": "0.9.9",
+      "integrity": "sha512-yvNu4aJ19m6dPrIBhfdFBlqHGSaq4Ss6srzMUpv2/Buo2fTlvZQLfXbVFpeevbuaE/Z/s5yTo2D0DzPziVmIKQ==",
+      "published_at": "2026-12-04T17:09:07.266000+00:00",
+      "scanned_at": "2026-12-04T19:09:18.416316+00:00",
+      "scan_source": "monitor",
+      "verdict": "benign",
+      "risk_score": 0,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff"
+      ],
+      "summary": "Clean static AST, metadata, and advisory check.",
+      "finding_id": ""
+    },
+    {
+      "ecosystem": "npm",
+      "name": "cred-checker",
+      "version": "1.0.4",
+      "integrity": "sha512-10XSJkEx3OMEJLTyW7WRyqUlCM6zmB7qpZV6b2qCzNtpMMzJXnTE1EUzVetQk4Xp0aqio8GPWqChjgAqE84BOA==",
+      "published_at": "2026-12-04T17:09:07.228000+00:00",
+      "scanned_at": "2026-12-04T19:09:10.286210+00:00",
+      "scan_source": "monitor",
+      "verdict": "benign",
+      "risk_score": 0,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff"
+      ],
+      "summary": "Clean static AST, metadata, and advisory check.",
+      "finding_id": ""
+    },
     {
       "ecosystem": "npm",
       "name": "[redacted:20261204T190155Z_b6dcc2ca3cce]",
@@ -14676,78 +14740,58 @@
       ],
       "summary": "Salted SHA-256 commitment pending independent OSV/registry confirmation.",
       "finding_id": "20261204T164433Z_5e9d71890c4f"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "[redacted:20261204T164410Z_c6438b4d1ab9]",
-      "version": "*",
-      "integrity": "sha512-4C4NvN8IduIq69dnW254OTkmd3kT/Wpic1ROHwNGBVs88z8ChxopBUW58MQ0Zx72md0diUraL3xObRp5PfFfCQ==",
-      "published_at": "2026-12-04T14:43:28.346000+00:00",
-      "scanned_at": "2026-12-04T16:44:19.571539+00:00",
-      "scan_source": "monitor",
-      "verdict": "suspicious",
-      "risk_score": 100,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff",
-        "layer2_triage_llm"
-      ],
-      "summary": "Salted SHA-256 commitment pending independent OSV/registry confirmation.",
-      "finding_id": "20261204T164410Z_c6438b4d1ab9"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@lacecms/content",
-      "version": "1.2.2",
-      "integrity": "sha512-9/JbjnTu80F34dWyOss8yyWgGDNmL7FSwE3oEh/5jWbswRV9jt/yodoUu2y9xtNia1Zm4wj/EBZOMQnAvfD3EA==",
-      "published_at": "2026-12-04T14:43:57.550000+00:00",
-      "scanned_at": "2026-12-04T16:44:06.209060+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 0,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@boardgamecommons/shell",
-      "version": "0.2.0-next.20",
-      "integrity": "sha512-ZevEUKhxap/VbJFiOVe1F+xZIIudrohiITLPki+SKQBQGhCdbTDtd1Vicxm29lRYXLkbD3OPTKUVJsbbVMm6VA==",
-      "published_at": "2026-12-04T14:43:58.284000+00:00",
-      "scanned_at": "2026-12-04T16:44:05.120403+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 0,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@tgbotpress/plugin-energy",
-      "version": "0.1.0",
-      "integrity": "sha512-ZDFnYdCeMZUHYN+P/SzWouGkiviQtSOdsrIuwVyk0adfwkO0I+5sBAB1wncs47R9vWcVaCa6TlmL08NP2Q2F1A==",
-      "published_at": "2026-12-04T14:43:53.658000+00:00",
-      "scanned_at": "2026-12-04T16:43:54.605251+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 0,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
     }
   ],
   "logs": [
+    {
+      "ts_utc": "2026-12-04T19:09:55.735678+00:00",
+      "level": "warning",
+      "message": "FLAGGED SUSPICIOUS [redacted:20261204T190951Z_90cda14bc39f] (risk=100) -> commit=17117fb947aa... ots=pending",
+      "finding_id": "20261204T190951Z_90cda14bc39f",
+      "package": "[redacted:20261204T190951Z_90cda14bc39f]",
+      "verdict": "suspicious",
+      "risk_score": 100,
+      "ots_status": "pending"
+    },
+    {
+      "ts_utc": "2026-12-04T19:09:45.772770+00:00",
+      "level": "warning",
+      "message": "FLAGGED SUSPICIOUS [redacted:20261204T190940Z_252d4bc32780] (risk=70) -> commit=1096f9065878... ots=pending",
+      "finding_id": "20261204T190940Z_252d4bc32780",
+      "package": "[redacted:20261204T190940Z_252d4bc32780]",
+      "verdict": "suspicious",
+      "risk_score": 70,
+      "ots_status": "pending"
+    },
+    {
+      "ts_utc": "2026-12-04T19:06:16.361699+00:00",
+      "level": "info",
+      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (21 file(s)).",
+      "repo": "ahmedharib/cli-guard-ledger",
+      "uploaded": [
+        "ledger.jsonl",
+        "ots/20261204T164808Z_e9a8a0e90d4a.ots",
+        "ots/20261204T165023Z_6d100bc6cdfd.ots",
+        "ots/20261204T165032Z_2cbe5e5ef29c.ots",
+        "ots/20261204T165033Z_c16b1073f370.ots",
+        "ots/20261204T165326Z_7a56175332ad.ots",
+        "ots/20261204T165522Z_cd6f56a9f4a4.ots",
+        "ots/20261204T165804Z_3f6123ba353b.ots",
+        "ots/20261204T165821Z_64492b769999.ots",
+        "ots/20261204T171055Z_83cd0e1850d9.ots",
+        "ots/20261204T171107Z_5e7e09e5c9a7.ots",
+        "ots/20261204T171400Z_1a917d396c80.ots",
+        "ots/20261204T171606Z_ef2e429e61a1.ots",
+        "ots/20261204T171611Z_31ebaccda1b8.ots",
+        "ots/20261204T171823Z_dab081c45416.ots",
+        "ots/20261204T171840Z_d3d567505b60.ots",
+        "ots/20261204T171858Z_f94de756efbb.ots",
+        "ots/20261204T172150Z_b17f01767b0d.ots",
+        "ots/20261204T172207Z_3a036f8d02ea.ots",
+        "ots/20261204T172207Z_6a06d17061b1.ots",
+        "public_snapshot.json"
+      ]
+    },
     {
       "ts_utc": "2026-12-04T19:05:11.891158+00:00",
       "level": "info",
@@ -16482,36 +16526,6 @@
       "package": "[redacted:20261204T153931Z_44d87224b288]",
       "verdict": "suspicious",
       "risk_score": 100,
-      "ots_status": "pending"
-    },
-    {
-      "ts_utc": "2026-12-04T15:39:27.397945+00:00",
-      "level": "warning",
-      "message": "FLAGGED SUSPICIOUS [redacted:20261204T153920Z_de7bc350bcea] (risk=70) -> commit=cc4bd9a2f0db... ots=pending",
-      "finding_id": "20261204T153920Z_de7bc350bcea",
-      "package": "[redacted:20261204T153920Z_de7bc350bcea]",
-      "verdict": "suspicious",
-      "risk_score": 70,
-      "ots_status": "pending"
-    },
-    {
-      "ts_utc": "2026-12-04T15:39:24.128061+00:00",
-      "level": "warning",
-      "message": "FLAGGED SUSPICIOUS [redacted:20261204T153916Z_150bb3f1d798] (risk=45) -> commit=4644c0392963... ots=pending",
-      "finding_id": "20261204T153916Z_150bb3f1d798",
-      "package": "[redacted:20261204T153916Z_150bb3f1d798]",
-      "verdict": "suspicious",
-      "risk_score": 45,
-      "ots_status": "pending"
-    },
-    {
-      "ts_utc": "2026-12-04T15:36:50.783113+00:00",
-      "level": "warning",
-      "message": "FLAGGED SUSPICIOUS [redacted:20261204T153644Z_c61085185291] (risk=45) -> commit=a2d7ecfd7107... ots=pending",
-      "finding_id": "20261204T153644Z_c61085185291",
-      "package": "[redacted:20261204T153644Z_c61085185291]",
-      "verdict": "suspicious",
-      "risk_score": 45,
       "ots_status": "pending"
     }
   ]
