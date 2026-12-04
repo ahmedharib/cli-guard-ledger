@@ -4,18 +4,18 @@
   "repo_url": "",
   "public_api_url": "",
   "ledger_repo": "ahmedharib/cli-guard-ledger",
-  "generated_at_utc": "2026-12-04T16:45:19.375573+00:00",
+  "generated_at_utc": "2026-12-04T16:48:39.892298+00:00",
   "provider": "meta",
   "model": "muse-spark-1.3",
-  "last_seq": "149941961",
+  "last_seq": "149942973",
   "metrics": {
-    "total_scanned": 14601,
+    "total_scanned": 14616,
     "malicious": 10,
-    "suspicious": 2043,
-    "benign": 12548,
-    "ledger_commitments": 2053,
+    "suspicious": 2044,
+    "benign": 12562,
+    "ledger_commitments": 2054,
     "ots_confirmed": 1928,
-    "ots_pending": 124,
+    "ots_pending": 125,
     "ots_errors": 1
   },
   "findings": [
@@ -7196,6 +7196,16 @@
   ],
   "ledger": [
     {
+      "finding_id": "20261204T164808Z_e9a8a0e90d4a",
+      "commitment_sha256": "123afc94f5c26f52d339399cdc8a34b8471eb32c71c70f33159f037f2c8f1681",
+      "detected_at_utc": "2026-12-04T16:48:08.427970+00:00",
+      "verdict": "suspicious",
+      "risk_score": 90,
+      "ots_file": "20261204T164808Z_e9a8a0e90d4a.ots",
+      "ots_status": "pending",
+      "status": "committed"
+    },
+    {
       "finding_id": "20261204T164447Z_0b9603b4772a",
       "commitment_sha256": "7a34aa5e15dd5c59ca2cd9e33cd22d9aca1ee9bb231d0f711010cb15c8fa9261",
       "detected_at_utc": "2026-12-04T16:44:47.856764+00:00",
@@ -9409,22 +9419,265 @@
       "bitcoin_block_height": 978756,
       "bitcoin_block_time_utc": "2026-12-04T13:54:36+00:00",
       "bitcoin_merkle_verified": true
-    },
-    {
-      "finding_id": "20261204T130709Z_5ff59f2b871e",
-      "commitment_sha256": "a4d874afc958bc74df6edf9bbb46c5880cbc3e44c7ad0b78d845dd6faedd905f",
-      "detected_at_utc": "2026-12-04T13:07:09.117592+00:00",
-      "verdict": "suspicious",
-      "risk_score": 100,
-      "ots_file": "20261204T130709Z_5ff59f2b871e.ots",
-      "ots_status": "confirmed",
-      "status": "committed",
-      "bitcoin_block_height": 978756,
-      "bitcoin_block_time_utc": "2026-12-04T13:54:36+00:00",
-      "bitcoin_merkle_verified": true
     }
   ],
   "scanned_packages": [
+    {
+      "ecosystem": "npm",
+      "name": "[redacted:20261204T164808Z_e9a8a0e90d4a]",
+      "version": "*",
+      "integrity": "sha512-rCsFlszjLJFvwuR+nUfi7eVY2PDcXlYhBNWXnWBBOxlAea1SwESCaZqD1WBbwh3NeETholeUXDlQueTjsSHxrA==",
+      "published_at": "2026-12-04T14:47:00.556000+00:00",
+      "scanned_at": "2026-12-04T16:48:13.034873+00:00",
+      "scan_source": "monitor",
+      "verdict": "suspicious",
+      "risk_score": 90,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff",
+        "layer2_triage_llm"
+      ],
+      "summary": "Salted SHA-256 commitment pending independent OSV/registry confirmation.",
+      "finding_id": "20261204T164808Z_e9a8a0e90d4a"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "qovery-typescript-axios",
+      "version": "1.1.1065",
+      "integrity": "sha512-cuNyNfaFf/513GdQi8QYBv+0lg5K6k1CAvEKSUmzIZ4/bpaUSDPkSFCC7uPyWoeMPMy9jwURX9gLls4XrqThvA==",
+      "published_at": "2026-12-04T14:47:21.036000+00:00",
+      "scanned_at": "2026-12-04T16:48:04.978831+00:00",
+      "scan_source": "monitor",
+      "verdict": "benign",
+      "risk_score": 5,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff"
+      ],
+      "summary": "Clean static AST, metadata, and advisory check.",
+      "finding_id": ""
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@brekkylab/virtx-win32-x64-msvc",
+      "version": "0.3.0",
+      "integrity": "sha512-ggRM1TnLYX5BdMXGI1/aYiRFierxJXyU/WI7gHrHiOkEOqegcUSAq0ulmOKvmCQTIisKCFRSji0eXdd1FnwDoA==",
+      "published_at": "2026-12-04T14:47:23.943000+00:00",
+      "scanned_at": "2026-12-04T16:47:39.646124+00:00",
+      "scan_source": "monitor",
+      "verdict": "benign",
+      "risk_score": 0,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff"
+      ],
+      "summary": "Clean static AST, metadata, and advisory check.",
+      "finding_id": ""
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@maioradv/cms-basic-lib",
+      "version": "2.1.1",
+      "integrity": "sha512-PRQZNwVkC3Q/6bXH3a5qUa+P4UdDLDvx5J65x+noVrE3RaFfAoK2mMS21vGA05DVMP9w8W0vLJEq7UGsV3JXzQ==",
+      "published_at": "2026-12-04T14:47:25.577000+00:00",
+      "scanned_at": "2026-12-04T16:47:36.531236+00:00",
+      "scan_source": "monitor",
+      "verdict": "benign",
+      "risk_score": 0,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff"
+      ],
+      "summary": "Clean static AST, metadata, and advisory check.",
+      "finding_id": ""
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@ruckc/truss-ui",
+      "version": "1.71.0",
+      "integrity": "sha512-8K9x7aLot14WWAGCbd6DOe1cNG2p1G1jCUu4dEsNd9SZLN2PMRE3UGW8IU/Hn8O9yHThw7a1fHwm0VUaZuH//w==",
+      "published_at": "2026-12-04T14:47:23.292000+00:00",
+      "scanned_at": "2026-12-04T16:47:35.408070+00:00",
+      "scan_source": "monitor",
+      "verdict": "benign",
+      "risk_score": 0,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff"
+      ],
+      "summary": "Clean static AST, metadata, and advisory check.",
+      "finding_id": ""
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@metexplore/mcp-metexplore",
+      "version": "0.1.5",
+      "integrity": "sha512-e82h8Mz2UJ5bTPDW8X3T9zRI6rpGp+vS3qiZJGY7MQkV+9vVXgKWIO9waythMVqRbO0aLB/TOS9BMy+L8tMgYQ==",
+      "published_at": "2026-12-04T14:47:14.081000+00:00",
+      "scanned_at": "2026-12-04T16:47:26.261245+00:00",
+      "scan_source": "monitor",
+      "verdict": "benign",
+      "risk_score": 20,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff"
+      ],
+      "summary": "Clean static AST, metadata, and advisory check.",
+      "finding_id": ""
+    },
+    {
+      "ecosystem": "npm",
+      "name": "onehook-api-client",
+      "version": "2.13.0",
+      "integrity": "sha512-oKOkA0FsjG2bNIVK2dqLTL4YPul0SYqPcp6x/5hAWnjefPGWtwtx/s1o4WUkiUOc/HXBaLSOJcpxxOYN+BzXcA==",
+      "published_at": "2026-12-04T14:46:57.939000+00:00",
+      "scanned_at": "2026-12-04T16:47:21.883930+00:00",
+      "scan_source": "monitor",
+      "verdict": "benign",
+      "risk_score": 0,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff"
+      ],
+      "summary": "Clean static AST, metadata, and advisory check.",
+      "finding_id": ""
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@brekkylab/virtx-darwin-arm64",
+      "version": "0.3.0",
+      "integrity": "sha512-62GDJTY1KSCEkgH6o/iuCR+UeUuVsSuaYvH9NFzccIGETTivFmnTAwwcMvz+Yp5/jpiOgpKY/wYwvXZp8p+E1g==",
+      "published_at": "2026-12-04T14:47:12.534000+00:00",
+      "scanned_at": "2026-12-04T16:47:19.808541+00:00",
+      "scan_source": "monitor",
+      "verdict": "benign",
+      "risk_score": 0,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff"
+      ],
+      "summary": "Clean static AST, metadata, and advisory check.",
+      "finding_id": ""
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@revolist/vue-charts",
+      "version": "4.5.1",
+      "integrity": "sha512-yeEZeb7bpelzPH810Oszh2d15H6g7A0WHtj6wOLnNT1bRNZ78ZNn5n3hZf3LCDssnuR8nFrYv5rZKKF1fPcxsw==",
+      "published_at": "2026-12-04T14:47:13.909000+00:00",
+      "scanned_at": "2026-12-04T16:47:19.034248+00:00",
+      "scan_source": "monitor",
+      "verdict": "benign",
+      "risk_score": 0,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff"
+      ],
+      "summary": "Clean static AST, metadata, and advisory check.",
+      "finding_id": ""
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@ruckc/truss-chat",
+      "version": "1.71.0",
+      "integrity": "sha512-2H5+MHkNllgH+INu75wOctfZjlYFXhSNOc7Sk0TgQRCwwxwHLruouvaTsPz0XAZJg4uzWhkX3DM6H63ixie3YA==",
+      "published_at": "2026-12-04T14:47:11.540000+00:00",
+      "scanned_at": "2026-12-04T16:47:12.348146+00:00",
+      "scan_source": "monitor",
+      "verdict": "benign",
+      "risk_score": 0,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff"
+      ],
+      "summary": "Clean static AST, metadata, and advisory check.",
+      "finding_id": ""
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@bitgo/sdk-coin-icp",
+      "version": "1.26.12",
+      "integrity": "sha512-GwzVF3EsvmyrovJ0/dyJD7LAN7YkKVjQTJgS8vgFYQK7MJ/xOra05ktGVWpGU5/fh6GKXpRdtrn5M0vFv4AX1A==",
+      "published_at": "2026-12-04T14:47:05.206000+00:00",
+      "scanned_at": "2026-12-04T16:47:08.928160+00:00",
+      "scan_source": "monitor",
+      "verdict": "benign",
+      "risk_score": 5,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff"
+      ],
+      "summary": "Clean static AST, metadata, and advisory check.",
+      "finding_id": ""
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@qontinui/design-tokens",
+      "version": "1.3.0",
+      "integrity": "sha512-2YZsprChDGIrckWeC0c0QoQFNqCbXaEr49RHwO8bggdcFobmXDs5l/nQYP16uaNHxcmzJdN8H0FqNGoAv8pTtw==",
+      "published_at": "2026-12-04T14:47:10.408000+00:00",
+      "scanned_at": "2026-12-04T16:47:07.529909+00:00",
+      "scan_source": "monitor",
+      "verdict": "benign",
+      "risk_score": 0,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff"
+      ],
+      "summary": "Clean static AST, metadata, and advisory check.",
+      "finding_id": ""
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@automators/flowproof-cli-linux-x64",
+      "version": "0.27.0",
+      "integrity": "sha512-i8JWlixGqXj5GCIT4/hvoH49cx3Vj8/aZZB3+q85TEY546gEYYjNDBEpwY07mVwTtyHFLoydvqvZp2hOKbXELA==",
+      "published_at": "2026-12-04T14:46:59.890000+00:00",
+      "scanned_at": "2026-12-04T16:47:06.536769+00:00",
+      "scan_source": "monitor",
+      "verdict": "benign",
+      "risk_score": 0,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff"
+      ],
+      "summary": "Clean static AST, metadata, and advisory check.",
+      "finding_id": ""
+    },
+    {
+      "ecosystem": "npm",
+      "name": "ui-sdk-table-vue",
+      "version": "0.2.13",
+      "integrity": "sha512-TXRzMBCh40MXOvJwaejIegCwJnVxNKM+xJkZhlF73w8setF0ZVyHo1hiwBmK4YVP2kwCemMWwpp2AWxZwdH+Qw==",
+      "published_at": "2026-12-04T14:47:07.829000+00:00",
+      "scanned_at": "2026-12-04T16:47:03.662784+00:00",
+      "scan_source": "monitor",
+      "verdict": "benign",
+      "risk_score": 0,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff"
+      ],
+      "summary": "Clean static AST, metadata, and advisory check.",
+      "finding_id": ""
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@bitgo/sdk-coin-rbtc",
+      "version": "2.5.67",
+      "integrity": "sha512-ZXKdZgRZ/Te4chUtkSi0lAZfc9DWAPhdNj9Ni+kxD424SjQ1zQgB/zPvf/awuGVDQm9QPks3HbJIZR3FsI+++A==",
+      "published_at": "2026-12-04T14:47:07.113000+00:00",
+      "scanned_at": "2026-12-04T16:47:03.196207+00:00",
+      "scan_source": "monitor",
+      "verdict": "benign",
+      "risk_score": 5,
+      "layers_run": [
+        "layer0_metadata_advisories",
+        "layer1_ast_diff"
+      ],
+      "summary": "Clean static AST, metadata, and advisory check.",
+      "finding_id": ""
+    },
     {
       "ecosystem": "npm",
       "name": "[redacted:20261204T164447Z_0b9603b4772a]",
@@ -14210,282 +14463,38 @@
       ],
       "summary": "Clean static AST, metadata, and advisory check.",
       "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@block-auth.io/ui-styles",
-      "version": "0.9.1",
-      "integrity": "sha512-hGQCeLJjvdFVDQjTDlixgkzS+xCyA/cwfVfz+45XYyuHJx1rchkpEZEb5jh4at/SLETkLxV69AOscF/Eev5mtg==",
-      "published_at": "2026-12-04T14:01:40.537000+00:00",
-      "scanned_at": "2026-12-04T15:42:04.707606+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 0,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@block-auth.io/ui-styles",
-      "version": "0.9.2",
-      "integrity": "sha512-010h/diKpSIvCuvcsr4zmwE7MmSYFktQY28gWkKU49BtKpbEoFhNP1LOJ3nCxyaOZENuokzPwqPIwy+0wOKzLQ==",
-      "published_at": "2026-12-04T14:36:38.329000+00:00",
-      "scanned_at": "2026-12-04T15:41:51.489350+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 0,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@solibo/solibo-react",
-      "version": "1.61.2",
-      "integrity": "sha512-BxQ8J+PMybO7RnLClbWAezvVqSYP1wOlQ5UentCZzZHG/TDlQIUNXInoYjKVrePOPWeeZYUA9PYZGwDAnjUakw==",
-      "published_at": "2026-12-04T14:36:38.154000+00:00",
-      "scanned_at": "2026-12-04T15:41:41.133772+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 0,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@block-auth.io/react",
-      "version": "0.14.2",
-      "integrity": "sha512-KfBIIkQMtGMwQaLBvfBIHUibK9O+ftBqQyVG6bzAkXDrTCh7fmihI3UuqI8rTUipQ25E84BCdy/gMyEoiaMnBA==",
-      "published_at": "2026-12-04T13:57:24.508000+00:00",
-      "scanned_at": "2026-12-04T15:41:38.483537+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 0,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@tomic/form-renderer",
-      "version": "0.41.2",
-      "integrity": "sha512-nXAIOGdFi07DxIXkIHUM+rEd0nKUcN6Psnh/pLhFags8QZ2sYjgTWDHv57pRimjTjojCMBRbuEg2BBYC9TODvw==",
-      "published_at": "2026-12-04T14:36:35.644000+00:00",
-      "scanned_at": "2026-12-04T15:41:22.520393+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 10,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@aalis/core",
-      "version": "0.24.0-beta.2",
-      "integrity": "sha512-45KVq9exGyvyNSIaXYXtXkTkUt5bpNCGF+zCAps4Ly660TRlz379fZFBs7ZDRWfb5t1MTYCf5qsTqSkW/r5+HA==",
-      "published_at": "2026-12-04T14:36:35.770000+00:00",
-      "scanned_at": "2026-12-04T15:41:20.878045+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 0,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@alfalab/core-components-tooltip",
-      "version": "9.0.30",
-      "integrity": "sha512-V9X0WTBU+Q7wmLgfsMTPQg6HE/MXcF3IayAAQg1GFX3C3/AwI8d4MMhZYseAAxbIgCCd/4R1PBF+xuSVIi307w==",
-      "published_at": "2026-12-04T14:11:00.557000+00:00",
-      "scanned_at": "2026-12-04T15:41:17.449332+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 0,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@block-auth.io/react",
-      "version": "0.14.3",
-      "integrity": "sha512-iAD06UksFdkQEqZJnw/OQN/xOZb5ppZYGfneNTXAOdO2oVmxlfXF0JzMCIPMrpyxbU/2FeN97nC7wkUGhfomjw==",
-      "published_at": "2026-12-04T14:36:24.269000+00:00",
-      "scanned_at": "2026-12-04T15:41:17.229779+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 0,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@veryfront/ext-observability-sentry",
-      "version": "0.1.1289-rc.26745",
-      "integrity": "sha512-+KaDQOfgydqATSTIZ7I3pbR2Lgscm3FpmVT/HzpmNQ7s2O3lx0Cu/G0i7jBmLx2UqhdQI/LeIaUhYPIqJKQS1Q==",
-      "published_at": "2026-12-04T14:36:34.388000+00:00",
-      "scanned_at": "2026-12-04T15:41:15.218763+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 0,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@jskit-ai/crud-core",
-      "version": "0.2.79",
-      "integrity": "sha512-1O5OjgxTyYtDoGlmGo14NkXUj6jNlx6WpGZnUnHy3fA0N0PYWo7TFC2kETgRFTVKHR0EMLhVJcKtEoHtSiYB0Q==",
-      "published_at": "2026-12-04T14:36:29.775000+00:00",
-      "scanned_at": "2026-12-04T15:41:15.160761+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 0,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@alfalab/core-components-tooltip",
-      "version": "9.0.30-alfasans",
-      "integrity": "sha512-UaBBD0DXTbKdyXXOT7P9nfMHTaVf1HL05rb1w2p6SVDMjS9pgXW6B6g/y27NRIN5ozg1wjYlpCwf3z+hxu0m1g==",
-      "published_at": "2026-12-04T14:36:27.164000+00:00",
-      "scanned_at": "2026-12-04T15:41:12.262795+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 0,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@protobase/workflow-plugins",
-      "version": "0.138.8",
-      "integrity": "sha512-6LB4jpNleV3mjnrdxGVskiycvh+fp74CHoBredcvNIftERzP8JM+PD+wXvdlJ7BA1KpZkH0Ma9W40VJY1DOI3A==",
-      "published_at": "2026-12-04T14:36:27.188000+00:00",
-      "scanned_at": "2026-12-04T15:41:10.677505+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 0,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@attson/rootyard-mcp",
-      "version": "0.15.1",
-      "integrity": "sha512-Ym8ck5D+Gn23tnlvaPjHq4k4vN1J/SLB8A3nUKCHend0xze9e2NhcoK5jJNG5+G4//BuNvm3gBOP8E/fQ42rfQ==",
-      "published_at": "2026-12-04T14:36:29.369000+00:00",
-      "scanned_at": "2026-12-04T15:41:10.215924+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 0,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "@protobase/config",
-      "version": "0.138.8",
-      "integrity": "sha512-dTkq5t/qEZnujargHC1y1aLoy+8nbilVD8kbQtC/46X+fBEGzeQOksl5H9Po1vFsM7lIHoFPcNSRmoUFYj02Cw==",
-      "published_at": "2026-12-04T14:36:25.911000+00:00",
-      "scanned_at": "2026-12-04T15:41:09.772865+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 0,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "opencode-weixin",
-      "version": "0.0.0-stage",
-      "integrity": "sha512-2Z1AVB40A3bLgiFDz/0VcQH/1Q4FpSuew57PPonLCwpmnd0CA85Vs5xq8CVKUDxTY8IKW/Y9zgn63roVlyYJOg==",
-      "published_at": "2026-12-04T14:34:13.923000+00:00",
-      "scanned_at": "2026-12-04T15:40:11.095016+00:00",
-      "scan_source": "monitor",
-      "verdict": "benign",
-      "risk_score": 0,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff"
-      ],
-      "summary": "Clean static AST, metadata, and advisory check.",
-      "finding_id": ""
-    },
-    {
-      "ecosystem": "npm",
-      "name": "[redacted:20261204T154004Z_7672e177d302]",
-      "version": "*",
-      "integrity": "sha512-Zh1/yncnsE6qHG3wPyzgzPn8mhYFLPjO9lAQ4XHEOeekborAkciIyPhtgeUoehrHDjKPYAgPKui4q2+4IECwIQ==",
-      "published_at": "2026-12-04T14:36:20.874000+00:00",
-      "scanned_at": "2026-12-04T15:40:10.298905+00:00",
-      "scan_source": "monitor",
-      "verdict": "suspicious",
-      "risk_score": 80,
-      "layers_run": [
-        "layer0_metadata_advisories",
-        "layer1_ast_diff",
-        "layer2_triage_llm"
-      ],
-      "summary": "Salted SHA-256 commitment pending independent OSV/registry confirmation.",
-      "finding_id": "20261204T154004Z_7672e177d302"
     }
   ],
   "logs": [
+    {
+      "ts_utc": "2026-12-04T16:48:13.033359+00:00",
+      "level": "warning",
+      "message": "FLAGGED SUSPICIOUS [redacted:20261204T164808Z_e9a8a0e90d4a] (risk=90) -> commit=123afc94f5c2... ots=pending",
+      "finding_id": "20261204T164808Z_e9a8a0e90d4a",
+      "package": "[redacted:20261204T164808Z_e9a8a0e90d4a]",
+      "verdict": "suspicious",
+      "risk_score": 90,
+      "ots_status": "pending"
+    },
+    {
+      "ts_utc": "2026-12-04T16:47:08.506531+00:00",
+      "level": "info",
+      "message": "[dim]Skipped @salutejs/plasma-icons@1.261.0-canary.3458.47346560533.0: Tarball exceeds max file count (5000).[/dim]"
+    },
+    {
+      "ts_utc": "2026-12-04T16:45:35.063574+00:00",
+      "level": "info",
+      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (6 file(s)).",
+      "repo": "ahmedharib/cli-guard-ledger",
+      "uploaded": [
+        "ledger.jsonl",
+        "ots/20261204T164410Z_c6438b4d1ab9.ots",
+        "ots/20261204T164433Z_5e9d71890c4f.ots",
+        "ots/20261204T164434Z_b5f411598ba2.ots",
+        "ots/20261204T164447Z_0b9603b4772a.ots",
+        "public_snapshot.json"
+      ]
+    },
     {
       "ts_utc": "2026-12-04T16:44:52.164269+00:00",
       "level": "warning",
@@ -16122,31 +16131,6 @@
         "ots/20261204T140240Z_d734ee98c4ec.ots",
         "public_snapshot.json"
       ]
-    },
-    {
-      "ts_utc": "2026-12-04T14:02:46.925405+00:00",
-      "level": "warning",
-      "message": "FLAGGED SUSPICIOUS [redacted:20261204T140240Z_d734ee98c4ec] (risk=100, static-only: daily LLM cap) -> commit=c0555466891f... ots=pending",
-      "finding_id": "20261204T140240Z_d734ee98c4ec",
-      "package": "[redacted:20261204T140240Z_d734ee98c4ec]",
-      "verdict": "suspicious",
-      "risk_score": 100,
-      "ots_status": "pending"
-    },
-    {
-      "ts_utc": "2026-12-04T14:02:21.880583+00:00",
-      "level": "warning",
-      "message": "FLAGGED SUSPICIOUS [redacted:20261204T140214Z_d629b9c56794] (risk=35) -> commit=a7b34d5b2847... ots=pending",
-      "finding_id": "20261204T140214Z_d629b9c56794",
-      "package": "[redacted:20261204T140214Z_d629b9c56794]",
-      "verdict": "suspicious",
-      "risk_score": 35,
-      "ots_status": "pending"
-    },
-    {
-      "ts_utc": "2026-12-04T14:02:19.788268+00:00",
-      "level": "info",
-      "message": "[dim]Skipped @central-icons-react/all@1.2.81: Tarball exceeds max uncompressed size (104857600 bytes).[/dim]"
     }
   ]
 }
