@@ -4,7 +4,7 @@
   "repo_url": "",
   "public_api_url": "",
   "ledger_repo": "ahmedharib/cli-guard-ledger",
-  "generated_at_utc": "2026-12-05T18:59:13.329590+00:00",
+  "generated_at_utc": "2026-12-05T19:02:52.185108+00:00",
   "provider": "meta",
   "model": "muse-spark-1.3",
   "last_seq": "150191344",
@@ -14,8 +14,8 @@
     "suspicious": 2586,
     "benign": 15685,
     "ledger_commitments": 2598,
-    "ots_confirmed": 2533,
-    "ots_pending": 64,
+    "ots_confirmed": 2537,
+    "ots_pending": 60,
     "ots_errors": 1
   },
   "findings": [
@@ -7802,8 +7802,11 @@
       "verdict": "suspicious",
       "risk_score": 100,
       "ots_file": "20261205T165809Z_897169231f4c.ots",
-      "ots_status": "pending",
-      "status": "committed"
+      "ots_status": "confirmed",
+      "status": "committed",
+      "bitcoin_block_height": 978912,
+      "bitcoin_block_time_utc": "2026-12-05T17:04:48+00:00",
+      "bitcoin_merkle_verified": true
     },
     {
       "finding_id": "20261205T165759Z_40d6bfc580cf",
@@ -7812,8 +7815,11 @@
       "verdict": "suspicious",
       "risk_score": 100,
       "ots_file": "20261205T165759Z_40d6bfc580cf.ots",
-      "ots_status": "pending",
-      "status": "committed"
+      "ots_status": "confirmed",
+      "status": "committed",
+      "bitcoin_block_height": 978912,
+      "bitcoin_block_time_utc": "2026-12-05T17:04:48+00:00",
+      "bitcoin_merkle_verified": true
     },
     {
       "finding_id": "20261205T165754Z_482b00b0b947",
@@ -7822,8 +7828,11 @@
       "verdict": "suspicious",
       "risk_score": 100,
       "ots_file": "20261205T165754Z_482b00b0b947.ots",
-      "ots_status": "pending",
-      "status": "committed"
+      "ots_status": "confirmed",
+      "status": "committed",
+      "bitcoin_block_height": 978912,
+      "bitcoin_block_time_utc": "2026-12-05T17:04:48+00:00",
+      "bitcoin_merkle_verified": true
     },
     {
       "finding_id": "20261205T165545Z_73071389d791",
@@ -7832,8 +7841,11 @@
       "verdict": "suspicious",
       "risk_score": 80,
       "ots_file": "20261205T165545Z_73071389d791.ots",
-      "ots_status": "pending",
-      "status": "committed"
+      "ots_status": "confirmed",
+      "status": "committed",
+      "bitcoin_block_height": 978912,
+      "bitcoin_block_time_utc": "2026-12-05T17:04:48+00:00",
+      "bitcoin_merkle_verified": true
     },
     {
       "finding_id": "20261205T165039Z_d3c07ef1b704",
@@ -14454,6 +14466,24 @@
   ],
   "logs": [
     {
+      "ts_utc": "2026-12-05T19:02:23.448953+00:00",
+      "level": "info",
+      "message": "[green]Auto OTS upgrade:[/green] 2537/2597 proof(s) confirmed in Bitcoin.",
+      "confirmed": 2537,
+      "total": 2597
+    },
+    {
+      "ts_utc": "2026-12-05T18:59:25.700560+00:00",
+      "level": "info",
+      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (3 file(s)).",
+      "repo": "ahmedharib/cli-guard-ledger",
+      "uploaded": [
+        "ledger.jsonl",
+        "ots/20261205T185838Z_78b02ed68ecc.ots",
+        "public_snapshot.json"
+      ]
+    },
+    {
       "ts_utc": "2026-12-05T18:58:42.812083+00:00",
       "level": "warning",
       "message": "FLAGGED SUSPICIOUS [redacted:20261205T185838Z_78b02ed68ecc] (risk=80) -> commit=b0904b70b312... ots=pending",
@@ -15967,29 +15997,6 @@
       "package": "[redacted:20261205T162848Z_bc47ba7aa4ae]",
       "verdict": "suspicious",
       "risk_score": 50,
-      "ots_status": "pending"
-    },
-    {
-      "ts_utc": "2026-12-05T16:27:15.318705+00:00",
-      "level": "info",
-      "message": "[cyan]Ledger pushed[/cyan] to `ahmedharib/cli-guard-ledger` (5 file(s)).",
-      "repo": "ahmedharib/cli-guard-ledger",
-      "uploaded": [
-        "ledger.jsonl",
-        "ots/20261205T162515Z_a95bf9e6988a.ots",
-        "ots/20261205T162524Z_37cb94077827.ots",
-        "ots/20261205T162625Z_4ed7f3d51af6.ots",
-        "public_snapshot.json"
-      ]
-    },
-    {
-      "ts_utc": "2026-12-05T16:26:31.412629+00:00",
-      "level": "warning",
-      "message": "FLAGGED SUSPICIOUS [redacted:20261205T162625Z_4ed7f3d51af6] (risk=100) -> commit=952eae24eb38... ots=pending",
-      "finding_id": "20261205T162625Z_4ed7f3d51af6",
-      "package": "[redacted:20261205T162625Z_4ed7f3d51af6]",
-      "verdict": "suspicious",
-      "risk_score": 100,
       "ots_status": "pending"
     }
   ]
